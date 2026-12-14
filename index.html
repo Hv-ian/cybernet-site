@@ -645,14 +645,68 @@ body.pg-contact #contact,body.pg-blog #blog{min-height:100svh;padding-top:clamp(
 #creds{margin-top:clamp(32px,6vh,64px)}
 .swallow p.swpunch{font-size:clamp(20px,2.5vw,32px);white-space:nowrap}
 @media(max-width:700px){.swallow p.swpunch{white-space:normal;line-height:1.75}}
+/* ---- phone: menu, globe in its own band, first screen = text + globe + button + badges ---- */
+.burger{display:none}
+@media(max-width:860px){
+ nav .wrap{flex-wrap:wrap;gap:10px}
+ nav .btn.sm{margin-left:auto}
+ .burger{display:inline-flex;flex-direction:column;justify-content:center;gap:5px;width:44px;height:44px;padding:0 11px;border:1px solid var(--rule);border-radius:10px;background:#ffffff08;cursor:pointer}
+ .burger span{display:block;height:2px;border-radius:2px;background:var(--ink);transition:transform .25s,opacity .2s}
+ nav.open .burger span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+ nav.open .burger span:nth-child(2){opacity:0}
+ nav.open .burger span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+}
+@media(max-width:700px){
+ .hero{display:flex;flex-direction:column;align-items:stretch;height:auto;min-height:calc(100svh + 266px);padding-top:76px;padding-bottom:28px}
+ .hero .wrap{display:contents}
+ .hero h1{order:1;font-size:clamp(32px,9.6vw,42px);max-width:none;margin-bottom:6px}
+ #globe{order:2;position:relative;inset:auto;width:calc(100% + 2*max(5vw,16px));margin-inline:calc(-1*max(5vw,16px));height:auto;min-height:170px;max-height:56svh;flex:1 1 200px}
+ .hero .lede{order:3;font-size:15px;line-height:1.5;margin:4px 0 16px;text-shadow:none}
+ .hero .cta{order:4;margin:0;flex-wrap:nowrap;align-items:center;gap:10px}
+ .hero .cta .btn{white-space:normal;text-align:center;line-height:1.2;flex:0 1 auto}
+ .hero .hud{order:5;margin-top:44px}
+ .hero .cta{padding-bottom:18px}
+}
+/* phone menu: tap the logo (or the cue beside it) and the web spins open */
+@media(max-width:860px){
+ nav .logo{order:0}
+ .burger{order:1;width:30px;height:30px;padding:0 7px;gap:4px;border-radius:8px;margin-left:-4px}
+ .burger span{height:1.6px}
+ nav.open .burger span:nth-child(1){transform:translateY(5.6px) rotate(45deg)}
+ nav.open .burger span:nth-child(3){transform:translateY(-5.6px) rotate(-45deg)}
+ nav .btn.sm{order:2}
+ nav .logo img{transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+ nav.open .logo img{transform:rotate(120deg) scale(1.08)}
+ nav ul#navlinks{display:flex!important;position:fixed;left:0;right:0;top:64px;bottom:0;margin:0;flex-direction:column;justify-content:center;gap:2px;padding:24px max(7vw,22px) 110px;
+  background:radial-gradient(circle at 34px -30px,transparent 0 30%,#0a0a0b 75%),repeating-radial-gradient(circle at 34px -30px,#0000 0 46px,#c75b641f 46px 47px),repeating-conic-gradient(from 0deg at 34px -30px,#0000 0 9deg,#c75b641a 9deg 9.4deg),#0a0a0bfa;
+  clip-path:circle(0 at 34px -30px);transition:clip-path .55s cubic-bezier(.65,0,.35,1);pointer-events:none;width:auto;border:0;order:0}
+ nav.open ul#navlinks{clip-path:circle(160% at 34px -30px);pointer-events:auto}
+ nav ul#navlinks li{opacity:0;transform:translateX(-18px);transition:opacity .35s,transform .45s cubic-bezier(.2,.8,.2,1)}
+ nav.open ul#navlinks li{opacity:1;transform:none}
+ nav.open ul#navlinks li:nth-child(1){transition-delay:.18s}
+ nav.open ul#navlinks li:nth-child(2){transition-delay:.24s}
+ nav.open ul#navlinks li:nth-child(3){transition-delay:.30s}
+ nav.open ul#navlinks li:nth-child(4){transition-delay:.36s}
+ nav.open ul#navlinks li:nth-child(5){transition-delay:.42s}
+ nav ul#navlinks{counter-reset:nl}
+ nav ul#navlinks a{counter-increment:nl;display:flex;align-items:baseline;gap:16px;font:300 clamp(28px,8.5vw,38px)/1.15 "Manrope",sans-serif;letter-spacing:-.02em;color:var(--ink);padding:12px 0;border-bottom:1px solid #ffffff12;background:none}
+ nav ul#navlinks a::before{content:"0" counter(nl);font:600 12px "Manrope",sans-serif;letter-spacing:.1em;color:var(--rose);transform:translateY(-.9em)}
+ nav ul#navlinks a:active{color:#d9823f}
+ nav .lang{display:flex!important;position:fixed;left:max(7vw,22px);right:max(7vw,22px);bottom:max(28px,env(safe-area-inset-bottom));z-index:11;opacity:0;pointer-events:none;transition:opacity .3s .3s;width:auto;order:0;padding:0}
+ nav.open .lang{opacity:1;pointer-events:auto}
+ nav .lang svg{display:block}
+ nav .lang select{flex:1;min-height:46px}
+ body.menu-open{overflow:hidden}
+}
+@media(max-width:860px) and (prefers-reduced-motion:reduce){nav ul#navlinks{transition:none}nav ul#navlinks li{transition:none}}
 </style>
 </head>
 <body>
 
-<nav>
+<nav id="topnav">
   <div class="wrap">
     <a class="logo" href="#top" aria-label="CyberNet home"><img class="lg-full" src="logo/cybernet-logo-horizontal-dark.svg" alt="CyberNet" width="138" height="38"><img class="lg-icon" src="logo/cybernet-icon-dark.svg" alt="CyberNet" width="34" height="34"></a>
-    <ul>
+    <ul id="navlinks">
       <li><a href="#approach">Methodology</a></li>
       <li><a href="#fronts">Coverage</a></li>
       <li><a href="#pricing">Pricing</a></li>
@@ -661,6 +715,7 @@ body.pg-contact #contact,body.pg-blog #blog{min-height:100svh;padding-top:clamp(
     </ul>
     <label class="lang"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M2 12h20M12 2c3 3.2 3 16.8 0 20M12 2c-3 3.2-3 16.8 0 20" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><select id="lang" aria-label="Language"></select></label>
     <a class="btn hot sm" href="#/contact">Speak to an analyst</a>
+    <button type="button" class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="navlinks"><span></span><span></span><span></span></button>
   </div>
 <div id="prog" aria-hidden="true"></div>
 </nav>
@@ -1525,7 +1580,7 @@ const POSTS = [
   let swA=0,shieldGlow=0,HP={x:0,y:0,r:40,ok:false};const hits=[];
   function drawGlobe(){
     const {x,w,h}=G;x.clearRect(0,0,w,h);
-    const wide=w>860,R=wide?Math.min(h*.4,w*.3):Math.min(w*.55,h*.26),cx=wide?w*.7:w*.55,cy=wide?h*.46:h*.27;
+    const wide=w>860,band=!wide&&h<w*1.1,R=wide?Math.min(h*.4,w*.3):band?Math.min(w*.36,h*.43):Math.min(w*.55,h*.26),cx=wide?w*.7:band?w*.44:w*.55,cy=wide?h*.46:band?h*.5:h*.27;
     const g=x.createRadialGradient(cx,cy,Math.max(0,R*.2),cx,cy,Math.max(1,R*1.6));g.addColorStop(0,'#c75b641c');g.addColorStop(1,'#c75b6400');x.fillStyle=g;x.beginPath();x.arc(cx,cy,R*1.6,0,7);x.fill();
     x.strokeStyle='#c75b6433';x.lineWidth=1;x.beginPath();x.arc(cx,cy,R,0,7);x.stroke();
     for(const p of pts){const [px,py,z]=proj(p,cx,cy,R);if(z<-.05)continue;x.fillStyle=`rgba(210,210,215,${.12+z*.6})`;x.fillRect(px,py,1.6,1.6)}
@@ -1680,6 +1735,17 @@ function loop(now){target=prog();const moving=Math.abs(target-cur)>.0005;
  em.classList.toggle('lit',cur>.98);requestAnimationFrame(loop)}
 requestAnimationFrame(loop);
 })();
+</script>
+
+<script>
+/* phone menu */
+(()=>{const n=document.getElementById('topnav'),b=document.getElementById('burger');if(!n||!b)return;
+const set=o=>{n.classList.toggle('open',o);b.setAttribute('aria-expanded',o);document.body.classList.toggle('menu-open',o)};
+const lg=n.querySelector('.logo');if(lg)lg.addEventListener('click',e=>{if(innerWidth<=860){e.preventDefault();set(!n.classList.contains('open'))}});
+b.addEventListener('click',()=>set(!n.classList.contains('open')));
+n.addEventListener('click',e=>{if(e.target.closest('ul a'))set(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')set(false)});
+addEventListener('resize',()=>{if(innerWidth>860)set(false)});})();
 </script>
 </body>
 </html>
