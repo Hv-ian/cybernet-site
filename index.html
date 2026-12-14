@@ -633,6 +633,15 @@ body.pg-contact #contact,body.pg-blog #blog{min-height:100svh;padding-top:clamp(
 .verify h3{color:#0b0b0c}
 .verify p{color:#3a3a40}
 .analyst{width:clamp(180px,24vw,300px);margin:0;flex:none}.analyst img{width:100%;height:auto;display:block}.analyst figcaption{font:400 10.5px "Manrope",sans-serif;color:#8a8a90;margin-top:6px}
+/* hero fits one screen: headline, text, button, badges and stats all visible on load */
+.hero{height:100svh;min-height:560px;align-items:center;padding-top:clamp(64px,9vh,96px);padding-bottom:clamp(14px,3vh,32px);box-sizing:border-box}
+.hero .wrap{display:flex;flex-direction:column;justify-content:flex-end;height:100%}
+.hero h1{font-size:clamp(34px,min(7.2vw,10.5vh),108px);max-width:15ch;margin-bottom:clamp(10px,2.2vh,24px)}
+.hero .lede{font-size:clamp(15px,min(1.35vw,2.2vh),19px);line-height:1.55;margin-bottom:clamp(12px,2.6vh,28px)}
+.hero .cta{margin-bottom:clamp(14px,3.4vh,40px)}
+.hero .hud{margin-top:0}
+.hero .hud b{font-size:clamp(20px,min(2.6vw,4.4vh),40px)}
+@media(max-width:700px){.hero{height:auto;min-height:100svh}.hero .wrap{height:auto}}
 </style>
 </head>
 <body>
