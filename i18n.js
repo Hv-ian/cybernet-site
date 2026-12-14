@@ -265,7 +265,9 @@ window.I18N={
 "Whether your team can safely change and grow the code.",
 "Founder certified",
 "Founder credentials",
-"Every system on the internet is continuously probed by automated scanners. CyberNet's analysts map your external attack surface, monitor the threats relevant to it, and tell you what to remediate before an attacker finds it first. They only need one way in. We make sure they don't find it."
+"Every system on the internet is continuously probed by automated scanners. CyberNet's analysts map your external attack surface, monitor the threats relevant to it, and tell you what to remediate before an attacker finds it first. They only need one way in. We make sure they don't find it.",
+"In Armenian folklore, the swallow is a messenger. It carries good news and longing between people far from home and the homeland they miss.",
+"That is the job we chose. CyberNet carries word of new threats to the companies we watch over. Become a partner and join our client network, so you hear about the threats that matter before they reach you."
 ],
 "es": [
 "Inicio de CyberNet",
@@ -519,7 +521,9 @@ window.I18N={
 "Si su equipo puede modificar y ampliar el código con seguridad.",
 "Certificaciones del fundador",
 "Credenciales del fundador",
-"Todo sistema conectado a internet es sondeado continuamente por escáneres automatizados. Los analistas de CyberNet mapean su superficie de ataque externa, vigilan las amenazas que le afectan y le indican qué corregir antes de que un atacante lo encuentre. Solo necesitan una forma de entrar. Nosotros nos aseguramos de que no la encuentren."
+"Todo sistema conectado a internet es sondeado continuamente por escáneres automatizados. Los analistas de CyberNet mapean su superficie de ataque externa, vigilan las amenazas que le afectan y le indican qué corregir antes de que un atacante lo encuentre. Solo necesitan una forma de entrar. Nosotros nos aseguramos de que no la encuentren.",
+"En el folclore armenio, la golondrina es una mensajera. Lleva buenas noticias y añoranza entre quienes están lejos de casa y la patria que extrañan.",
+"Ese es el trabajo que elegimos. CyberNet lleva noticias de nuevas amenazas a las empresas que protegemos. Hágase socio y únase a nuestra red de clientes para conocer las amenazas que importan antes de que le alcancen."
 ],
 "fr": [
 "Accueil CyberNet",
@@ -773,7 +777,9 @@ window.I18N={
 "Votre équipe peut-elle modifier et faire évoluer le code sans risque.",
 "Certifications du fondateur",
 "Qualifications du fondateur",
-"Tout système connecté à internet est sondé en permanence par des scanners automatisés. Les analystes de CyberNet cartographient votre surface d'attaque externe, surveillent les menaces qui la concernent et vous indiquent quoi corriger avant qu'un attaquant ne le trouve. Il leur suffit d'une seule porte d'entrée. Nous veillons à ce qu'ils ne la trouvent pas."
+"Tout système connecté à internet est sondé en permanence par des scanners automatisés. Les analystes de CyberNet cartographient votre surface d'attaque externe, surveillent les menaces qui la concernent et vous indiquent quoi corriger avant qu'un attaquant ne le trouve. Il leur suffit d'une seule porte d'entrée. Nous veillons à ce qu'ils ne la trouvent pas.",
+"Dans le folklore arménien, l'hirondelle est une messagère. Elle porte les bonnes nouvelles et la nostalgie entre ceux qui vivent loin de chez eux et la patrie qui leur manque.",
+"C'est la mission que nous avons choisie. CyberNet porte la nouvelle des menaces émergentes aux entreprises que nous protégeons. Devenez partenaire et rejoignez notre réseau de clients pour connaître les menaces qui comptent avant qu'elles ne vous atteignent."
 ],
 "de": [
 "CyberNet Startseite",
@@ -1027,7 +1033,9 @@ window.I18N={
 "Ob Ihr Team den Code sicher ändern und erweitern kann.",
 "Zertifizierungen des Gründers",
 "Qualifikationen des Gründers",
-"Jedes System im Internet wird ständig von automatisierten Scannern abgetastet. Die Analysten von CyberNet erfassen Ihre externe Angriffsfläche, überwachen die relevanten Bedrohungen und sagen Ihnen, was Sie beheben sollten, bevor ein Angreifer es findet. Sie brauchen nur einen Weg hinein. Wir sorgen dafür, dass sie ihn nicht finden."
+"Jedes System im Internet wird ständig von automatisierten Scannern abgetastet. Die Analysten von CyberNet erfassen Ihre externe Angriffsfläche, überwachen die relevanten Bedrohungen und sagen Ihnen, was Sie beheben sollten, bevor ein Angreifer es findet. Sie brauchen nur einen Weg hinein. Wir sorgen dafür, dass sie ihn nicht finden.",
+"In der armenischen Volkskultur ist die Schwalbe eine Botin. Sie trägt gute Nachrichten und Sehnsucht zwischen Menschen fern der Heimat und der Heimat, die sie vermissen.",
+"Diese Aufgabe haben wir uns ausgesucht. CyberNet überbringt den Unternehmen, über die wir wachen, Nachricht von neuen Bedrohungen. Werden Sie Partner und treten Sie unserem Kundennetzwerk bei, damit Sie von den relevanten Bedrohungen erfahren, bevor sie Sie erreichen."
 ],
 "pt": [
 "Página inicial da CyberNet",
@@ -1281,7 +1289,9 @@ window.I18N={
 "Se sua equipe consegue alterar e expandir o código com segurança.",
 "Certificações do fundador",
 "Credenciais do fundador",
-"Todo sistema na internet é sondado continuamente por scanners automatizados. Os analistas da CyberNet mapeiam sua superfície de ataque externa, monitoram as ameaças relevantes a ela e dizem o que corrigir antes que um atacante encontre. Eles só precisam de uma forma de entrar. Nós garantimos que não a encontrem."
+"Todo sistema na internet é sondado continuamente por scanners automatizados. Os analistas da CyberNet mapeiam sua superfície de ataque externa, monitoram as ameaças relevantes a ela e dizem o que corrigir antes que um atacante encontre. Eles só precisam de uma forma de entrar. Nós garantimos que não a encontrem.",
+"No folclore armênio, a andorinha é uma mensageira. Ela leva boas notícias e saudade entre quem está longe de casa e a terra natal de que sente falta.",
+"Esse é o trabalho que escolhemos. A CyberNet leva notícias de novas ameaças às empresas que protegemos. Torne-se parceiro e junte-se à nossa rede de clientes para saber das ameaças que importam antes que elas cheguem até você."
 ],
 "it": [
 "Home di CyberNet",
@@ -1535,7 +1545,9 @@ window.I18N={
 "Se il vostro team può modificare e far crescere il codice in sicurezza.",
 "Certificazioni del fondatore",
 "Credenziali del fondatore",
-"Ogni sistema su internet viene sondato di continuo da scanner automatici. Gli analisti di CyberNet mappano la vostra superficie di attacco esterna, monitorano le minacce che la riguardano e vi dicono cosa correggere prima che un attaccante lo trovi. A loro basta una sola via d'accesso. Noi facciamo in modo che non la trovino."
+"Ogni sistema su internet viene sondato di continuo da scanner automatici. Gli analisti di CyberNet mappano la vostra superficie di attacco esterna, monitorano le minacce che la riguardano e vi dicono cosa correggere prima che un attaccante lo trovi. A loro basta una sola via d'accesso. Noi facciamo in modo che non la trovino.",
+"Nel folklore armeno, la rondine è una messaggera. Porta buone notizie e nostalgia tra chi è lontano da casa e la patria che gli manca.",
+"È il compito che abbiamo scelto. CyberNet porta notizia delle nuove minacce alle aziende che proteggiamo. Diventate partner ed entrate nella nostra rete di clienti, per conoscere le minacce che contano prima che vi raggiungano."
 ],
 "nl": [
 "CyberNet home",
@@ -1789,7 +1801,9 @@ window.I18N={
 "Of uw team de code veilig kan aanpassen en uitbreiden.",
 "Certificeringen van de oprichter",
 "Kwalificaties van de oprichter",
-"Elk systeem op internet wordt voortdurend afgetast door geautomatiseerde scanners. De analisten van CyberNet brengen uw externe aanvalsoppervlak in kaart, volgen de dreigingen die ertoe doen en vertellen u wat u moet herstellen voordat een aanvaller het vindt. Zij hebben maar één weg naar binnen nodig. Wij zorgen dat ze die niet vinden."
+"Elk systeem op internet wordt voortdurend afgetast door geautomatiseerde scanners. De analisten van CyberNet brengen uw externe aanvalsoppervlak in kaart, volgen de dreigingen die ertoe doen en vertellen u wat u moet herstellen voordat een aanvaller het vindt. Zij hebben maar één weg naar binnen nodig. Wij zorgen dat ze die niet vinden.",
+"In de Armeense folklore is de zwaluw een boodschapper. Ze brengt goed nieuws en verlangen over tussen mensen ver van huis en het thuisland dat ze missen.",
+"Dat is de taak die wij kozen. CyberNet brengt bericht van nieuwe dreigingen naar de bedrijven over wie wij waken. Word partner en sluit u aan bij ons klantennetwerk, zodat u hoort over de dreigingen die ertoe doen voordat ze u bereiken."
 ],
 "ar": [
 "الصفحة الرئيسية لـ CyberNet",
@@ -2043,7 +2057,9 @@ window.I18N={
 "هل يستطيع فريقك تعديل الشيفرة وتطويرها بأمان.",
 "شهادات المؤسس",
 "مؤهلات المؤسس",
-"كل نظام على الإنترنت يتعرض للفحص المستمر من أدوات مسح آلية. يرسم محللو CyberNet خريطة سطح الهجوم الخارجي لديك، ويراقبون التهديدات ذات الصلة به، ويخبرونك بما يجب إصلاحه قبل أن يجده المهاجم. يحتاجون إلى طريق واحد فقط للدخول. ونحن نضمن ألا يجدوه."
+"كل نظام على الإنترنت يتعرض للفحص المستمر من أدوات مسح آلية. يرسم محللو CyberNet خريطة سطح الهجوم الخارجي لديك، ويراقبون التهديدات ذات الصلة به، ويخبرونك بما يجب إصلاحه قبل أن يجده المهاجم. يحتاجون إلى طريق واحد فقط للدخول. ونحن نضمن ألا يجدوه.",
+"في التراث الشعبي الأرمني، السنونو رسول. يحمل الأخبار السارة والحنين بين البعيدين عن ديارهم والوطن الذي يشتاقون إليه.",
+"هذه هي المهمة التي اخترناها. تنقل CyberNet أخبار التهديدات الجديدة إلى الشركات التي نرعاها. كن شريكًا وانضم إلى شبكة عملائنا، لتعرف بالتهديدات المهمة قبل أن تصل إليك."
 ],
 "zh": [
 "CyberNet 首页",
@@ -2297,7 +2313,9 @@ window.I18N={
 "您的团队能否安全地修改和扩展代码。",
 "创始人认证",
 "创始人资质",
-"互联网上的每个系统都在被自动化扫描器持续探测。CyberNet 的分析师会梳理您的外部攻击面，监控与之相关的威胁，并在攻击者发现之前告诉您需要修复什么。他们只需要一个入口。我们确保他们找不到。"
+"互联网上的每个系统都在被自动化扫描器持续探测。CyberNet 的分析师会梳理您的外部攻击面，监控与之相关的威胁，并在攻击者发现之前告诉您需要修复什么。他们只需要一个入口。我们确保他们找不到。",
+"在亚美尼亚民间传说中，燕子是信使。它在远离家乡的人与他们思念的故土之间传递好消息和思念。",
+"这就是我们选择的使命。CyberNet 将新威胁的消息传递给我们守护的公司。成为合作伙伴，加入我们的客户网络，在重要威胁抵达之前就获悉它们。"
 ],
 "ja": [
 "CyberNet ホーム",
@@ -2551,6 +2569,8 @@ window.I18N={
 "チームが安全にコードを変更・拡張できるか。",
 "創業者の認定資格",
 "創業者の資格",
-"インターネット上のすべてのシステムは、自動スキャナーによって絶えず探られています。CyberNet のアナリストは外部の攻撃対象領域を洗い出し、関連する脅威を監視し、攻撃者に見つかる前に何を修正すべきかをお伝えします。攻撃者に必要な入り口はひとつだけ。私たちはそれを見つけさせません。"
+"インターネット上のすべてのシステムは、自動スキャナーによって絶えず探られています。CyberNet のアナリストは外部の攻撃対象領域を洗い出し、関連する脅威を監視し、攻撃者に見つかる前に何を修正すべきかをお伝えします。攻撃者に必要な入り口はひとつだけ。私たちはそれを見つけさせません。",
+"アルメニアの民間伝承では、ツバメは使者です。故郷を離れた人々と、彼らが恋しく思う祖国とのあいだで、良い知らせと想いを運びます。",
+"それが私たちの選んだ仕事です。CyberNet は、見守る企業に新たな脅威の知らせを届けます。パートナーになってクライアントネットワークに参加し、重要な脅威を、それが届く前に知ってください。"
 ]
 };
