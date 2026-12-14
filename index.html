@@ -692,10 +692,6 @@ body.pg-contact #contact,body.pg-blog #blog{min-height:100svh;padding-top:clamp(
  nav ul#navlinks a{counter-increment:nl;display:flex;align-items:baseline;gap:16px;font:300 clamp(28px,8.5vw,38px)/1.15 "Manrope",sans-serif;letter-spacing:-.02em;color:var(--ink);padding:12px 0;border-bottom:1px solid #ffffff12;background:none}
  nav ul#navlinks a::before{content:"0" counter(nl);font:600 12px "Manrope",sans-serif;letter-spacing:.1em;color:var(--rose);transform:translateY(-.9em)}
  nav ul#navlinks a:active{color:#d9823f}
- nav .lang{display:flex!important;position:fixed;left:max(7vw,22px);right:max(7vw,22px);bottom:max(28px,env(safe-area-inset-bottom));z-index:11;opacity:0;pointer-events:none;transition:opacity .3s .3s;width:auto;order:0;padding:0}
- nav.open .lang{opacity:1;pointer-events:auto}
- nav .lang svg{display:block}
- nav .lang select{flex:1;min-height:46px}
  body.menu-open{overflow:hidden}
 }
 @media(max-width:860px) and (prefers-reduced-motion:reduce){nav ul#navlinks{transition:none}nav ul#navlinks li{transition:none}}
@@ -714,6 +710,15 @@ body.pg-contact #contact,body.pg-blog #blog{min-height:100svh;padding-top:clamp(
  .hand-ui i{display:block;width:8px;height:8px;border-radius:50%;background:#ffffff2a;transition:background .3s,width .3s}
  .hand-ui i.on{background:var(--rose);width:22px;border-radius:5px}
 }
+/* phone header: logo opens the menu, language switch sits in the header */
+@media(max-width:860px){
+ .burger{display:none!important}
+ nav .lang{display:flex!important;order:1;margin-left:auto}
+ nav .lang select{font-size:14px;min-height:38px;padding:0 10px;max-width:130px;text-overflow:ellipsis}
+ nav .btn.sm{order:2;margin-left:0}
+ nav ul#navlinks{padding-bottom:60px}
+}
+@media(max-width:420px){nav .btn.sm{font-size:13px;padding:0 12px;max-width:44vw;white-space:normal;line-height:1.15;text-align:center}}
 </style>
 </head>
 <body>
