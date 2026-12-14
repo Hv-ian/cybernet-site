@@ -268,7 +268,9 @@ window.I18N={
 "Every system on the internet is continuously probed by automated scanners. CyberNet's analysts map your external attack surface, monitor the threats relevant to it, and tell you what to remediate before an attacker finds it first. They only need one way in. We make sure they don't find it.",
 "In Armenian folklore, the swallow is a messenger. It carries good news and longing between people far from home and the homeland they miss.",
 "That is the job we chose. CyberNet carries word of new threats to the companies we watch over. Become a partner and join our client network, so you hear about the threats that matter before they reach you.",
-"Tap or swipe to compare"
+"Tap or swipe to compare",
+"See all features",
+"Show fewer"
 ],
 "es": [
 "Inicio de CyberNet",
@@ -525,7 +527,9 @@ window.I18N={
 "Todo sistema conectado a internet es sondeado continuamente por escáneres automatizados. Los analistas de CyberNet mapean su superficie de ataque externa, vigilan las amenazas que le afectan y le indican qué corregir antes de que un atacante lo encuentre. Solo necesitan una forma de entrar. Nosotros nos aseguramos de que no la encuentren.",
 "En el folclore armenio, la golondrina es una mensajera. Lleva buenas noticias y añoranza entre quienes están lejos de casa y la patria que extrañan.",
 "Ese es el trabajo que elegimos. CyberNet lleva noticias de nuevas amenazas a las empresas que protegemos. Hágase socio y únase a nuestra red de clientes para conocer las amenazas que importan antes de que le alcancen.",
-"Toca o desliza para comparar"
+"Toca o desliza para comparar",
+"Ver todas las funciones",
+"Mostrar menos"
 ],
 "fr": [
 "Accueil CyberNet",
@@ -782,7 +786,9 @@ window.I18N={
 "Tout système connecté à internet est sondé en permanence par des scanners automatisés. Les analystes de CyberNet cartographient votre surface d'attaque externe, surveillent les menaces qui la concernent et vous indiquent quoi corriger avant qu'un attaquant ne le trouve. Il leur suffit d'une seule porte d'entrée. Nous veillons à ce qu'ils ne la trouvent pas.",
 "Dans le folklore arménien, l'hirondelle est une messagère. Elle porte les bonnes nouvelles et la nostalgie entre ceux qui vivent loin de chez eux et la patrie qui leur manque.",
 "C'est la mission que nous avons choisie. CyberNet porte la nouvelle des menaces émergentes aux entreprises que nous protégeons. Devenez partenaire et rejoignez notre réseau de clients pour connaître les menaces qui comptent avant qu'elles ne vous atteignent.",
-"Touchez ou balayez pour comparer"
+"Touchez ou balayez pour comparer",
+"Voir toutes les fonctionnalités",
+"Afficher moins"
 ],
 "de": [
 "CyberNet Startseite",
@@ -1039,7 +1045,9 @@ window.I18N={
 "Jedes System im Internet wird ständig von automatisierten Scannern abgetastet. Die Analysten von CyberNet erfassen Ihre externe Angriffsfläche, überwachen die relevanten Bedrohungen und sagen Ihnen, was Sie beheben sollten, bevor ein Angreifer es findet. Sie brauchen nur einen Weg hinein. Wir sorgen dafür, dass sie ihn nicht finden.",
 "In der armenischen Volkskultur ist die Schwalbe eine Botin. Sie trägt gute Nachrichten und Sehnsucht zwischen Menschen fern der Heimat und der Heimat, die sie vermissen.",
 "Diese Aufgabe haben wir uns ausgesucht. CyberNet überbringt den Unternehmen, über die wir wachen, Nachricht von neuen Bedrohungen. Werden Sie Partner und treten Sie unserem Kundennetzwerk bei, damit Sie von den relevanten Bedrohungen erfahren, bevor sie Sie erreichen.",
-"Tippen oder wischen zum Vergleichen"
+"Tippen oder wischen zum Vergleichen",
+"Alle Leistungen anzeigen",
+"Weniger anzeigen"
 ],
 "pt": [
 "Página inicial da CyberNet",
@@ -1296,7 +1304,9 @@ window.I18N={
 "Todo sistema na internet é sondado continuamente por scanners automatizados. Os analistas da CyberNet mapeiam sua superfície de ataque externa, monitoram as ameaças relevantes a ela e dizem o que corrigir antes que um atacante encontre. Eles só precisam de uma forma de entrar. Nós garantimos que não a encontrem.",
 "No folclore armênio, a andorinha é uma mensageira. Ela leva boas notícias e saudade entre quem está longe de casa e a terra natal de que sente falta.",
 "Esse é o trabalho que escolhemos. A CyberNet leva notícias de novas ameaças às empresas que protegemos. Torne-se parceiro e junte-se à nossa rede de clientes para saber das ameaças que importam antes que elas cheguem até você.",
-"Toque ou deslize para comparar"
+"Toque ou deslize para comparar",
+"Ver todos os recursos",
+"Mostrar menos"
 ],
 "it": [
 "Home di CyberNet",
@@ -1553,7 +1563,9 @@ window.I18N={
 "Ogni sistema su internet viene sondato di continuo da scanner automatici. Gli analisti di CyberNet mappano la vostra superficie di attacco esterna, monitorano le minacce che la riguardano e vi dicono cosa correggere prima che un attaccante lo trovi. A loro basta una sola via d'accesso. Noi facciamo in modo che non la trovino.",
 "Nel folklore armeno, la rondine è una messaggera. Porta buone notizie e nostalgia tra chi è lontano da casa e la patria che gli manca.",
 "È il compito che abbiamo scelto. CyberNet porta notizia delle nuove minacce alle aziende che proteggiamo. Diventate partner ed entrate nella nostra rete di clienti, per conoscere le minacce che contano prima che vi raggiungano.",
-"Tocca o scorri per confrontare"
+"Tocca o scorri per confrontare",
+"Vedi tutte le funzionalità",
+"Mostra meno"
 ],
 "nl": [
 "CyberNet home",
@@ -1810,7 +1822,9 @@ window.I18N={
 "Elk systeem op internet wordt voortdurend afgetast door geautomatiseerde scanners. De analisten van CyberNet brengen uw externe aanvalsoppervlak in kaart, volgen de dreigingen die ertoe doen en vertellen u wat u moet herstellen voordat een aanvaller het vindt. Zij hebben maar één weg naar binnen nodig. Wij zorgen dat ze die niet vinden.",
 "In de Armeense folklore is de zwaluw een boodschapper. Ze brengt goed nieuws en verlangen over tussen mensen ver van huis en het thuisland dat ze missen.",
 "Dat is de taak die wij kozen. CyberNet brengt bericht van nieuwe dreigingen naar de bedrijven over wie wij waken. Word partner en sluit u aan bij ons klantennetwerk, zodat u hoort over de dreigingen die ertoe doen voordat ze u bereiken.",
-"Tik of veeg om te vergelijken"
+"Tik of veeg om te vergelijken",
+"Bekijk alle functies",
+"Toon minder"
 ],
 "ar": [
 "الصفحة الرئيسية لـ CyberNet",
@@ -2067,7 +2081,9 @@ window.I18N={
 "كل نظام على الإنترنت يتعرض للفحص المستمر من أدوات مسح آلية. يرسم محللو CyberNet خريطة سطح الهجوم الخارجي لديك، ويراقبون التهديدات ذات الصلة به، ويخبرونك بما يجب إصلاحه قبل أن يجده المهاجم. يحتاجون إلى طريق واحد فقط للدخول. ونحن نضمن ألا يجدوه.",
 "في التراث الشعبي الأرمني، السنونو رسول. يحمل الأخبار السارة والحنين بين البعيدين عن ديارهم والوطن الذي يشتاقون إليه.",
 "هذه هي المهمة التي اخترناها. تنقل CyberNet أخبار التهديدات الجديدة إلى الشركات التي نرعاها. كن شريكًا وانضم إلى شبكة عملائنا، لتعرف بالتهديدات المهمة قبل أن تصل إليك.",
-"انقر أو اسحب للمقارنة"
+"انقر أو اسحب للمقارنة",
+"عرض كل الميزات",
+"عرض أقل"
 ],
 "zh": [
 "CyberNet 首页",
@@ -2324,7 +2340,9 @@ window.I18N={
 "互联网上的每个系统都在被自动化扫描器持续探测。CyberNet 的分析师会梳理您的外部攻击面，监控与之相关的威胁，并在攻击者发现之前告诉您需要修复什么。他们只需要一个入口。我们确保他们找不到。",
 "在亚美尼亚民间传说中，燕子是信使。它在远离家乡的人与他们思念的故土之间传递好消息和思念。",
 "这就是我们选择的使命。CyberNet 将新威胁的消息传递给我们守护的公司。成为合作伙伴，加入我们的客户网络，在重要威胁抵达之前就获悉它们。",
-"点按或滑动以比较"
+"点按或滑动以比较",
+"查看全部功能",
+"收起"
 ],
 "ja": [
 "CyberNet ホーム",
@@ -2581,6 +2599,8 @@ window.I18N={
 "インターネット上のすべてのシステムは、自動スキャナーによって絶えず探られています。CyberNet のアナリストは外部の攻撃対象領域を洗い出し、関連する脅威を監視し、攻撃者に見つかる前に何を修正すべきかをお伝えします。攻撃者に必要な入り口はひとつだけ。私たちはそれを見つけさせません。",
 "アルメニアの民間伝承では、ツバメは使者です。故郷を離れた人々と、彼らが恋しく思う祖国とのあいだで、良い知らせと想いを運びます。",
 "それが私たちの選んだ仕事です。CyberNet は、見守る企業に新たな脅威の知らせを届けます。パートナーになってクライアントネットワークに参加し、重要な脅威を、それが届く前に知ってください。",
-"タップまたはスワイプで比較"
+"タップまたはスワイプで比較",
+"すべての機能を見る",
+"閉じる"
 ]
 };

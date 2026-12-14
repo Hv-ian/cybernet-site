@@ -696,17 +696,27 @@ body.pg-contact #contact,body.pg-blog #blog{min-height:100svh;padding-top:clamp(
 }
 @media(max-width:860px) and (prefers-reduced-motion:reduce){nav ul#navlinks{transition:none}nav ul#navlinks li{transition:none}}
 /* phone: pricing as a hand of cards; tap or swipe to bring one up */
-.hand-ui{display:none}
+.hand-ui,.plan .more{display:none}
 @media(max-width:700px){
- .plans.hand{display:block;position:relative;margin-top:36px;touch-action:pan-y}
- .plans.hand>*{position:absolute;left:12%;top:22px;width:76%;margin:0!important;transform-origin:50% 130%;
-  transition:translate .5s cubic-bezier(.2,.8,.2,1),rotate .5s cubic-bezier(.2,.8,.2,1),scale .5s,box-shadow .4s,filter .4s;cursor:pointer}
- .plans.hand>* .plan{box-shadow:0 18px 40px #000a}
- .plans.hand>*.on .plan{box-shadow:0 30px 70px #000d,0 0 0 1px #c75b6455}
- .plans.hand>*:not(.on){filter:brightness(.62)}
+ .plans.hand{display:block;position:relative;margin-top:30px;touch-action:pan-y}
+ .plans.hand>*{position:absolute;left:11%;top:20px;width:78%;margin:0!important;transform-origin:50% 140%;will-change:translate,rotate;backface-visibility:hidden;
+  transition:translate .42s cubic-bezier(.22,.8,.3,1),rotate .42s cubic-bezier(.22,.8,.3,1),scale .42s cubic-bezier(.22,.8,.3,1);cursor:pointer;animation:none!important;opacity:1!important}
+ .plans.hand>*.drag{transition:none}
+ .plans.hand>* .plan{box-shadow:0 14px 30px #0009;padding:22px 20px;translate:none!important}
+ .plans.hand>*::after{content:"";position:absolute;inset:0;border-radius:14px;background:#000;opacity:.42;z-index:3;transition:opacity .35s;pointer-events:none}
+ .plans.hand>*.on::after{opacity:0}
  .plans.hand>*:not(.on) *{pointer-events:none}
  .plans.hand>*.on{cursor:default}
- .hand-ui{display:flex;align-items:center;justify-content:center;gap:14px;margin-top:14px;color:var(--mute);font-size:13px}
+ .plans.hand .plan .price{font-size:44px;margin:8px 0 2px}
+ .plans.hand .plan .per{font-size:13.5px;margin-bottom:14px}
+ .plans.hand .plan h3{font-size:21px}
+ .plans.hand .plan ul{gap:7px;font-size:14px;margin-bottom:12px;line-height:1.4}
+ .plans.hand .plan li:before{top:9px}
+ .plans.hand .plan ul.clip li:nth-child(n+4){display:none}
+ .plans.hand .plan .more{display:inline-block;align-self:flex-start;background:none;border:0;padding:2px 0 14px;color:var(--rose);font:600 13.5px "Manrope",sans-serif;cursor:pointer}
+ .plans.hand .plan .btn{white-space:normal!important;min-height:46px;height:auto;padding:10px 14px;font-size:14.5px;line-height:1.25;text-align:center}
+ .plans.hand .bandit,.plans.hand .hands,.plans.hand .whisper{display:none}
+ .hand-ui{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:10px;color:var(--mute);font-size:13px}
  .hand-ui i{display:block;width:8px;height:8px;border-radius:50%;background:#ffffff2a;transition:background .3s,width .3s}
  .hand-ui i.on{background:var(--rose);width:22px;border-radius:5px}
 }
@@ -1778,17 +1788,26 @@ function lay(){const cs=cards();if(!cs.length)return;
  a=Math.max(0,Math.min(cs.length-1,a));let H=0;
  cs.forEach((c,i)=>{const d=i-a,ad=Math.abs(d);H=Math.max(H,c.offsetHeight);
   c.style.zIndex=20-ad;c.classList.toggle('on',d===0);
-  c.style.translate=d===0?'0 -8px':`${d*22}% ${ad*26}px`;c.style.rotate=d===0?'0deg':`${d*9}deg`;c.style.scale=d===0?'1':`${1-ad*.05}`});
- box.style.height=(H+70)+'px';
+  c.style.translate=d===0?'0 -6px':`${d*20}% ${ad*22}px`;c.style.rotate=d===0?'0deg':`${d*8}deg`;c.style.scale=d===0?'1':`${1-ad*.05}`});
+ box.style.height=(H+50)+'px';
  if(ui)[...ui.querySelectorAll('i')].forEach((d,i)=>d.classList.toggle('on',i===a))}
-function go(i){a=i;lay()}
+function go(i){if(i!==a)cards().forEach(c=>{const ul=c.querySelector('ul');const m=c.querySelector('.more');if(ul&&m&&!ul.classList.contains('clip')){ul.classList.add('clip');m.textContent=m.dataset.see||m.textContent}});a=i;lay()}
 function build(){const cs=cards();if(!cs.length||built)return;built=true;
  const best=cs.findIndex(c=>c.querySelector('.best'));a=best>0?best:Math.min(1,cs.length-1);
  ui=document.createElement('div');ui.className='hand-ui';ui.setAttribute('aria-hidden','true');
  ui.innerHTML=cs.map(()=>'<i></i>').join('')+'<span>'+(window.T?T('Tap or swipe to compare'):'Tap or swipe to compare')+'</span>';box.after(ui);
  box.addEventListener('click',e=>{if(!mq.matches)return;const i=cards().findIndex(c=>c.contains(e.target));if(i<0)return;if(i!==a){e.preventDefault();e.stopPropagation();go(i)}},true);
- let x0=null,y0=0;box.addEventListener('touchstart',e=>{x0=e.touches[0].clientX;y0=e.touches[0].clientY},{passive:true});
- box.addEventListener('touchend',e=>{if(x0===null||!mq.matches)return;const dx=e.changedTouches[0].clientX-x0,dy=e.changedTouches[0].clientY-y0;x0=null;if(Math.abs(dx)>40&&Math.abs(dx)>Math.abs(dy))go(a+(dx<0?1:-1))},{passive:true});
+ /* drag: the front card follows the finger, then settles */
+ let x0=null,y0=0,mode=0,dx=0,raf=0;const front=()=>cards()[a];
+ box.addEventListener('touchstart',e=>{if(!mq.matches)return;x0=e.touches[0].clientX;y0=e.touches[0].clientY;mode=0;dx=0},{passive:true});
+ box.addEventListener('touchmove',e=>{if(x0===null||!mq.matches)return;const mx=e.touches[0].clientX-x0,my=e.touches[0].clientY-y0;
+  if(!mode){if(Math.abs(mx)>8&&Math.abs(mx)>Math.abs(my)*1.2)mode=1;else if(Math.abs(my)>8)mode=2}
+  if(mode===1){e.preventDefault();dx=mx;const f=front();f.classList.add('drag');cancelAnimationFrame(raf);raf=requestAnimationFrame(()=>{f.style.translate=`${dx}px -6px`;f.style.rotate=`${dx/30}deg`})}},{passive:false});
+ const end=()=>{if(x0===null)return;const f=front();f&&f.classList.remove('drag');x0=null;if(mode===1&&Math.abs(dx)>50)go(a+(dx<0?1:-1));else lay();mode=0};
+ box.addEventListener('touchend',end,{passive:true});box.addEventListener('touchcancel',end,{passive:true});
+ /* long feature lists: first three, then a toggle */
+ cs.forEach(c=>{const ul=c.querySelector('.plan ul');if(!ul||ul.children.length<=3)return;ul.classList.add('clip');const b=document.createElement('button');b.type='button';b.className='more';
+  const tx=k=>{const I=window.I18N,L=(document.documentElement.lang||'en').slice(0,2),i=I?I.en.indexOf(k):-1;return i>=0&&I[L]&&I[L][i]||k};b.textContent=b.dataset.see=tx('See all features');b.addEventListener('click',()=>{const o=ul.classList.toggle('clip');b.textContent=tx(o?'See all features':'Show fewer');lay()});ul.after(b)});
  lay()}
 new MutationObserver(()=>{build();lay()}).observe(box,{childList:true});
 build();mq.addEventListener('change',lay);addEventListener('resize',lay);addEventListener('load',lay);document.fonts&&document.fonts.ready.then(lay);
