@@ -1,0 +1,1673 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CyberNet</title>
+<link rel="icon" type="image/svg+xml" href="logo/cybernet-app-icon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="logo/cybernet-app-icon-32.png">
+<link rel="apple-touch-icon" href="logo/cybernet-app-icon-180.png">
+<meta name="theme-color" content="#0a0a0b">
+<meta name="claude:search" content="Marketing website for CyberNet, an analyst-led threat intelligence service for mid-size tech companies. Visitors watch an animated globe of attack lines converging on a company network, see a radar sweep flag outdated software, read example findings, compare three priced plans, read blog posts on real breaches, scroll through a consent-gated story of what their own browser reveals, and send an enquiry. Dark plum, cinematic, immersive security startup landing page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=UnifrakturMaguntia&family=Playfair+Display:ital,wght@0,700;0,900;1,400&family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0a0a0b;--bg2:#121214;--pane:#1a1a1d;--ink:#f5f5f5;--mute:#a8a8ad;--rose:#c75b64;--hot:#b03a45;--dusk:#8a8a92;--rule:#ffffff1c}
+*{box-sizing:border-box;min-width:0}
+html{scrollbar-gutter:stable;scroll-behavior:smooth;scroll-padding-top:72px;background:var(--bg);overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Manrope",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Manrope","Manrope",system-ui,sans-serif;margin:0 0 .45em;line-height:1.02;letter-spacing:-.025em}
+h1{font-weight:200;font-size:clamp(44px,8.4vw,116px)}
+h2{font-weight:300;font-size:clamp(34px,5vw,68px)}
+h3{font-weight:600;font-size:21px;line-height:1.2;letter-spacing:-.01em}
+h1 em,h2 em{font-style:normal;font-weight:600}
+p{margin:0 0 1em;max-width:64ch}
+a{color:inherit}
+.band{padding-block:clamp(64px,10vw,150px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lede{font-size:clamp(17px,1.5vw,20px);color:var(--mute)}
+:focus-visible{outline:3px solid var(--rose);outline-offset:3px}
+
+nav{position:fixed;inset:0 0 auto;z-index:10;padding-inline:max(5vw,16px);background:#0a0a0bb8;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--rule)}
+nav .wrap{display:flex;align-items:center;gap:18px;min-height:64px}
+.logo{display:flex;align-items:center;gap:10px;font:600 20px "Manrope",sans-serif;text-decoration:none;margin-right:auto}
+nav ul{display:flex;gap:2px;list-style:none;margin:0;padding:0}
+nav ul a{display:block;padding:10px 12px;border-radius:8px;text-decoration:none;font-size:15px;color:var(--mute)}
+nav ul a:hover{color:var(--ink);background:#ffffff0d}
+.lang{display:flex;align-items:center;gap:6px;color:var(--mute);position:relative}
+.lang select{appearance:none;-webkit-appearance:none;background:#ffffff0d;border:1px solid var(--rule);color:var(--ink);font:500 15px "Manrope",sans-serif;padding:0 12px;min-height:40px;border-radius:999px;width:auto;cursor:pointer}
+@media(max-width:520px){.lang svg{display:none}.logo{font-size:0;gap:0}}
+.logo img{display:block}.lg-icon{display:none!important}@media(max-width:520px){.lg-full{display:none!important}.lg-icon{display:block!important}}
+@media(max-width:860px){nav ul{display:none}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 24px;border-radius:999px;font:600 16px "Manrope",sans-serif;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s}
+.btn.hot{background:var(--rose);color:#1a0306}
+.btn.hot:hover{transform:translateY(-2px);box-shadow:0 10px 40px -6px #c75b64aa}
+.btn.line{border-color:#ffffff40;color:var(--ink);background:#ffffff08}
+.btn.line:hover{border-color:var(--ink)}
+.btn.sm{min-height:44px;padding:0 18px;font-size:15px}
+
+.hero{position:relative;min-height:100svh;display:grid;align-items:end;padding-top:110px;overflow:hidden;background:radial-gradient(120% 90% at 70% 40%,#1f1f23 0%,#0a0a0b 60%)}
+#globe{position:absolute;inset:0;width:100%;height:100%;display:block}
+.hero .wrap{position:relative;width:100%;pointer-events:none}
+.hero .wrap > *{pointer-events:auto}
+.hero h1{max-width:11ch;text-shadow:0 2px 30px #0a0a0b}
+.hero .lede{max-width:52ch;color:#d4d4d8;text-shadow:0 1px 18px #0a0a0b}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin:30px 0 0}
+.hud{display:flex;flex-wrap:wrap;gap:14px 40px;margin-top:clamp(36px,6vw,72px);padding-top:20px;border-top:1px solid var(--rule);font-size:14px;color:var(--mute)}
+.hud b{display:block;font:300 clamp(28px,3vw,40px)/1.1 "Manrope",sans-serif;color:var(--ink);font-variant-numeric:tabular-nums}
+.hud b.r{color:var(--rose)}
+.live{display:inline-flex;align-items:center;gap:8px;font-size:14px;color:var(--rose);margin-bottom:18px}
+.live i{width:8px;height:8px;border-radius:50%;background:var(--rose);animation:ping 1.6s infinite}
+@keyframes ping{0%{box-shadow:0 0 0 0 #c75b64aa}70%{box-shadow:0 0 0 10px #c75b6400}100%{box-shadow:0 0 0 0 #c75b6400}}
+
+.marq{border-block:1px solid var(--rule);background:var(--bg2);overflow:hidden;white-space:nowrap;padding:18px 0;font:300 clamp(20px,2.4vw,30px) "Manrope",sans-serif;color:var(--mute)}
+.marq div{display:inline-block;animation:mq 40s linear infinite;padding-left:100%}
+.marq span{margin-right:56px}.marq b{color:var(--rose);font-weight:600}
+@keyframes mq{to{transform:translateX(-100%)}}
+
+.rgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,5vw,80px);align-items:center}
+#radar{width:100%;aspect-ratio:1;display:block;max-width:620px;margin-inline:auto}
+.steps{display:grid;gap:2px;margin-top:32px}
+.step{display:grid;grid-template-columns:110px minmax(0,1fr);gap:20px;padding:20px 0;border-top:1px solid var(--rule)}
+.step span{font:300 26px/1.2 "Manrope",sans-serif;color:var(--rose)}
+.step h3{margin-bottom:4px}
+.step p{margin:0;color:var(--mute);font-size:15.5px}
+.step.human span{color:var(--ink);font-weight:600}
+@media(max-width:900px){.rgrid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.step{grid-template-columns:minmax(0,1fr);gap:4px}}
+
+.fronts{background:var(--bg2)}
+.fgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:44px}
+.front{position:relative;padding:28px;border-radius:22px;background:var(--pane);overflow:hidden;isolation:isolate}
+.front:before{content:"";position:absolute;inset:auto -30% -60% auto;width:260px;height:260px;border-radius:50%;background:radial-gradient(var(--c),transparent 70%);opacity:.35;z-index:-1}
+.front .rank{font:200 72px/1 "Manrope",sans-serif;color:var(--c)}
+.front small{display:block;color:var(--mute);font-size:14px;margin:6px 0 16px}
+.front p{color:var(--mute);font-size:15.5px;margin:0}
+.verify{margin-top:18px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(18px,3vw,40px);align-items:center;padding:clamp(24px,4vw,44px);border-radius:26px;background:linear-gradient(120deg,#c75b64,#c98a90);color:#1a0306}
+.verify h3{font:300 clamp(26px,3.4vw,44px)/1.05 "Manrope",sans-serif;letter-spacing:-.02em;margin:0 0 8px}
+.verify p{margin:0;font-size:16.5px;color:#3a1420}
+.eye{width:clamp(80px,12vw,140px);height:auto}
+@media(max-width:900px){.fgrid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.verify{grid-template-columns:minmax(0,1fr)}}
+
+.fd{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:44px;align-items:stretch}
+.card{display:flex;flex-direction:column}.card .note{margin-top:auto}
+.card{border-radius:22px;background:var(--pane);border:1px solid var(--rule);overflow:hidden;box-shadow:0 40px 120px -40px #b03a4555}
+.card header{display:flex;flex-wrap:wrap;gap:12px;align-items:center;padding:18px 22px;background:#2e1a35;border-bottom:1px solid var(--rule)}
+.sev{background:var(--hot);color:#1a0306;font-weight:700;font-size:13px;padding:4px 10px;border-radius:999px}
+.card header b{font:600 19px "Manrope",sans-serif}
+.card dl{margin:0;padding:14px 22px 4px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 20px;font-size:15px}
+.card dt{color:var(--mute)}.card dd{margin:0}
+.sign{display:flex;gap:12px;align-items:center;margin:14px 22px;padding:14px 16px;border-radius:14px;background:#ffffff08;font-size:15px}
+.sign .av{flex:none;width:40px;height:40px;border-radius:50%;background:linear-gradient(135deg,var(--rose),var(--dusk));display:grid;place-items:center;font-weight:700;color:#1a0306}
+.note{font-size:13px;color:var(--mute);margin:4px 22px 18px}
+@media(max-width:900px){.fd{grid-template-columns:minmax(0,1fr)}}
+.sev.crit{background:#b03a45;color:#fff}
+
+.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:48px}
+.plan{position:relative;border-radius:24px;padding:30px;background:var(--bg);border:1px solid var(--rule);display:flex;flex-direction:column}
+.peek:hover .plan{translate:0 -4px}
+.plan{transition:translate .3s}
+.plan .price{font:200 clamp(52px,5.6vw,76px)/1 "Manrope",sans-serif;letter-spacing:-.03em;margin:14px 0 4px}
+.plan .per{color:var(--mute);font-size:15px;margin-bottom:22px}
+.plan ul{list-style:none;padding:0;margin:0 0 26px;display:grid;gap:10px;font-size:15.5px}
+.plan li{padding-left:26px;position:relative;color:#d6d6da}
+.plan li:before{content:"";position:absolute;left:0;top:11px;width:12px;height:2px;background:var(--rose)}
+.plan .btn{margin-top:auto}
+.plan.best{background:linear-gradient(160deg,#2a2a2f,#1a1a1d);border-color:#c75b6466;box-shadow:0 30px 90px -30px #c75b6466}
+.badge{align-self:flex-start;margin-bottom:12px;background:var(--rose);color:#1a0306;font-weight:700;font-size:13px;padding:4px 10px;border-radius:999px}
+@media(max-width:900px){.plans{grid-template-columns:minmax(0,1fr)}}
+
+.ai .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:center}
+.code{margin:0;font:14px/1.7 ui-monospace,SFMono-Regular,Menlo,monospace;background:#050505;border-radius:20px;border:1px solid var(--rule);padding:20px 22px;overflow-x:auto;white-space:pre;color:#c4c4c9;box-shadow:0 40px 120px -40px #8a8a9266}
+.code .x{background:#b03a4533;color:#ffd0d4;border-radius:4px;box-shadow:0 0 0 2px #b03a4555}
+.code .c{color:#8a8a92}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 28px}
+.chips span{padding:8px 14px;border-radius:999px;border:1px solid var(--rule);font-size:14.5px;color:#d6d6da}
+@media(max-width:900px){.ai .wrap{grid-template-columns:minmax(0,1fr)}}
+
+.contact{background:radial-gradient(80% 120% at 0% 100%,#2a2a2f,#0a0a0b 60%)}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:start}
+.contact h2{font-size:clamp(32px,4.2vw,56px)}
+.dossier{margin-top:28px;background:#050505;border:1px solid #c75b6444;border-radius:22px;overflow:hidden;box-shadow:0 40px 120px -40px #b03a4566}
+.dossier header{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding:14px 20px;border-bottom:1px solid var(--rule);font-size:14px;color:var(--mute)}
+.dossier header b{color:var(--rose);font-weight:600;display:inline-flex;align-items:center;gap:8px}
+.dossier header b i{width:8px;height:8px;border-radius:50%;background:var(--hot);animation:ping 1.6s infinite}
+.drows{display:grid;margin:0;padding:6px 20px 10px}
+.drow{display:grid;grid-template-columns:minmax(0,10em) minmax(0,1fr);gap:14px;padding:9px 0;border-bottom:1px dashed #ffffff14;font-size:15px;opacity:0;transform:translateX(-10px);transition:opacity .35s,transform .35s}
+.drow.in{opacity:1;transform:none}
+.drow dt{color:var(--mute)}
+.drow dd{margin:0;font:500 15px ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--ink);overflow-wrap:anywhere}
+.drow dd.hl{color:var(--rose)}
+.locked{padding:28px 20px;display:grid;gap:14px;justify-items:start}
+.locked p{margin:0;color:var(--mute);font-size:15px}
+.dh{margin:0;padding:16px 20px 0;font:600 13px "Manrope",sans-serif;color:var(--rose);letter-spacing:.02em}
+.rep{padding:10px 20px 16px;display:grid;gap:14px;justify-items:start}
+#heat{width:100%;height:150px;display:block;border-radius:12px;background:#0a0a0b}
+.vstats{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;width:100%}
+.vstats span{font-size:13px;color:var(--mute)}.vstats b{display:block;font:300 26px/1.1 "Manrope",sans-serif;color:var(--ink)}
+.lin{display:grid;gap:8px;width:100%}
+.lin div{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr) auto;gap:10px;align-items:center;font-size:14px;color:var(--mute)}
+.lin i{display:block;height:8px;border-radius:4px;background:linear-gradient(90deg,#8a8a92,#b03a45)}
+.lin em{font-style:normal;color:var(--ink);font-variant-numeric:tabular-nums}
+.vnote{margin:0;font-size:14px;color:var(--mute)}.vnote b{color:var(--rose)}.vnote a,.pw a{color:var(--rose)}
+.pw{padding:10px 20px 18px;display:grid;gap:12px}
+.pw p{margin:0;font-size:14.5px;color:#d6d6da}
+.pwrow{display:flex;gap:10px;flex-wrap:wrap}.pwrow input{flex:1 1 200px}
+.vrep{padding:10px 20px 6px;display:grid;gap:10px}
+.vf{border:1px solid #b03a4555;background:#b03a4512;border-radius:14px;padding:14px 16px;display:grid;gap:6px;justify-items:start}
+.vf b{font:600 16px/1.3 "Manrope",sans-serif}.vf p{margin:0;font-size:14.5px;color:#d6d6da}.vf a{color:var(--rose)}
+.vf.ok{border-color:#8a8a9266;background:#8a8a921a}.sev.med{background:#ffb86b}.sev.low{background:#c4c4c9}.vf.exp{border-color:#ffb86b55;background:#ffb86b0d}.vf .fx{font-size:13.5px;color:var(--mute)}.vgrid{display:grid;gap:10px;width:min(900px,100%)}@media(min-width:900px){.vgrid{grid-template-columns:1fr 1fr}}.okb{background:#c4c4c9;color:#0a0a0b}
+#pwres:empty{display:none}#pwres{padding:10px 14px;border-radius:10px;background:#ffffff0d}
+#pwres.bad{background:#b03a4526;color:#ffd0d4}#pwres.good{background:#8a8a9226}
+.priv{font-size:13px;color:var(--mute);padding:12px 20px 16px;border-top:1px solid var(--rule);margin:0;max-width:none}
+.priv a{color:var(--rose)}
+#consent{position:fixed;left:max(2vw,12px);right:max(2vw,12px);bottom:max(2vw,12px);z-index:30;max-width:560px;margin-inline:auto;background:#121214f2;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid #c75b6455;border-radius:20px;padding:20px 22px;box-shadow:0 30px 80px -20px #000;display:none}
+#consent.show{display:block;animation:up .45s cubic-bezier(.2,.9,.3,1.2)}
+@keyframes up{from{opacity:0;transform:translateY(30px)}}
+#consent h3{font-size:18px;margin:0 0 6px}
+#consent p{font-size:14.5px;color:#d6d6da;margin:0 0 14px}
+#consent p a{color:var(--rose)}
+#consent .row{display:flex;gap:10px;flex-wrap:wrap}
+form{display:grid;gap:14px;padding:clamp(20px,3vw,32px);border-radius:24px;background:#ffffff08;border:1px solid var(--rule)}
+label{display:grid;gap:6px;font-size:14.5px;color:var(--mute)}
+input,select,textarea{font:16px "Manrope",system-ui,sans-serif;padding:12px 14px;border-radius:12px;border:1px solid #ffffff26;background:#050505;color:var(--ink);min-height:48px;width:100%}
+textarea{min-height:110px;resize:vertical}
+.row2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+#sent{display:none;margin:0;background:var(--rose);color:#1a0306;border-radius:12px;padding:14px 16px;font-size:15px}
+@media(max-width:900px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.row2{grid-template-columns:minmax(0,1fr)}}
+/* blog */
+.blog{background:var(--bg2)}
+.bhead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px}
+.posts{display:flex;gap:18px;margin-top:40px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 22px;scrollbar-width:thin;scrollbar-color:#c75b6455 transparent;overscroll-behavior-x:contain;cursor:grab}
+.posts.drag{cursor:grabbing;scroll-snap-type:none}.posts.drag .post{pointer-events:none}
+.nav2{display:flex;gap:10px;align-items:center}
+.nav2 button{width:48px;height:48px;border-radius:50%;border:1px solid #ffffff40;background:#ffffff08;color:var(--ink);font-size:20px;cursor:pointer}
+.nav2 button:hover{border-color:var(--rose);color:var(--rose)}
+.dots{display:flex;gap:8px;justify-content:center;margin-top:6px}.dots i{width:8px;height:8px;border-radius:50%;background:#ffffff30;transition:background .3s,width .3s}.dots i.on{background:var(--rose);width:24px;border-radius:4px}
+.post,.fp,#reader article{--ink2:#1d1a17;--red:#9c1f35;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .27 0 0 0 0 .15 0 0 0 .22 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"),radial-gradient(140% 100% at 30% 0,#fbf6ea 0,#ece3cf 55%,#d9c9a6 100%);box-shadow:inset 0 0 0 1px #00000014,inset 0 0 60px #8a6a3a40,0 24px 50px -18px #000c,0 2px 6px #0006}
+.post{position:relative;display:flex;flex-direction:column;gap:8px;text-align:left;color:var(--ink2);border:0;border-radius:2px;overflow:hidden;cursor:pointer;padding:16px 18px 18px;flex:0 0 min(420px,86%);scroll-snap-align:start;rotate:var(--tilt,0deg);transition:translate .3s,rotate .3s,box-shadow .3s;font-family:"Old Standard TT",Georgia,serif;margin:14px 4px}
+.post::after,#reader article::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,transparent 49.8%,#00000014 50%,#ffffff40 50.15%,transparent 50.4%),linear-gradient(180deg,transparent 0,#0000000d 42%,#00000026 42.2%,#ffffff55 42.4%,transparent 43%,transparent 100%)}
+.post:hover,.post:focus-visible{translate:0 -8px;rotate:0deg;box-shadow:inset 0 0 0 1px #00000014,inset 0 0 60px #8a6a3a40,0 34px 60px -18px #000,0 0 0 2px var(--rose)}
+.np-ears{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:10px}
+.np-ear{font:400 9.5px/1.25 "Old Standard TT",serif;text-transform:uppercase;letter-spacing:.06em;border:1px solid var(--ink2);padding:4px 6px;text-align:center;max-width:92px}
+.np-ear:last-child{justify-self:end}
+.np-mast{font:400 clamp(24px,2.7vw,32px)/1 "UnifrakturMaguntia",serif;text-align:center;letter-spacing:.01em;white-space:nowrap}
+.np-line{display:flex;justify-content:space-between;gap:8px;font:400 10.5px/1.3 "Old Standard TT",serif;text-transform:uppercase;letter-spacing:.08em;padding:4px 0;border-top:3px double var(--ink2);border-bottom:1px solid var(--ink2)}
+.np-kick{font:700 11.5px/1 "Old Standard TT",serif;text-transform:uppercase;letter-spacing:.14em;color:var(--red);margin-top:4px}
+.post h3{margin:0;font:900 clamp(22px,2.2vw,27px)/1.06 "Playfair Display",Georgia,serif;letter-spacing:-.01em;color:var(--ink2)}
+.np-fig{margin:2px 0 0;display:grid;gap:4px}
+.np-fig .pic{position:relative;border:1px solid var(--ink2);overflow:hidden;aspect-ratio:2/1;background:#e8dfcb}
+.np-fig svg,.np-fig img{display:block;width:100%;height:100%;object-fit:cover}
+.np-fig img{filter:grayscale(1) sepia(.25) contrast(1.25) brightness(1.02);mix-blend-mode:multiply}
+.np-fig .pic:has(img)::after{content:"";position:absolute;inset:0;background:radial-gradient(circle,#1d1a1730 1px,transparent 1.4px) 0 0/4px 4px;mix-blend-mode:multiply}
+.np-fig figcaption{font:italic 400 12px/1.35 "Old Standard TT",serif;color:#3a332c;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;align-items:baseline}
+.np-fig figcaption small{font:normal 400 9.5px/1.2 "Old Standard TT",serif;text-transform:uppercase;letter-spacing:.08em;color:#5a5046;margin-left:auto}
+.post .np-cols{margin:4px 0 0;column-count:2;column-gap:16px;column-rule:1px solid #1d1a1750;font-size:14px;line-height:1.45;text-align:justify;hyphens:auto;color:var(--ink2)}
+.np-cols::first-letter{float:left;font:900 44px/.8 "Playfair Display",serif;padding:4px 6px 0 0}
+.np-inside{font:400 12.5px/1.35 "Old Standard TT",serif;border-top:1px solid var(--ink2);padding-top:7px}
+.np-inside b{font:700 10.5px/1 "Old Standard TT",serif;text-transform:uppercase;letter-spacing:.12em;color:var(--red);margin-right:6px}
+.np-more{font:700 11.5px/1 "Old Standard TT",serif;text-transform:uppercase;letter-spacing:.1em;border-top:3px double var(--ink2);padding-top:8px;display:flex;justify-content:space-between}
+@media(max-width:480px){.post .np-cols{column-count:1}.np-line>span:last-child,.np-ear{display:none}.np-ears{grid-template-columns:1fr}.post{padding:14px 15px 16px}.np-mast{white-space:normal}}
+/* end-np-cards */
+.meta{font-size:14px;color:var(--mute)}.meta b{color:var(--rose);font-weight:600}
+
+#reader{position:fixed;inset:0;z-index:20;background:var(--bg);overflow-y:auto;display:none}
+#reader.open{display:block}
+#reader .bar{position:sticky;top:0;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px max(5vw,16px);background:#0a0a0be6;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--rule)}
+#reader{background:radial-gradient(80% 60% at 50% 0,#1f1f23,var(--bg) 70%)}
+#reader article p{max-width:none}
+#reader article{position:relative;max-width:1180px;margin:clamp(20px,4vw,48px) auto 96px;padding:clamp(18px,3.5vw,44px);color:var(--ink2);border-radius:2px;font-family:"Old Standard TT",Georgia,serif}
+#reader article.spin{animation:spin .95s cubic-bezier(.2,.7,.2,1) both}
+@keyframes spin{0%{transform:rotate(-720deg) scale(.05);opacity:0}70%{opacity:1}88%{transform:rotate(4deg) scale(1.03)}100%{transform:none}}
+#reader .np-ears{grid-template-columns:150px 1fr 150px}
+#reader .np-ear{font-size:11px;max-width:none;padding:6px 8px}
+#reader .np-big{font:400 clamp(34px,5.6vw,78px)/1 "UnifrakturMaguntia",serif;text-align:center;margin:0}
+#reader .np-sub{text-align:center;font:italic 400 14px/1.4 "Old Standard TT",serif;margin:6px 0 8px}
+#reader .np-line{font-size:12px;border-top:3px double var(--ink2);border-bottom:3px double var(--ink2);padding:6px 0}
+.np-front{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:0 30px;margin-top:18px}
+.np-front>aside{border-left:1px solid var(--ink2);padding-left:24px}
+#reader .np-kick{display:block;margin:0 0 10px;font-size:13px}
+#reader h1{font:900 clamp(32px,4.6vw,60px)/1.02 "Playfair Display",Georgia,serif;letter-spacing:-.02em;max-width:none;margin:0;color:var(--ink2)}
+#reader .stand{hyphens:manual;font:italic 400 clamp(17px,1.7vw,21px)/1.45 "Playfair Display",serif;margin:14px 0 6px;color:#3a332c;text-align:left}
+#reader .byl{font-size:12px;text-transform:uppercase;letter-spacing:.12em;margin:10px 0 16px;padding:8px 0;border-top:1px solid var(--ink2);border-bottom:1px solid var(--ink2);text-align:left}
+#reader .np-fig{margin:0 0 20px}
+#reader .np-fig figcaption{font-size:13.5px}
+#reader .cols{column-count:2;column-gap:30px;column-rule:1px solid #1d1a1750}
+#reader h2{font:700 21px/1.2 "Playfair Display",serif;margin:1.1em 0 .4em;break-after:avoid;color:var(--ink2)}
+#reader p,#reader li{font-size:16.5px;line-height:1.6;color:var(--ink2);text-align:justify;hyphens:auto}
+#reader .cols>p:first-child::first-letter,#reader .facts+p::first-letter{float:left;font:900 64px/.8 "Playfair Display",serif;padding:6px 8px 0 0}
+#reader ul{padding-left:20px}
+.facts{border:2px solid var(--ink2);padding:12px 16px 14px;margin:0 0 18px;break-inside:avoid;background:#ffffff30}
+.facts h3{font:700 13px/1 "Old Standard TT",serif;text-transform:uppercase;letter-spacing:.14em;margin:0 0 10px;padding-bottom:8px;border-bottom:1px solid var(--ink2);color:var(--ink2)}
+.facts div{display:grid;gap:2px;padding:6px 0;border-bottom:1px dotted #1d1a1780}.facts div:last-child{border:0}
+.facts b{font:900 28px/1.05 "Playfair Display",serif;color:var(--red)}
+.facts span{font-size:14px;color:#3a332c}
+.also>h3{font:700 13px/1 "Old Standard TT",serif;text-transform:uppercase;letter-spacing:.14em;margin:0 0 12px;padding:8px 0;border-top:3px double var(--ink2);border-bottom:1px solid var(--ink2);text-align:center}
+.also a{display:block;color:inherit;text-decoration:none;padding:0 0 14px;margin-bottom:14px;border-bottom:1px solid #1d1a1760}
+.also a:last-of-type{border-bottom:0}
+.also .np-fig{margin:6px 0 8px}
+.also h4{font:700 19px/1.12 "Playfair Display",serif;margin:4px 0 6px}
+.also a:hover h4{color:var(--red);text-decoration:underline}
+#reader .also p{font-size:14px;line-height:1.45;margin:0 0 6px}
+.also .cont{font:italic 400 12px/1 "Old Standard TT",serif;color:var(--red)}
+.notice{border:1px solid var(--ink2);padding:12px;text-align:center;margin-top:8px}
+.notice b{display:block;font:400 26px/1 "UnifrakturMaguntia",serif;margin-bottom:6px}
+#reader .notice p{text-align:center;font-size:13.5px;margin:0 0 10px}
+.src{margin-top:24px;padding-top:12px;border-top:3px double var(--ink2)}
+.src h4{font:700 12px/1 "Old Standard TT",serif;text-transform:uppercase;letter-spacing:.14em;margin:0 0 8px}
+.src ol{margin:0;padding-left:20px;columns:2;column-gap:30px}
+#reader .src li{font-size:13px;line-height:1.45;text-align:left}
+.src a{color:var(--red)}
+@media(max-width:900px){.np-front{grid-template-columns:1fr}.np-front>aside{border-left:0;padding-left:0;margin-top:24px}}
+@media(max-width:760px){#reader .cols,.src ol{column-count:1;columns:1}#reader .np-ears{grid-template-columns:1fr}#reader .np-ear{display:none}}
+
+footer{padding:28px max(5vw,16px);border-top:1px solid var(--rule);color:var(--mute);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 32px;justify-content:space-between}
+/* watcher */
+.peek{position:relative;isolation:isolate;display:flex}
+.peek>.plan,.peek>.card,.peek>.dossier{position:relative;z-index:1;flex:1}
+.bandit{position:absolute;right:14%;top:0;width:132px;z-index:0;transform:translateY(6%);transition:transform .55s cubic-bezier(.2,.9,.3,1.25);pointer-events:none}
+.hands{position:absolute;right:calc(14% + 6px);top:-13px;width:120px;z-index:2;opacity:0;transform:translateY(16px);transition:opacity .25s,transform .35s;pointer-events:none}
+.peek:hover .bandit,.peek.watch .bandit{transform:translateY(-68%)}
+.peek:hover .hands,.peek.watch .hands{opacity:1;transform:none;transition-delay:.18s}
+.bandit .lid{transform-box:fill-box;transform-origin:center;animation:blink 4.5s infinite}
+@keyframes blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
+.bandit .pu{transition:transform .12s}
+.whisper{position:absolute;right:calc(14% + 140px);top:-46px;z-index:2;background:#050505;border:1px solid #c75b6455;color:var(--rose);font-size:13px;padding:6px 12px;border-radius:12px 12px 2px 12px;white-space:nowrap;opacity:0;transform:translateY(8px);transition:opacity .25s,transform .3s;pointer-events:none}
+.peek:hover .whisper,.peek.watch .whisper{opacity:1;transform:none;transition-delay:.45s}
+@media(max-width:520px){.whisper{display:none}}
+.peek.top{margin-top:30px}
+/* story */
+.story{position:relative;height:100vh;height:100dvh;background:#050505}
+html.slock,html.slock body{overflow:hidden;overscroll-behavior:none}
+.stage{position:relative;height:100%;overflow:hidden}
+.sbg{position:absolute;inset:0;pointer-events:none}
+.sbg.calm{background:radial-gradient(90% 70% at 30% 40%,#1f1f23,#050505 70%)}
+.sbg.red{background:radial-gradient(90% 80% at 50% 60%,#2a1013,#050505 70%);opacity:0;transition:opacity .8s}
+.ch{position:absolute;inset:0;z-index:1;display:grid;align-content:safe center;justify-items:start;gap:6px;padding:96px max(7vw,20px) 64px;max-width:1240px;margin:0 auto;overflow:hidden;scrollbar-width:none;opacity:0;visibility:hidden;transform:translateY(80px) scale(.92);transition:opacity .55s ease,transform .75s cubic-bezier(.2,.9,.3,1.2),visibility 0s .75s;pointer-events:none}
+.ch::-webkit-scrollbar{display:none}
+html.slock .ch.on{overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+.ch.past{transform:translateY(-80px) scale(1.05)}
+.ch.on{opacity:1;visibility:visible;transform:none;pointer-events:auto;transition:opacity .55s ease .1s,transform .75s cubic-bezier(.2,.9,.3,1.2) .1s,visibility 0s}
+.shint{position:absolute;left:50%;bottom:max(18px,env(safe-area-inset-bottom));transform:translateX(-50%);z-index:2;font-size:13px;color:var(--mute);letter-spacing:.04em;display:flex;gap:10px;align-items:center;pointer-events:none;transition:opacity .4s}
+.shint i{display:inline-block;width:18px;height:28px;border:2px solid #ffffff55;border-radius:10px;position:relative}.shint i:after{content:"";position:absolute;left:50%;top:5px;width:3px;height:6px;margin-left:-1.5px;border-radius:2px;background:var(--rose);animation:wh 1.6s ease-in-out infinite}@keyframes wh{60%{transform:translateY(8px);opacity:0}}
+.stage.last .shint{opacity:0}
+.ch .vf,.ch .sgrid>div,.ch .vnote{opacity:0;transform:translateY(40px) scale(.95);transition:opacity .6s ease,transform .7s cubic-bezier(.2,.9,.3,1.2)}
+.ch .vf.in,.ch .sgrid>div.in,.ch .vnote.in{opacity:1;transform:none}
+.ch .vnote{color:#e4e4e7;font-size:15px;line-height:1.55;margin-top:6px}
+.spot{justify-items:center;text-align:center;align-content:center}
+.stage.locked .spot{display:none}
+.spotline{font:300 clamp(38px,7vw,84px)/1.04 "Manrope",sans-serif;letter-spacing:-.035em;max-width:18ch;margin:0;color:#fff;text-shadow:0 0 60px #b03a4555;opacity:0;transform:translateY(90px) scale(.7);transition:opacity .8s ease,transform 1.1s cubic-bezier(.2,.9,.3,1.25)}
+.spotline em{font-style:normal;color:var(--hot)}
+.spotsub{font-size:clamp(18px,2.2vw,26px);color:var(--rose);max-width:34ch;margin:26px auto 0;opacity:0;transform:translateY(30px);transition:opacity .7s .6s,transform .8s .6s}
+.spot.on .spotline,.spot.on .spotsub{opacity:1;transform:none}
+@supports (animation-timeline:view()){@media (prefers-reduced-motion:no-preference){.spotline{animation:spotz linear both;animation-timeline:view();animation-range:entry 0% cover 50%}@keyframes spotz{from{scale:.8;letter-spacing:.02em}to{scale:1;letter-spacing:-.035em}}}}
+html.instory nav{backdrop-filter:none;-webkit-backdrop-filter:none;background:#0a0a0bf2}
+.kick{color:var(--rose);font-weight:600;font-size:15px;margin:0 0 10px}
+.wait{justify-items:center;text-align:center}
+.glitch{position:relative;font:600 clamp(64px,13vw,200px)/.95 "Manrope",sans-serif;letter-spacing:-.045em;margin:0;color:var(--ink)}
+.glitch:before,.glitch:after{content:attr(data-t);position:absolute;inset:0;opacity:0}
+.ch.on .glitch:before{color:#b03a45;animation:g1 2.6s steps(1) infinite;opacity:.8}
+.ch.on .glitch:after{color:#8a8a92;animation:g2 2.6s steps(1) infinite;opacity:.8}
+@keyframes g1{0%,86%,100%{clip-path:inset(100% 0 0 0);transform:none}88%{clip-path:inset(10% 0 60% 0);transform:translate(-6px,-2px)}91%{clip-path:inset(55% 0 20% 0);transform:translate(5px,1px)}94%{clip-path:inset(30% 0 45% 0);transform:translate(-3px,0)}}
+@keyframes g2{0%,86%,100%{clip-path:inset(100% 0 0 0);transform:none}89%{clip-path:inset(65% 0 10% 0);transform:translate(6px,2px)}92%{clip-path:inset(15% 0 70% 0);transform:translate(-5px,-1px)}95%{clip-path:inset(40% 0 35% 0);transform:translate(3px,0)}}
+#tw:after{content:"";display:inline-block;width:.06em;height:.8em;margin-left:.04em;background:var(--rose);vertical-align:-.05em;animation:cur 1s steps(1) infinite}
+@keyframes cur{50%{opacity:0}}
+.olt{font:300 clamp(34px,5.4vw,80px)/1.05 "Manrope",sans-serif;letter-spacing:-.03em;margin:18px 0 0;opacity:0;transform:translateY(20px);transition:opacity .7s 1.2s,transform .8s 1.2s}
+.olt2{font-size:clamp(19px,2.2vw,28px);color:var(--rose);max-width:30ch;margin:22px 0 0;opacity:0;transform:translateY(20px);transition:opacity .7s 1.9s,transform .8s 1.9s}
+.ch.on .olt,.ch.on .olt2{opacity:1;transform:none}
+.eyes{display:inline-block;animation:peep 2.2s ease-in-out infinite}
+@keyframes peep{0%,100%{transform:translateX(0)}30%{transform:translateX(-.12em)}60%{transform:translateX(.12em)}}
+.sh{font:300 clamp(34px,6vw,84px)/1.04 "Manrope",sans-serif;letter-spacing:-.03em;max-width:17ch;margin:0 0 18px}
+.huge{font:200 clamp(44px,9vw,140px)/1 "Manrope",sans-serif;letter-spacing:-.04em;overflow-wrap:anywhere;margin-bottom:16px}
+.sp{font-size:clamp(17px,1.6vw,21px);color:var(--mute);max-width:54ch;margin:0 0 10px}
+.sp a{color:var(--rose)}
+.big2{color:var(--ink);font-size:clamp(22px,2.6vw,32px)}
+.gate{display:grid;gap:14px;justify-items:start;margin-top:14px;padding:20px;border-radius:18px;background:#ffffff08;border:1px solid var(--rule);max-width:640px}
+.gate .sp{font-size:15px;margin:0}
+.stage:not(.locked) .gate{display:none}
+.stage.locked .hint{display:none}
+.hint{margin-top:20px}
+.lk{display:none;color:var(--mute);font-size:18px}
+.stage.locked .dv{display:none}.stage.locked .lk{display:block}
+.sgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));align-items:start;gap:12px;width:min(900px,100%)}
+.sgrid div{background:#ffffff08;border:1px solid var(--rule);border-radius:16px;padding:14px 16px}
+.sgrid span{display:block;font-size:13px;color:var(--mute)}
+.sgrid b{font:500 17px/1.3 "Manrope",sans-serif;overflow-wrap:anywhere}
+.batt{position:relative;width:min(340px,70vw);height:110px;border:4px solid var(--ink);border-radius:18px;padding:8px;margin-bottom:22px}
+.batt:after{content:"";position:absolute;right:-16px;top:34px;width:10px;height:34px;border-radius:0 6px 6px 0;background:var(--ink)}
+.batt i{display:block;height:100%;width:0;border-radius:8px;background:linear-gradient(90deg,#b03a45,#c75b64);transition:width 1.4s cubic-bezier(.2,.8,.2,1)}
+.batt.none{display:none}
+.batt i.chg{background:linear-gradient(90deg,#c98a90,#c75b64);animation:chg 1.6s ease-in-out infinite}@keyframes chg{50%{opacity:.6}}
+#heat{width:100%;max-width:900px;height:170px;display:block;border-radius:14px;background:#0a0a0b;margin-bottom:16px}
+.vstats{max-width:900px}
+.lin{max-width:900px;margin-top:14px}
+.climax{justify-items:start}
+.ch .vrep{padding:0}
+.climax h2{font:300 clamp(40px,7vw,104px)/1.02 "Manrope",sans-serif;letter-spacing:-.035em;max-width:15ch;margin:10px 0 18px}
+.climax h2 em{color:var(--hot)}
+.c1{font-size:clamp(18px,2vw,24px);color:var(--ink);margin:0}
+.cl{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .8s}
+.ch.on .cl{opacity:1;transform:none}
+.ch.on .c2{transition-delay:.5s}.ch.on .c3{transition-delay:1.1s}.ch.on .c4{transition-delay:1.5s}
+.rail{position:absolute;right:max(2.5vw,10px);top:50%;transform:translateY(-50%);display:grid;gap:10px;z-index:2}
+.rail i{width:6px;height:6px;border-radius:3px;background:#ffffff30;transition:height .3s,background .3s}
+.rail i.on{height:24px;background:var(--rose)}
+.sbandit{position:absolute;right:7vw;bottom:-8px;z-index:3;width:clamp(120px,16vw,240px);transform:translateY(80%);transition:transform .8s cubic-bezier(.2,.9,.3,1.2);z-index:1;pointer-events:none}
+.stage.watching .sbandit{transform:translateY(22%)}
+.sbandit .spu{transition:transform .12s}
+@media(max-width:700px){.sbandit{right:4vw;width:96px}.ch{padding-bottom:110px;padding-top:110px}.shint span{display:none}}
+/* progress + urgency */
+#prog{position:absolute;left:0;right:0;bottom:-1px;height:3px;z-index:11;will-change:transform;background:linear-gradient(90deg,#8a8a92,#c75b64,#b03a45);transform-origin:0 50%;transform:scaleX(0)}
+.urgent{background:var(--bg);text-align:left}
+.urgent p.big{font:300 clamp(34px,5.6vw,80px)/1.08 "Manrope",sans-serif;letter-spacing:-.025em;max-width:22ch;margin:0}
+.urgent p.big b{font-weight:600;color:var(--hot)}
+.urgent small{display:block;margin-top:28px;color:var(--mute);font-size:14px}
+.urgent small a{color:var(--rose)}
+@supports (animation-timeline: view()){@media(prefers-reduced-motion:no-preference){
+  @keyframes grow{to{transform:scaleX(1)}}
+  .rv{animation:rv linear both;animation-timeline:view();animation-range:entry 0% cover 28%}
+  @keyframes rv{from{opacity:0;transform:translateY(70px) scale(.94)}to{opacity:1;transform:none}}
+  .rl{animation:rl linear both;animation-timeline:view();animation-range:entry 0% cover 30%}
+  @keyframes rl{from{opacity:0;transform:translateX(-80px)}to{opacity:1;transform:none}}
+  [dir=rtl] .rl{animation-name:rlr}@keyframes rlr{from{opacity:0;transform:translateX(80px)}to{opacity:1;transform:none}}
+  .rz{animation:rz linear both;animation-timeline:view();animation-range:entry 0% cover 40%}
+  @keyframes rz{from{opacity:0;transform:scale(.7) rotate(-25deg)}to{opacity:1;transform:none}}
+  .hero .wrap{animation:out linear both;animation-timeline:view();animation-range:exit 0% exit 80%}
+  @keyframes out{to{opacity:0;transform:translateY(-90px)}}
+  .urgent{view-timeline:--u}
+  .urgent .w{opacity:.12;animation:lit linear both;animation-timeline:--u;animation-range:cover calc(18% + var(--i)*2.2%) cover calc(22% + var(--i)*2.2%)}
+  @keyframes lit{to{opacity:1}}
+  .post{animation:card linear both;animation-timeline:view(inline);animation-range:entry 0% entry 100%}
+  @keyframes card{from{opacity:.35;scale:.88}to{opacity:1;scale:1}}
+}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}.marq div{padding-left:0}}
+
+/* less template, same mood */
+nav,#consent,#reader .bar{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+nav{background:#0a0a0bf2}#consent{background:#121214}#reader .bar{background:#0a0a0b}
+h1{font-weight:300;letter-spacing:-.04em}h2{font-weight:400;letter-spacing:-.035em}h1 em,h2 em{font-weight:700}
+.btn{border-radius:8px;font-weight:600}.btn.hot:hover{box-shadow:none}
+.card{border-radius:14px;box-shadow:none}.front{border-radius:6px}.plan{border-radius:14px}.plan.best{border-radius:4px}
+form,.dossier{border-radius:12px}.code{border-radius:10px;box-shadow:none}
+.chips span{border-radius:6px}.vf{border-radius:8px}.sgrid div{border-radius:8px}.gate{border-radius:10px}#heat{border-radius:6px}
+.badge,.sev{border-radius:4px}
+.band{padding-block:clamp(56px,8.5vw,124px)}
+.hero h1{text-shadow:none}.spotline{text-shadow:none}
+.lang select{border-radius:8px}
+.verify{background:var(--rose);border-radius:6px}
+.front:before{display:none}.front{border-top:2px solid var(--c)}
+h1{letter-spacing:-.025em}h2{letter-spacing:-.02em}.glitch,.spotline,.huge,.sh{letter-spacing:-.02em}
+body:not(.pg-blog) #frontpage,body:not(.pg) #contact .back,body:not(.pg) #blog .back,body.pg-blog .home-only{display:none}
+.morelink{display:inline-block;margin-top:18px;color:var(--rose);font-weight:600;text-decoration:none}.morelink:hover{text-decoration:underline}
+body.pg-contact>:not(nav):not(#contact):not(footer):not(#consent):not(script):not(#reader){display:none!important}
+body.pg-blog>:not(nav):not(#blog):not(footer):not(#consent):not(script):not(#reader){display:none!important}
+body.pg-contact #contact,body.pg-blog #blog{min-height:100svh;padding-top:clamp(120px,13vw,170px)}
+.back{display:inline-block;grid-column:1/-1;justify-self:start;color:var(--mute);text-decoration:none;font-size:15px;margin-bottom:8px}.back:hover{color:var(--rose)}
+
+/* blog page: newsstand front page */
+.fp{position:relative;--ink2:#1d1a17;--red:#9c1f35;color:var(--ink2);margin:18px 0 56px;padding:clamp(16px,3vw,36px);border-radius:2px;font-family:"Old Standard TT",Georgia,serif;rotate:-.4deg}
+.fp .np-big{font:400 clamp(40px,8vw,104px)/1 "UnifrakturMaguntia",serif;text-align:center;margin:0}
+.fp .np-sub{text-align:center;font:italic 400 14px/1.4 "Old Standard TT",serif;margin:6px 0 8px;max-width:none}
+.fp .np-line{font-size:12px;border-top:3px double var(--ink2);border-bottom:3px double var(--ink2);padding:6px 0}
+.fp-grid{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:0 28px;margin-top:18px}
+.fp-lead{display:block;color:inherit;text-decoration:none;cursor:pointer}
+.fp-lead h3{font:900 clamp(32px,4.6vw,64px)/1 "Playfair Display",serif;letter-spacing:-.02em;margin:6px 0 12px;color:var(--ink2)}
+.fp-lead:hover h3,.fp-side a:hover h4{color:var(--red)}
+.fp-lead .stand{font:italic 400 clamp(17px,1.7vw,21px)/1.4 "Playfair Display",serif;margin:0 0 14px;color:#3a332c;max-width:none}
+.fp-lead .cols{column-count:2;column-gap:24px;column-rule:1px solid #1d1a1750;font-size:15.5px;line-height:1.55;text-align:justify;hyphens:auto;max-width:none;margin:12px 0 8px}
+.fp-lead .cols::first-letter{float:left;font:900 58px/.8 "Playfair Display",serif;padding:6px 8px 0 0}
+.fp-more{font:italic 400 13px "Old Standard TT",serif;color:var(--red)}
+.fp-side{border-left:1px solid var(--ink2);padding-left:22px;display:grid;align-content:start}
+.fp-side a{display:block;color:inherit;text-decoration:none;padding:0 0 14px;margin-bottom:14px;border-bottom:1px solid #1d1a1760}
+.fp-side a:last-child{border:0;margin:0}
+.fp-side h4{font:700 21px/1.12 "Playfair Display",serif;margin:4px 0 6px}
+.fp-side p{font-size:14px;line-height:1.45;margin:0 0 6px;max-width:none}
+.fp-nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));border-top:3px double var(--ink2);margin-top:18px;padding-top:12px;gap:12px}
+.fp-nums div{border-left:1px solid #1d1a1760;padding-left:12px}.fp-nums div:first-child{border:0;padding:0}
+.fp-nums b{display:block;font:900 30px/1 "Playfair Display",serif;color:var(--red)}
+.fp-nums span{font-size:13px;color:#3a332c}
+.fp-nums h5{grid-column:1/-1;margin:0;font:700 12px/1 "Old Standard TT",serif;text-transform:uppercase;letter-spacing:.14em}
+.fp-stamp{position:absolute;right:clamp(12px,4vw,44px);top:clamp(12px,3vw,30px);rotate:9deg;border:3px solid var(--red);color:var(--red);font:700 12px/1.2 "Old Standard TT",serif;text-transform:uppercase;letter-spacing:.12em;padding:6px 10px;opacity:.85}
+@media(max-width:820px){.fp-grid{grid-template-columns:1fr}.fp-side{border:0;padding:0;margin-top:22px;border-top:3px double var(--ink2);padding-top:14px}.fp-lead .cols{column-count:1}.fp{rotate:0deg}.fp-stamp{display:none}}
+/* article extras */
+.rprog{position:sticky;top:64px;height:4px;background:#ffffff14;z-index:3}.rprog i{display:block;height:100%;background:#9c1f35;transform-origin:0 50%;transform:scaleX(0)}
+#reader .bar{z-index:4}
+.pq{break-inside:avoid;margin:16px 0 20px;padding:14px 0;border-top:3px solid var(--ink2);border-bottom:1px solid var(--ink2);font:italic 700 clamp(22px,2.3vw,28px)/1.2 "Playfair Display",serif;color:var(--red);position:relative}
+.pq:before{content:"\201C";font:900 72px/0 "Playfair Display",serif;vertical-align:-.42em;margin-right:4px;color:var(--ink2)}
+.steps{break-inside:avoid;margin:10px 0 18px;padding:12px 14px;border:2px solid var(--ink2);background:#ffffff26}
+.steps h5,.tl h5{margin:0 0 10px;font:700 12px/1 "Old Standard TT",serif;text-transform:uppercase;letter-spacing:.14em}
+.steps ol{list-style:none;margin:0;padding:0;counter-reset:s}
+.steps li{counter-increment:s;position:relative;padding:8px 10px 8px 40px;border:1px solid var(--ink2);background:#fffaf0;font:700 15px/1.3 "Old Standard TT",serif!important;text-align:left!important;opacity:0;translate:-14px 0;transition:opacity .4s,translate .5s}
+.steps li:before{content:counter(s);position:absolute;left:0;top:0;bottom:0;width:30px;display:grid;place-items:center;background:var(--ink2);color:#efe9dc;font:900 15px "Playfair Display",serif}
+.steps li+li{margin-top:22px}.steps li+li:after{content:"\2193";position:absolute;left:50%;top:-22px;font:700 16px/22px serif;color:var(--red)}
+.steps li:last-child{background:var(--red);color:#fff;border-color:var(--red)}.steps li:last-child:before{background:#5a0f1d}
+.steps.on li{opacity:1;translate:0 0}
+.tl{margin:26px 0 4px;padding-top:12px;border-top:3px double var(--ink2)}
+.tl ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));position:relative}
+.tl ol:before{content:"";position:absolute;left:0;right:0;top:9px;height:2px;background:var(--ink2)}
+.tl li{position:relative;padding:26px 14px 0 0;opacity:0;translate:0 12px;transition:opacity .5s,translate .5s}
+.tl li:before{content:"";position:absolute;left:0;top:3px;width:14px;height:14px;border-radius:50%;background:#efe9dc;border:3px solid var(--red)}
+.tl b{display:block;font:900 18px/1.1 "Playfair Display",serif;color:var(--red);margin-bottom:4px}
+#reader .tl span{font-size:14px;line-height:1.4;display:block}
+.tl.on li{opacity:1;translate:0 0}
+@media(max-width:760px){.tl ol{grid-template-columns:1fr;padding-left:6px}.tl ol:before{left:12px;right:auto;top:0;bottom:0;width:2px;height:auto}.tl li{padding:0 0 16px 34px}.tl li:before{left:5px;top:2px}}
+@media(prefers-reduced-motion:reduce){.steps li,.tl li{opacity:1;translate:none}}
+#reader .steps li:last-child{color:#fff}
+
+/* clients */
+.clients{padding:clamp(36px,5vw,64px) max(5vw,16px);border-bottom:1px solid var(--rule)}
+.clients .wrap{display:grid;grid-template-columns:auto 1fr;gap:12px 40px;align-items:center}
+.ck{margin:0;color:var(--rose);font-weight:600;font-size:14px;letter-spacing:.04em;text-transform:uppercase}
+.clist{display:flex;flex-wrap:wrap;gap:14px 44px;align-items:center}
+.clist a{font:600 clamp(22px,2.6vw,32px)/1.1 "Manrope",sans-serif;letter-spacing:-.02em;color:var(--ink);text-decoration:none;opacity:.88;transition:opacity .2s,color .2s}
+.clist a:hover{opacity:1;color:var(--rose)}.clist a span{color:var(--mute);font-weight:400}
+.cnote{grid-column:1/-1;margin:4px 0 0;color:var(--mute);font-size:15px;max-width:70ch}
+@media(max-width:700px){.clients .wrap{grid-template-columns:1fr}}
+/* plan badges */
+.pbadge{position:absolute;top:-26px;right:22px;width:92px;height:92px;filter:drop-shadow(0 8px 18px #0008);transition:rotate .5s cubic-bezier(.2,.9,.3,1.3)}
+.plan:hover .pbadge{rotate:-12deg}
+.plan.has-badge h3{padding-right:90px}
+@media(max-width:480px){.pbadge{width:74px;height:74px;top:-20px;right:14px}}
+
+.swallow{padding:clamp(56px,9vw,110px) max(5vw,20px)}
+.swgrid{display:grid;grid-template-columns:auto 1fr;gap:clamp(28px,5vw,64px);align-items:center;max-width:980px}
+.swicon{width:clamp(96px,14vw,150px);height:auto;filter:drop-shadow(0 0 28px #b03a4540)}
+.swallow h2{font:600 clamp(30px,4.4vw,50px)/1.08 "Manrope",sans-serif;margin:6px 0 18px;letter-spacing:-.02em}
+.swallow h2 em{font-style:normal;color:var(--hot)}
+.swallow p:not(.ck){color:var(--mute);font-size:clamp(16px,1.5vw,18.5px);line-height:1.65;margin:0 0 12px;max-width:60ch}
+.swallow i{color:var(--ink);font-style:italic}
+@media(max-width:640px){.swgrid{grid-template-columns:1fr}.swicon{width:84px}}
+.hud{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-top:0;padding-top:0}
+.hud span{padding:18px 22px 4px 0;border-top:2px solid var(--rule);line-height:1.45}
+.hud span:first-child{border-top-color:var(--hot)}
+.hud span+span{padding-left:22px;border-left:1px solid var(--rule)}
+.hud b{font-weight:400;margin-bottom:6px}
+@media(max-width:820px){.hud{grid-template-columns:1fr 1fr;row-gap:18px}.hud span:nth-child(3){padding-left:0;border-left:0}}
+
+.swallow p.swpunch{font:600 clamp(24px,3.2vw,38px)/1.2 "Manrope",sans-serif;color:var(--ink);letter-spacing:-.015em;margin:26px 0 0;padding:6px 0 6px 20px;border-left:4px solid var(--hot);max-width:none}
+.swallow p.swpunch em{font-style:normal;color:var(--hot);background:linear-gradient(transparent 62%,#b03a4533 62%);padding:0 2px}
+/* bandit peeks from the left */
+.bandit{right:auto;left:14%}.hands{right:auto;left:calc(14% + 6px)}.whisper{right:auto;left:calc(14% + 140px)}
+/* calmer buttons */
+.btn{min-height:46px;font-weight:500;transition:background-color .2s,border-color .2s}
+.btn.hot{background:#b03a451f;border-color:#b03a4599;color:#fff}
+.btn.hot:hover{transform:none;box-shadow:none;background:#b03a4540;border-color:#b03a45}
+.btn.line{background:transparent;border-color:#ffffff30}
+.btn.line:hover{border-color:#ffffff80}
+.whisper{top:-80px;left:calc(14% + 96px)}
+#vrep .vgrid{grid-template-columns:1fr;max-width:600px}
+.hud b{font-size:clamp(24px,2.3vw,36px)}
+/* smooth buttons, no glowing borders */
+.btn{border:0;box-shadow:none}
+.btn.hot{background:#c81e2c;color:#fff;border:0}
+.btn.hot:hover{background:#d92837;border:0;box-shadow:none}
+.btn.line{background:#ffffff0d;border:0;color:var(--ink)}
+.btn.line:hover{background:#ffffff1a;border:0}
+.btn:focus-visible{outline:2px solid #ffffff80;outline-offset:2px}
+/* star-burst buttons, adapted from Uiverse.io by MuhammadHasann (MIT); muted palette */
+.btn{position:relative;border:3px solid transparent;border-radius:8px;box-shadow:none;transition:background-color .3s ease-in-out,color .3s ease-in-out,border-color .3s}
+.btn.hot{background:#8e2c35;border-color:#8e2c35;color:#f3e6e7}
+.btn.hot:hover{background:#8e2c35;border-color:#8e2c35;color:#f3e6e7;box-shadow:none;transform:none}
+.btn.line{background:#ffffff0f;border:3px solid #ffffff00;color:var(--ink)}
+.btn.line:hover{background:#ffffff0f;border-color:#ffffff00;color:var(--ink);transform:none}
+.btn .st{position:absolute;height:auto;z-index:-5;opacity:0;pointer-events:none;line-height:0;filter:drop-shadow(0 0 0 #fff)}
+.btn .st svg{display:block;width:100%;height:auto;fill:#f4eeee}
+.btn .s1{top:20%;left:20%;width:25px;transition:all 1s cubic-bezier(.05,.83,.43,.96)}
+.btn .s2{top:45%;left:45%;width:15px;transition:all 1s cubic-bezier(0,.4,0,1.01)}
+.btn .s3{top:40%;left:40%;width:5px;transition:all 1s cubic-bezier(0,.4,0,1.01)}
+.btn .s4{top:20%;left:40%;width:8px;transition:all .8s cubic-bezier(0,.4,0,1.01)}
+.btn .s5{top:25%;left:45%;width:15px;transition:all .6s cubic-bezier(0,.4,0,1.01)}
+.btn .s6{top:5%;left:50%;width:5px;transition:all .8s ease}
+.btn:hover .st{z-index:2;opacity:1;filter:drop-shadow(0 0 6px #ffffff55)}
+.btn:hover .s1{top:-80%;left:-30%}
+.btn:hover .s2{top:-25%;left:10%}
+.btn:hover .s3{top:55%;left:25%}
+.btn:hover .s4{top:30%;left:80%}
+.btn:hover .s5{top:25%;left:115%}
+.btn:hover .s6{top:5%;left:60%}
+@media(hover:none){.btn.hot:hover{background:#8e2c35;color:#f3e6e7}.btn.line:hover{background:#ffffff0f;border-color:#ffffff00}.btn:hover .st{opacity:0}}
+@media(prefers-reduced-motion:reduce){.btn .st{display:none}}
+.btn{white-space:nowrap;transform:none!important;backface-visibility:hidden}
+.btn .st{will-change:top,left,opacity}
+.plan .btn{padding:0 14px;font-size:15px;width:100%}
+.plan .btn{align-self:stretch}
+@media(min-width:900px) and (max-width:1180px){.plans{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.plans>:last-child{grid-column:1/-1}}
+
+.ringwrap{position:relative;width:min(420px,100%);aspect-ratio:1;margin:26px 0 30px}
+.ring{width:100%;height:100%;overflow:visible;display:block}
+.ring g{cursor:pointer;outline:none;transition:transform .4s cubic-bezier(.2,.9,.3,1.35)}
+.ring path{fill:#161619;stroke:#2a2a2f;stroke-width:1;transition:fill .3s,stroke .3s}
+.ring text{fill:#d6d6da;font:500 13px "Manrope",sans-serif;text-anchor:middle;dominant-baseline:middle;pointer-events:none;transition:fill .3s}
+.ring g.on{transform:translate(var(--dx),var(--dy)) scale(1.04)}
+.ring g.on path{fill:#8e2c35;stroke:#a8434c}
+.ring g.on text{fill:#fff}
+.ring .hub{fill:#0f0f11;stroke:#2a2a2f}
+.rcore{position:absolute;inset:27%;display:grid;place-content:center;text-align:center;gap:6px;pointer-events:none;padding:0 6px}
+.rcore b{font:600 clamp(16px,2vw,19px)/1.2 "Manrope",sans-serif;color:var(--ink)}
+.rcore span{font-size:clamp(12px,1.4vw,13.5px);line-height:1.4;color:var(--mute)}
+@media(prefers-reduced-motion:reduce){.ring g{transition:none}}
+
+.hdeck{width:min(900px,100%);margin-top:6px}
+.hstrip{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 48px)/5);gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:4px 2px 6px;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch}
+.hstrip::-webkit-scrollbar{display:none}
+.hstrip>div{scroll-snap-align:start;height:122px;background:#ffffff08;border:1px solid var(--rule);border-radius:10px;padding:12px 14px;display:flex;flex-direction:column;gap:3px;overflow:hidden;text-align:left}
+.ch .hstrip>div{opacity:0;transform:translateY(24px) scale(.96);transition:opacity .5s ease,transform .6s cubic-bezier(.2,.9,.3,1.2)}
+.ch .hstrip>div.in{opacity:1;transform:none}
+.hstrip i{font:500 11px/1 ui-monospace,monospace;color:var(--rose);font-style:normal;opacity:.75;margin-bottom:6px}
+.hstrip span{font-size:12.5px;color:var(--mute)}
+.hstrip b{font:500 15px/1.3 "Manrope",sans-serif;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere}
+.hnav{display:flex;align-items:center;gap:14px;margin-top:12px}
+.hbtn{width:34px;height:34px;border-radius:50%;border:1px solid var(--rule);background:#ffffff08;color:var(--ink);font-size:20px;line-height:1;cursor:pointer;display:grid;place-items:center;padding:0 0 2px}
+.hbtn:disabled{opacity:.3;cursor:default}
+.hdots{display:flex;gap:6px}
+.hdots i{width:6px;height:6px;border-radius:3px;background:#ffffff26;cursor:pointer;transition:width .3s,background .3s}
+.hdots i.on{width:14px;background:var(--rose)}
+@media(max-width:900px){.hstrip{grid-auto-columns:calc((100% - 24px)/3)}}
+@media(max-width:600px){.ch .hdeck{width:calc(100vw - 58px)!important;max-width:calc(100vw - 58px)}.hstrip{grid-auto-columns:46%}.hstrip>div{height:112px}.hstrip b{-webkit-line-clamp:2}}
+.clist a{display:inline-flex;align-items:center;gap:14px}
+.clist a em{font-style:normal}
+.cbadge{width:clamp(42px,4.2vw,54px);height:auto;flex:none;filter:drop-shadow(0 4px 10px #0008);transition:transform .3s cubic-bezier(.2,.9,.3,1.3)}
+.clist a:hover .cbadge{transform:rotate(-8deg) scale(1.08)}
+.cta{align-items:center}
+.hbadges{display:inline-flex;align-items:center;margin-left:6px;text-decoration:none}
+.hbadges img{width:50px;height:50px;filter:drop-shadow(0 4px 10px #0009);transition:transform .35s cubic-bezier(.2,.9,.3,1.3)}
+.hbadges img+img{margin-left:-12px}
+.hbadges:hover img:first-child{transform:translateX(-6px) rotate(-10deg)}
+.hbadges:hover img:last-child{transform:translateX(6px) rotate(10deg)}
+/* red buttons: pitch black centre fading to red at the edges */
+.btn.hot,.btn.hot:hover{isolation:isolate;background:linear-gradient(90deg,#c46a2f,#a8452f 40%,#8e2c35);border:0;color:#f3e6e7;box-shadow:none}
+.btn.hot::before{content:"";position:absolute;inset:4px 7px;border-radius:6px;background:#000;filter:blur(5px);z-index:-1;pointer-events:none}
+.swallow p.swpunch em{color:#d9823f;background:linear-gradient(transparent 62%,#c46a2f33 62%)}
+.swallow p.swpunch{border-left-color:#c46a2f}
+.creds{display:flex;flex-wrap:wrap;align-items:center;gap:10px 12px;margin-top:22px}
+.creds .ck{font-size:12px;margin-right:4px}
+.cred{display:inline-flex;align-items:center;gap:8px;padding:6px 12px 6px 8px;border:1px solid var(--rule);border-radius:8px;background:#ffffff06;text-decoration:none;color:var(--ink)}
+.cred i{width:22px;height:22px;border-radius:50%;background:radial-gradient(circle,#0000 45%,#c46a2f 47%,#8e2c35 100%);flex:none}
+.cred img{width:26px;height:26px}
+.cred b{font:600 13.5px "Manrope",sans-serif}
+.cred small{font-size:12px;color:var(--mute)}
+.cred{padding:6px 14px 6px 6px;gap:10px;border-radius:10px}
+.cred svg{flex:none;filter:drop-shadow(0 4px 8px #0008);transition:transform .3s cubic-bezier(.2,.9,.3,1.3)}
+.cred:hover svg{transform:rotate(-6deg) scale(1.06)}
+.cred>span{display:grid;gap:1px}
+@media(max-width:600px){.cred svg{width:44px;height:48px}.cred{padding:4px 10px 4px 4px}}
+/* credentials: one tidy row of equal tiles */
+.creds{display:block;margin-top:24px}
+.creds .ck{display:block;margin:0 0 10px}
+.crow{display:grid;grid-template-columns:repeat(5,92px);gap:10px}
+.crow .cred{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:6px;padding:10px 6px 8px;text-align:center;border-radius:10px;height:118px}
+.crow .cred svg{width:52px;height:57px}
+.crow .cred>span{display:grid;gap:0;justify-items:center}
+.crow .cred b{font-size:13px;line-height:1.2}
+.crow .cred small{font-size:11px}
+@media(max-width:600px){.crow{grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}.crow .cred{height:96px;padding:8px 2px 6px}.crow .cred svg{width:40px;height:44px}.crow .cred b{font-size:11.5px}.crow .cred small{font-size:10px}}
+/* credentials marquee */
+.cmarq{padding:14px 0;white-space:nowrap}
+.cmarq div{animation:none;padding-left:0}
+.cmarq div.ctrack{display:inline-flex;animation:cmq 38s linear infinite;width:max-content}
+.cmarq:hover .ctrack{animation-play-state:paused}
+@keyframes cmq{to{transform:translateX(-50%)}}
+.cgrp{display:inline-flex;align-items:center;gap:44px;padding-right:44px}
+.cgrp .ck{font:600 12px "Manrope",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--rose)}
+.ctile{display:inline-flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
+.ctile svg,.ctile img{width:46px;height:50px;flex:none;filter:drop-shadow(0 4px 8px #0008)}
+.ctile>span{display:grid;gap:1px;text-align:left}
+.ctile b{font:600 clamp(16px,1.6vw,20px)/1.1 "Manrope",sans-serif}
+.ctile small{font:400 12px "Manrope",sans-serif;color:var(--mute)}
+@media(prefers-reduced-motion:reduce){.cmarq{overflow-x:auto}}
+.cmarq span{margin-right:0}.cmarq div.cgrp{display:inline-flex;align-items:center}.cmarq b{color:var(--rose)}
+@media(max-width:600px){.cgrp{gap:26px;padding-right:26px}.ctile svg{width:32px!important;height:35px!important}.ctile b{font-size:14px!important}.ctile small{font-size:10px!important}.cmarq{padding:10px 0}}
+.swallow{position:relative}
+#swhome{transition:opacity .5s}
+.swicon.empty #swhome{opacity:.12}
+.swfly{position:absolute;left:0;top:0;width:60px;height:54px;pointer-events:none;opacity:0;z-index:3;will-change:transform}
+.swfly svg{width:100%;height:100%;display:block;overflow:visible}
+.swfly path{fill:#ff2a3d;stroke:#0b0b0c;stroke-width:5;paint-order:stroke;stroke-linejoin:round}
+.swallow p.swpunch em{transition:text-shadow .6s}
+.swallow p.swpunch em.lit{text-shadow:0 0 18px #d9823f99}
+.verify{background:#fff!important;color:#0b0b0c}
+.verify h3{color:#0b0b0c}
+.verify p{color:#3a3a40}
+.analyst{width:clamp(180px,24vw,300px);margin:0;flex:none}.analyst img{width:100%;height:auto;display:block}.analyst figcaption{font:400 10.5px "Manrope",sans-serif;color:#8a8a90;margin-top:6px}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="CyberNet home"><img class="lg-full" src="logo/cybernet-logo-horizontal-dark.svg" alt="CyberNet" width="138" height="38"><img class="lg-icon" src="logo/cybernet-icon-dark.svg" alt="CyberNet" width="34" height="34"></a>
+    <ul>
+      <li><a href="#approach">Methodology</a></li>
+      <li><a href="#fronts">Coverage</a></li>
+      <li><a href="#pricing">Pricing</a></li>
+      <li><a href="#ai-review">AI application review</a></li>
+      <li><a href="#/blog">Insights</a></li>
+    </ul>
+    <label class="lang"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M2 12h20M12 2c3 3.2 3 16.8 0 20M12 2c-3 3.2-3 16.8 0 20" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><select id="lang" aria-label="Language"></select></label>
+    <a class="btn hot sm" href="#/contact">Speak to an analyst</a>
+  </div>
+<div id="prog" aria-hidden="true"></div>
+</nav>
+
+<header class="hero band" id="top">
+  <canvas id="globe" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <h1>Someone is <em>already</em> looking at your network</h1>
+    <p class="lede">Every internet-facing system is continuously probed by automated scanners. CyberNet's analysts map your external attack surface, monitor the threats relevant to it, and tell you what to remediate before an attacker finds it first. Threat intelligence for technology companies with 300 to 500 employees.</p>
+    <div class="cta">
+      <a class="btn hot" href="#/contact">Book a scoping call</a>
+      <a class="hbadges" href="#pricing" aria-label="Silver and gold Protected by CyberNet badges, see plans"><img src="badges/cybernet-badge-silver.svg" alt="Silver Protected by CyberNet badge" width="50" height="50"><img src="badges/cybernet-badge-gold.svg" alt="Gold Protected by CyberNet badge" width="50" height="50"></a>
+    </div>
+    <div class="hud">
+      <span><b class="r">Analyst-verified</b>every finding, before it reaches you</span>
+      <span><b>24/7</b>monitoring of your attack surface</span>
+      <span><b>3 fronts</b>vulnerabilities, dark web, threat feeds</span>
+      <span><b>From $750</b>per month, badge included</span>
+    </div>
+  </div>
+</header>
+
+<div class="marq cmarq" id="creds" aria-label="Founder credentials"></div>
+
+<section class="swallow" id="why-swallow" aria-labelledby="sw-h">
+  <div class="wrap swgrid">
+    <svg class="swicon" id="swicon" viewBox="-3 -3 106 106" width="150" height="150" aria-hidden="true"><path d="M50.00 23.00 L50.00 4.00 M73.38 36.50 L89.84 27.00 M73.38 63.50 L89.84 73.00 M50.00 77.00 L50.00 96.00 M26.62 63.50 L10.16 73.00 M26.62 36.50 L10.16 27.00 M50.00 23.00 Q60.52 31.77 73.38 36.50 Q71.04 50.00 73.38 63.50 Q60.52 68.22 50.00 77.00 Q39.48 68.23 26.62 63.50 Q28.96 50.00 26.62 36.50 Q39.48 31.78 50.00 23.00 M50.00 13.00 Q64.42 25.02 82.04 31.50 Q78.84 50.00 82.04 68.50 Q64.42 74.97 50.00 87.00 Q35.58 74.98 17.96 68.50 Q21.16 50.00 17.96 31.50 Q35.58 25.03 50.00 13.00 M50.00 4.00 Q67.93 18.95 89.84 27.00 Q85.85 50.00 89.84 73.00 Q67.93 81.05 50.00 96.00 Q32.07 81.05 10.16 73.00 Q14.15 50.00 10.16 27.00 Q32.07 18.95 50.00 4.00 " fill="none" stroke="#fff" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/><path id="swhome" transform="translate(50 52) scale(.5) translate(-50 -52)" d="M50 14 C53.5 14 55.5 17 55.5 22 L56 30 C70 28 86 34 97 54 C86 45 70 43 58 48 L57 60 L68 92 C62 82 56 74 50 71 C44 74 38 82 32 92 L43 60 L42 48 C30 43 14 45 3 54 C14 34 30 28 44 30 L44.5 22 C44.5 17 46.5 14 50 14 Z" fill="#ff2a3d"/></svg>
+    <div class="swfly" id="swfly" aria-hidden="true"><svg viewBox="0 8 100 90"><path d="M50 14 C53.5 14 55.5 17 55.5 22 L56 30 C70 28 86 34 97 54 C86 45 70 43 58 48 L57 60 L68 92 C62 82 56 74 50 71 C44 74 38 82 32 92 L43 60 L42 48 C30 43 14 45 3 54 C14 34 30 28 44 30 L44.5 22 C44.5 17 46.5 14 50 14 Z"/></svg></div>
+    <div>
+      <p class="ck">Why the swallow</p>
+      <h2 id="sw-h">A messenger that <em>arrives first</em></h2>
+      <p>In Armenian folklore, and in the classic song <i>Tsitsernak</i> (ծիծեռնակ), the swallow is a messenger. It carries news and longing between people far from home and the homeland they miss.</p>
+      <p>That is the job we chose. CyberNet carries word of new threats to the companies we watch over.</p>
+      <p class="swpunch" id="swpunch">The news reaches you <em>before the attack does</em>.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="approach">
+  <div class="wrap rgrid">
+    <canvas id="radar" role="img" aria-label="Radar sweeping a mapped company network. Firewall, web app, mail gateway, storage and CI runner show as fine; an outdated PHP billing portal and a forgotten staging server are flagged for an analyst."></canvas>
+    <div>
+      <h2>Context <em>before</em> intelligence</h2>
+      <p class="lede">Generic threat feeds generate volumes of alerts that do not apply to you. We begin with a detailed inventory of your environment, so every finding is assessed against the systems you actually run.</p>
+      <div class="steps">
+        <div class="step"><span>Map</span><div><h3>Attack surface discovery</h3><p>We document your external network: connected devices, how they communicate, the languages and frameworks in use, and the version and patch level of each.</p></div></div>
+        <div class="step"><span>Watch</span><div><h3>Continuous monitoring</h3><p>Our analysts track newly disclosed vulnerabilities, dark web activity and threat intelligence feeds, supported by automated tooling that runs around the clock.</p></div></div>
+        <div class="step human"><span>Verify</span><div><h3>Analyst verification</h3><p>An analyst reviews every finding against your environment and determines whether it is genuinely exploitable in your infrastructure. Nothing is reported without that judgement.</p></div></div>
+        <div class="step"><span>Report</span><div><h3>Reporting and guidance</h3><p>A monthly intelligence report of relevant threats and recommended improvements, with detailed remediation and architecture guidance on the Intelligence and Remediation plan.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band fronts" id="fronts">
+  <div class="wrap">
+    <h2>Coverage, prioritised by <em>risk</em></h2>
+    <p class="lede">Exploitable vulnerabilities are the most direct route into your environment, so they come first. Dark web monitoring and threat feeds add context on who is targeting organisations like yours, and how.</p>
+    <div class="fgrid" id="fgrid"></div>
+    <div class="verify">
+      <figure class="analyst"><img src="images/analyst-review.svg" alt="An analyst at a laptop working through a checklist of findings" width="960" height="648"></figure>
+      <div>
+        <h3>Every finding is reviewed by an analyst</h3>
+        <p>Our analysts assess each finding against your infrastructure and make the final call on what is reported. You receive considered intelligence, not a stream of automated alerts.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band urgent" aria-label="Why it matters">
+  <div class="wrap">
+    <p class="big" id="big">One stolen password. No multi-factor authentication. Nine days later, ransomware. <b>192.7 million</b> people's records exposed.</p>
+    <small>Change Healthcare, February 2024. <a href="#post-change-healthcare">Read how it happened</a></small>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>What a finding <em>looks like</em></h2>
+    <p class="lede">Each finding is specific to an asset in your environment, explained in plain language, and signed off by the analyst who reviewed it. Remediation steps are included on the Intelligence and Remediation plan.</p>
+    <div class="fd">
+    <article class="card peek-me" aria-label="Example finding: leaked credentials">
+      <header><span class="sev crit">Critical</span><b>Leaked VPN credentials, no MFA</b></header>
+      <dl>
+        <dt>Asset</dt><dd>vpn.example.com (remote access portal)</dd>
+        <dt>Source</dt><dd>Dark web monitoring. An employee's corporate username and password appeared in an infostealer log offered for sale.</dd>
+        <dt>Why it matters</dt><dd>The portal accepts a password alone. Anyone who buys the log can sign in as that employee. This is the same entry route behind the 2024 Change Healthcare and Snowflake customer breaches.</dd>
+        <dt>Remediation</dt><dd>Reset the credentials and revoke active sessions, enforce MFA on every remote access service, review sign-in logs for the past 90 days, and check the employee's device for malware.</dd>
+      </dl>
+      <div class="sign"><span class="av">A</span><span>Reviewed and confirmed by your CyberNet analyst</span></div>
+      <p class="note">Illustrative finding for a fictional company. Stolen credentials and missing MFA are among the most common ways attackers gain initial access.</p>
+    </article>
+    <article class="card peek-me" aria-label="Example finding: unsupported PHP">
+      <header><span class="sev">High</span><b>Unsupported PHP on billing portal</b></header>
+      <dl>
+        <dt>Asset</dt><dd>billing.example.com</dd>
+        <dt>Source</dt><dd>Vulnerability mapping against your environment inventory.</dd>
+        <dt>Detected</dt><dd>PHP 8.1, which stopped receiving security fixes on 31 December 2025.</dd>
+        <dt>Why it matters</dt><dd>The portal is public-facing and processes payment data. Any newly discovered PHP 8.1 vulnerability will remain unpatched.</dd>
+        <dt>Remediation</dt><dd>Upgrade to a supported PHP release, validate the billing integration in staging, then decommission the legacy runtime.</dd>
+      </dl>
+      <div class="sign"><span class="av">A</span><span>Reviewed and confirmed by your CyberNet analyst</span></div>
+      <p class="note">Illustrative finding for a fictional company.</p>
+    </article>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="pricing" style="background:var(--bg2)">
+  <div class="wrap">
+    <h2>Plans and <em>pricing</em></h2>
+    <p class="lede">Two monthly plans for ongoing threat intelligence, and a one-time security review for applications built with AI tools.</p>
+    <div class="plans" id="plans"></div>
+  </div>
+</section>
+
+<section class="band ai" id="ai-review">
+  <div class="wrap">
+    <div>
+      <h2>Built with AI? <em>Verify it is secure</em></h2>
+      <p class="lede">AI coding tools accelerate delivery, but they frequently introduce exposed API keys, missing authorisation checks and outdated dependencies. Our one-time review assesses your AI-built application for security weaknesses and long-term maintainability, for a fixed fee of $500.</p>
+      <div class="ringwrap"><svg class="ring" id="ring" viewBox="-200 -200 400 400" role="list" aria-label="What the review checks"></svg><div class="rcore" aria-live="polite"><b id="rct">What we check</b><span id="rcd">Hover a segment</span></div></div>
+      <a class="btn hot" href="#/contact" data-plan="AI Application Review">Request a review</a>
+    </div>
+<pre class="code" aria-label="Example of AI-generated code with a leaked key and a missing auth check"><span class="c">// generated by an AI assistant</span>
+const stripe = Stripe(<span class="x">"sk_live_51Hx...9fQ"</span>)
+
+app.get("/api/users/:id", async (req, res) =&gt; {
+  <span class="c">// no login check</span>
+  <span class="x">const user = await db.users.find(req.params.id)</span>
+  res.json(user)
+})
+
+<span class="c">// CyberNet review: 2 critical issues</span></pre>
+  </div>
+</section>
+
+<section class="band blog" id="blog">
+  <div class="wrap">
+    <a class="back" href="#top">&#8592; Back to CyberNet</a>
+    <div class="fp" id="frontpage"></div>
+    <div class="bhead">
+      <div>
+        <h2>Insights</h2>
+        <p class="lede" style="margin:0">How major breaches actually happened, and what they mean for organisations like yours. Swipe to read more.</p>
+      </div>
+      <div class="nav2"><button type="button" id="prev" aria-label="Previous post">&#8592;</button><button type="button" id="next" aria-label="Next post">&#8594;</button></div>
+    </div>
+    <div class="posts" id="posts" tabindex="0" aria-label="Blog posts"></div>
+    <div class="dots" id="dots" aria-hidden="true"></div>
+    <a class="morelink home-only" href="#/blog">Read the full Dispatch &#8594;</a>
+  </div>
+</section>
+
+<div id="reader" role="dialog" aria-modal="true" aria-labelledby="rtitle">
+  <div class="bar"><a class="logo" href="#/blog" style="margin:0;gap:8px;font-size:18px"><img src="logo/cybernet-icon-dark.svg" alt="" width="26" height="26">CyberNet Insights</a><button class="btn line sm" id="rclose" type="button">Close</button></div>
+  <div class="rprog" aria-hidden="true"><i id="rprog"></i></div>
+  <article id="rbody"></article>
+</div>
+
+<section class="story" id="story" aria-label="What your browser reveals">
+  <div class="stage locked" id="stage">
+    <div class="sbg calm"></div><div class="sbg red" id="sred"></div>
+    <div class="ch on wait" data-i="0">
+      <h2 class="glitch" data-t="Ooooh, wait."><span id="tw">Ooooh, wait.</span></h2>
+      <p class="olt">One last thing <span class="eyes">👀</span></p>
+      <p class="olt2">Here's what you leave behind on a single web page alone.</p>
+    </div>
+    <div class="ch" data-i="1">
+      <h2 class="sh">You've been on this page for <em id="s-time">a while</em>.</h2>
+      <p class="sp">In that time, your browser told us more about you than you might think. Scroll, and we'll show you, one piece at a time.</p>
+      <div class="gate" id="s-gate">
+        <p class="sp">We'll only show this with your permission. It stays on your screen, is never stored or sent to CyberNet, and is gone when you close the tab. To find your IP address and approximate location, your browser asks the third-party service <a href="https://ipapi.co/privacy/" target="_blank" rel="noopener">ipapi.co</a>.</p>
+        <button class="btn hot" type="button" id="reveal">Show me what I'm sharing</button>
+      </div>
+      <p class="sp hint">Keep scrolling &#8595;</p>
+    </div>
+    <div class="ch" data-i="2">
+      <p class="kick">Where you are</p>
+      <div class="dv"><div class="huge" id="s-ip">Looking up…</div><p class="sp big2" id="s-loc"></p><p class="sp" id="s-isp"></p></div>
+      <p class="lk">Hidden until you allow it at the start of this story.</p>
+    </div>
+    <div class="ch" data-i="3">
+      <p class="kick">What you're holding</p>
+      <div class="dv"><div class="huge" id="s-dev"></div><div class="hdeck"><div class="hstrip" id="s-hw"></div><div class="hnav"><button type="button" class="hbtn hprev" aria-label="Previous">&#8249;</button><span class="hdots" id="hdots"></span><button type="button" class="hbtn hnext" aria-label="Next">&#8250;</button></div></div></div>
+      <p class="lk">Hidden until you allow it at the start of this story.</p>
+    </div>
+    <div class="ch" data-i="4">
+      <p class="kick" id="s-k3">How much power you have left</p>
+      <div class="dv"><div class="batt" id="s-batt"><i id="s-bfill"></i></div><div class="huge" id="s-bat"></div><p class="sp" id="s-clock"></p></div>
+      <p class="lk">Hidden until you allow it at the start of this story.</p>
+    </div>
+    <div class="ch" data-i="5">
+      <p class="kick">How you read this page</p>
+      <div class="dv" style="width:100%"><canvas id="heat" aria-label="Map of where your pointer and scrolling went on this page"></canvas><div class="vstats" id="s-vs"></div><div class="lin" id="s-lin"></div></div>
+      <p class="lk">Hidden until you allow it at the start of this story.</p>
+    </div>
+    <div class="ch" data-i="6">
+      <p class="kick">What caught your eye</p>
+      <div class="dv"><h2 class="sh" id="s-eye"></h2><p class="sp" id="s-seen"></p></div>
+      <p class="lk">Hidden until you allow it at the start of this story.</p>
+    </div>
+    <div class="ch" data-i="7">
+      <p class="kick">Where you're exposed</p>
+      <div class="dv" style="width:100%;max-width:720px"><div id="vrep" class="vrep"></div></div>
+      <p class="lk">Hidden until you allow it at the start of this story.</p>
+    </div>
+    <div class="ch spot" data-i="8">
+      <p class="spotline" id="spotline">This is one device. Your company has <em>hundreds</em>.</p>
+      <p class="spotsub" id="spotsub">Our analysts find these across your whole network, every month.</p>
+    </div>
+    <div class="ch climax" data-i="9">
+      <p class="cl c1">All of this came from one web page and a few minutes of scrolling.</p>
+      <h2 class="cl c2">Now imagine what you've left <em>everywhere else</em> on the internet.</h2>
+      <p class="cl c3 sp">Attackers piece together exactly this kind of information about your company, every day. Get secured before they do.</p>
+      <a class="cl c4 btn hot" href="#/contact">Secure my company</a>
+    </div>
+    <div class="rail" id="srail" aria-hidden="true"></div>
+    <p class="shint" aria-hidden="true"><i></i><span>Scroll or swipe</span> <b id="scount">1 / 10</b></p>
+    <svg class="sbandit" id="sband" viewBox="0 0 132 112" aria-hidden="true"><path d="M8 112 C6 54 30 6 66 6 C102 6 126 54 124 112Z" fill="#0f0f11"/><path d="M16 112 C14 62 34 18 62 10" fill="none" stroke="#8a8a92" stroke-width="2" stroke-opacity=".7"/><ellipse cx="66" cy="66" rx="34" ry="38" fill="#0b0b0c"/><rect x="30" y="50" width="72" height="20" rx="10" fill="#030303"/><g class="lid"><ellipse cx="52" cy="60" rx="8" ry="4.5" fill="#c75b64"/><ellipse cx="80" cy="60" rx="8" ry="4.5" fill="#c75b64"/><circle class="spu" cx="52" cy="60" r="2.6" fill="#1a0306"/><circle class="spu" cx="80" cy="60" r="2.6" fill="#1a0306"/></g></svg>
+  </div>
+</section>
+
+<section class="band contact" id="contact">
+  <div class="wrap">
+    <a class="back" href="#top">&#8592; Back to CyberNet</a>
+    <div>
+      <h2>Let's find what your company is <em>leaving behind</em></h2>
+      <p class="lede">Tell us about your organisation. An analyst will respond with a proposed scope for mapping your environment and a recommendation on the right plan.</p>
+    </div>
+    <form id="f" novalidate>
+      <div class="row2">
+        <label for="name">Name<input id="name" name="name" autocomplete="name" required></label>
+        <label for="email">Work email<input id="email" name="email" type="email" autocomplete="email" required></label>
+      </div>
+      <div class="row2">
+        <label for="company">Company<input id="company" name="company" autocomplete="organization"></label>
+        <label for="plan">Interested in
+          <select id="plan" name="plan">
+            <option>Intelligence ($750/mo)</option>
+            <option>Intelligence and Remediation ($1,500/mo)</option>
+            <option>AI Application Review ($500)</option>
+            <option>Not sure yet</option>
+          </select>
+        </label>
+      </div>
+      <label for="msg">Anything we should know?<textarea id="msg" name="msg"></textarea></label>
+      <button class="btn hot" type="submit">Send enquiry</button>
+      <p id="sent" role="status">Thanks. This is a preview, so the form isn't connected yet and nothing was sent.</p>
+    </form>
+  </div>
+</section>
+
+<div id="consent" role="dialog" aria-labelledby="ctitle" aria-describedby="ctext">
+  <h3 id="ctitle">Your privacy</h3>
+  <p id="ctext">At the end of this page we can show you what your browser reveals to every website: your device and its hardware, including graphics card and battery, plus your browser, screen, language, time zone, public IP address and approximate location. We'd also replay how you moved through this page. If you allow it, your browser looks up your IP address with the third-party service <a href="https://ipapi.co/privacy/" target="_blank" rel="noopener">ipapi.co</a>. Everything stays in this browser tab and is gone when you close it. Nothing is stored or sent to CyberNet. We remember your choice in your browser only.</p>
+  <div class="row"><button class="btn hot sm" type="button" id="callow">Allow</button><button class="btn line sm" type="button" id="cdeny">Decline</button></div>
+</div>
+
+<footer><div class="wrap"><span>CyberNet · Analyst-led threat intelligence for mid-sized technology companies</span><span>© 2026 CyberNet · Analyst illustration by unDraw</span></div></footer>
+
+<script>
+/* ==========================================================
+   BLOG POSTS. To add a post, copy one entry below, paste it at
+   the top of the list and change the fields. See README.md.
+   ========================================================== */
+const POSTS = [
+{
+  slug: 'change-healthcare',
+  title: 'One password, no MFA: how Change Healthcare was breached',
+  date: '12 December 2026',
+  tag: 'Stolen credentials',
+  read: '5 min read',
+  image: '',            // optional: a photo URL or file such as 'images/change-healthcare.jpg'. Leave empty to use the built-in illustration.
+  caption: 'One stolen password opened a remote access portal that had no second factor.',
+  credit: 'Illustration: CyberNet',
+  quote: "The portal did not have multi-factor authentication enabled.",          // optional pull quote, taken from the article
+  timeline: [["12 Feb 2024", "Attackers log in to a Citrix remote access portal with stolen credentials"], ["12 to 21 Feb", "They move through the network and copy data"], ["21 Feb 2024", "Ransomware is deployed and claims processing stalls nationwide"], ["Later in 2024", "HHS lists 192.7 million people affected"]],  // optional: [date, what happened]
+  steps: ["Stolen password", "Remote access portal with no MFA", "Moves through the network", "Data copied out", "Ransomware deployed"],     // optional: how the attack worked, step by step
+  summary: 'A single set of stolen credentials on a remote access portal led to the largest healthcare data breach in US history.',
+  facts: [['192.7M','people affected, per HHS'],['9 days','from entry to ransomware'],['$872M','cost reported in Q1 2024']],
+  body: [
+    'In February 2024, a ransomware attack on Change Healthcare, a UnitedHealth Group subsidiary that processes a large share of US medical claims, disrupted pharmacies, hospitals and payments across the country for weeks.',
+    '## How it happened',
+    'UnitedHealth CEO Andrew Witty told Congress that on 12 February 2024, attackers used compromised credentials to log in to a Citrix remote access portal. The portal did not have multi-factor authentication enabled.',
+    'Once inside, the attackers moved laterally through the network and exfiltrated data. Nine days later they deployed ransomware. The attack was claimed by the ALPHV/BlackCat group. UnitedHealth confirmed it paid a ransom; Wired reported a $22 million payment to a wallet linked to the group.',
+    '## The impact',
+    'The US Department of Health and Human Services later listed 192.7 million people as affected, making it the largest reported healthcare data breach in the US. UnitedHealth put the cost of the attack at $872 million in its first quarter of 2024 alone.',
+    '## What it means for you',
+    '- Every remote access service (VPN, Citrix, RDP gateways, admin panels) should require multi-factor authentication. No exceptions for legacy systems or acquired companies.',
+    '- Stolen credentials are routinely sold on the dark web. Monitoring for your employees\' credentials tells you to reset them before they are used.',
+    '- Nine days between entry and ransomware is a window in which detection could have stopped the attack.'
+  ],
+  sources: [
+    ['TechTarget: Change Healthcare breached via Citrix portal with no MFA','https://www.techtarget.com/cybersecurity/news/366582824/Change-Healthcare-breached-via-Citrix-portal-with-no-MFA'],
+    ['Healthcare Dive: Change Healthcare hackers used compromised credentials, no MFA','https://www.healthcaredive.com/news/change-healthcare-compromised-credentials-no-mfa/714824/'],
+    ['Becker\'s Hospital Review: Change Healthcare data breach toll reaches 192.7 million','https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/change-healthcare-data-breach-toll-reaches-192-7-million']
+  ]
+},
+{
+  slug: 'snowflake-customers',
+  title: 'The Snowflake breaches: passwords stolen years earlier',
+  date: '12 December 2026',
+  tag: 'Dark web',
+  read: '5 min read',
+  image: '',            // optional: a photo URL or file such as 'images/snowflake-customers.jpg'. Leave empty to use the built-in illustration.
+  caption: 'Passwords stolen by infostealer malware were sold and reused, some of them years later.',
+  credit: 'Illustration: CyberNet',
+  quote: "Some credentials had not been changed in four years.",          // optional pull quote, taken from the article
+  timeline: [["Nov 2020", "Earliest infostealer infection tied to a credential later used"], ["2020 to 2024", "Stolen passwords circulate and are never rotated"], ["Mid-2024", "Attackers log in to Snowflake customer accounts and export data"], ["2024", "Around 165 organisations notified; victims extorted"]],  // optional: [date, what happened]
+  steps: ["Infostealer on a contractor laptop", "Passwords sold or shared", "Login with no MFA", "Data exported", "Extortion"],     // optional: how the attack worked, step by step
+  summary: 'Around 165 organisations were exposed in 2024 using credentials harvested by infostealer malware, some of them years old.',
+  facts: [['~165','organisations notified'],['79.7%','of accounts had prior credential exposure'],['2020','earliest infection linked to a used credential']],
+  body: [
+    'In mid-2024, a financially motivated group tracked by Mandiant as UNC5537 stole large volumes of data from customers of the Snowflake cloud data platform, then tried to extort them. Victims reported in the press included Ticketmaster and AT&T.',
+    '## How it happened',
+    'Snowflake itself was not breached. The attackers logged in to customer accounts using valid usernames and passwords stolen by infostealer malware such as Vidar, RedLine, Raccoon Stealer and Lumma. Many infections were on contractor laptops that were also used for personal activities like gaming and downloading pirated software.',
+    'Mandiant found that at least 79.7% of the accounts used had prior credential exposure, and the earliest infection tied to a leveraged credential dated back to November 2020. Some credentials had not been changed in four years.',
+    '## Why it worked',
+    'Mandiant identified three contributing factors:',
+    '- The affected accounts did not have multi-factor authentication enabled.',
+    '- Credentials stolen years earlier were still valid because they had never been rotated.',
+    '- Accounts had no network allow lists restricting access to trusted locations.',
+    '## What it means for you',
+    'Your company\'s credentials can leak through a device you do not manage. Monitoring infostealer logs and dark web markets for your domains, enforcing MFA on every cloud service, and rotating long-lived credentials closes this route.'
+  ],
+  sources: [
+    ['Google Cloud (Mandiant): UNC5537 targets Snowflake customer instances','https://cloud.google.com/blog/topics/threat-intelligence/unc5537-snowflake-data-theft-extortion'],
+    ['Cloud Security Alliance: Unpacking the 2024 Snowflake data breach','https://cloudsecurityalliance.org/articles/unpacking-the-2024-snowflake-data-breach'],
+    ['Computer Weekly: More than 160 Snowflake customers hit in targeted data theft spree','https://www.computerweekly.com/news/366588696/More-than-160-Snowflake-customers-hit-in-targeted-data-theft-spree']
+  ]
+},
+{
+  slug: 'moveit',
+  title: 'MOVEit: one SQL injection flaw, thousands of victims',
+  date: '12 December 2026',
+  tag: 'Vulnerability',
+  read: '4 min read',
+  image: '',            // optional: a photo URL or file such as 'images/moveit.jpg'. Leave empty to use the built-in illustration.
+  caption: 'A SQL injection flaw in MOVEit Transfer let attackers pull files from thousands of servers.',
+  credit: 'Illustration: CyberNet',
+  quote: "Cl0p did not deploy ransomware. It simply took the data and extorted the victims.",          // optional pull quote, taken from the article
+  timeline: [["27 May 2023", "Cl0p starts exploiting an unknown flaw in MOVEit Transfer"], ["31 May 2023", "Progress Software discloses the flaw and ships a patch"], ["June 2023", "Tracked as CVE-2023-34362; victims start coming forward"], ["Aug 2024", "Emsisoft counts 2,773 organisations affected"]],  // optional: [date, what happened]
+  steps: ["Public MOVEit web app", "SQL injection flaw", "Database access with no login", "Files stolen", "Extortion"],     // optional: how the attack worked, step by step
+  summary: 'A zero-day in a widely used file transfer product let the Cl0p group steal data from more than 2,700 organisations.',
+  facts: [['2,773','organisations affected'],['~96M','individuals affected'],['27 May 2023','exploitation began']],
+  body: [
+    'MOVEit Transfer is a file transfer application many organisations expose to the internet so partners can exchange files. In 2023 it became the centre of one of the largest mass-exploitation campaigns on record.',
+    '## How it happened',
+    'Starting on 27 May 2023, the Cl0p ransomware group exploited a previously unknown SQL injection vulnerability, later tracked as CVE-2023-34362, in the public-facing MOVEit web application. The flaw let them access the database behind it and steal stored files without any credentials.',
+    'Cl0p did not deploy ransomware. It simply took the data and extorted the victims.',
+    '## The impact',
+    'According to Emsisoft, by August 2024 the campaign had affected 2,773 organisations and nearly 96 million individuals. Victims included the BBC, British Airways and Boots, which were exposed through their payroll provider Zellis, as well as the US Department of Energy.',
+    '## What it means for you',
+    '- Know every application you expose to the internet. You cannot patch what you do not know you run.',
+    '- When a critical vulnerability is disclosed in software you use, hours matter. Vulnerability alerts matched to your actual stack let you act first.',
+    '- Your suppliers\' exposure is your exposure. Many MOVEit victims never ran the software themselves.'
+  ],
+  sources: [
+    ['CISA: CL0P ransomware gang exploits CVE-2023-34362 MOVEit vulnerability','https://content.govdelivery.com/accounts/USDHSCISA/bulletins/35ecb08'],
+    ['Wikipedia: 2023 MOVEit data breach','https://en.wikipedia.org/wiki/2023_MOVEit_data_breach'],
+    ['TechTarget: Clop MOVEit Transfer attacks affect over 2,000 organizations','https://www.techtarget.com/cybersecurity/news/366553304/Clop-MoveIt-Transfer-attacks-affect-over-2000-organizations']
+  ]
+},
+{
+  slug: 'marks-and-spencer',
+  title: 'Marks & Spencer: when the help desk becomes the way in',
+  date: '12 December 2026',
+  tag: 'Social engineering',
+  read: '4 min read',
+  image: '',            // optional: a photo URL or file such as 'images/marks-and-spencer.jpg'. Leave empty to use the built-in illustration.
+  caption: 'The attackers reportedly talked their way past an IT help desk.',
+  credit: 'Illustration: CyberNet',
+  quote: "Your help desk is part of your attack surface.",          // optional pull quote, taken from the article
+  timeline: [["April 2025", "Attackers impersonate staff to the IT help desk"], ["Late April 2025", "Ransomware hits; online orders are suspended"], ["Weeks later", "Online orders gradually resume"], ["Nov 2025", "Half-year profit before tax reported down 99%"]],  // optional: [date, what happened]
+  steps: ["Research staff online", "Call the IT help desk", "Password reset granted", "Inside the network", "Ransomware deployed"],     // optional: how the attack worked, step by step
+  summary: 'Attackers impersonated staff to get passwords reset, then took one of the UK\'s largest retailers offline for weeks.',
+  facts: [['99%','fall in H1 statutory profit before tax'],['~£136M','one-off incident costs expected'],['Weeks','of suspended online orders']],
+  body: [
+    'In April 2025, British retailer Marks & Spencer was hit by a ransomware attack that halted online clothing orders for weeks and disrupted stores and stock.',
+    '## How it happened',
+    'M&S confirmed the attackers got in through social engineering. They impersonated people the IT help desk trusted and persuaded staff to reset credentials, giving them a legitimate way into the network. The attack was attributed to the DragonForce ransomware operation and linked to the group known as Scattered Spider. Other UK retailers, including Co-op, were targeted in the same period.',
+    '## The impact',
+    'M&S reported that statutory profit before tax for the first half of its 2025/26 financial year fell 99%, from £391.9 million to £3.4 million. It recorded about £102 million in one-off incident costs in that half and expected about £34 million more, partly offset by a £100 million insurance payout.',
+    '## What it means for you',
+    '- Your help desk is part of your attack surface. Password and MFA resets need strong identity verification, such as a call-back to a known number or manager approval.',
+    '- Attackers research targets in advance. Information about your staff and suppliers that is easy to find online makes impersonation easier.',
+    '- Technical controls only work if the process around them holds up under pressure.'
+  ],
+  sources: [
+    ['BleepingComputer: M&S confirms social engineering led to massive ransomware attack','https://www.bleepingcomputer.com/news/security/mands-confirms-social-engineering-led-to-massive-ransomware-attack/'],
+    ['ITPro: M&S reveals massive financial hit from cyber attack','https://www.itpro.com/security/cyber-attacks/m-and-s-reveals-massive-financial-hit-from-cyber-attack'],
+    ['Computer Weekly: One year on from the M&S cyber attack','https://www.computerweekly.com/feature/One-year-on-from-the-MS-cyber-attack-What-did-we-learn']
+  ]
+}
+];
+</script>
+<script src="i18n.js"></script>
+<script>
+{
+  /* ---------- languages ---------- */
+  const I=window.I18N||{names:{en:'English'},en:[]};
+  const norm=s=>String(s).replace(/\s+/g,' ').trim();
+  const LKEY='cybernet-lang';
+  let LANG='en';
+  try{LANG=localStorage.getItem(LKEY)||''}catch(e){LANG=''}
+  if(!I.names[LANG]){LANG='en';for(const l of (navigator.languages||[navigator.language||'en'])){const c=String(l).toLowerCase().split('-')[0];if(I.names[c]){LANG=c;break}}}
+  const DICT=new Map();
+  if(LANG!=='en'&&I[LANG])I.en.forEach((s,i)=>{if(I[LANG][i])DICT.set(norm(s),I[LANG][i])});
+  document.documentElement.lang=LANG;document.documentElement.dir=LANG==='ar'?'rtl':'ltr';
+  function T(s,v){let r=DICT.get(norm(s))||s;if(v)r=r.replace(/\{(\w+)\}/g,(m,k)=>v[k]!==undefined?v[k]:m);return r}
+  const SKIP='script,style,svg,canvas,#posts,#reader,.code,textarea';
+  const INL=new Set(['EM','B','STRONG','I','A','SPAN','BR','SMALL']);
+  function translateDOM(root){
+    if(!DICT.size)return;
+    for(const el of root.querySelectorAll('*')){
+      if(el.closest(SKIP)||el.closest('[data-tr]'))continue;
+      for(const at of ['aria-label','placeholder','data-t']){const v=el.getAttribute(at);if(v&&DICT.has(norm(v)))el.setAttribute(at,DICT.get(norm(v)))}
+      if(![...el.childNodes].some(n=>n.nodeType===3&&n.nodeValue.trim()))continue;
+      if([...el.querySelectorAll('*')].some(c=>!INL.has(c.tagName)))continue;
+      const k=norm(el.innerHTML);if(DICT.has(k)){el.innerHTML=DICT.get(k);el.dataset.tr=1}
+    }
+    const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);let n;
+    while((n=w.nextNode())){const pe=n.parentElement;if(!pe||pe.closest(SKIP)||pe.closest('[data-tr]'))continue;const k=norm(n.nodeValue);if(k&&DICT.has(k))n.nodeValue=n.nodeValue.replace(n.nodeValue.trim(),DICT.get(k))}
+  }
+  const lsel=document.getElementById('lang');
+  lsel.innerHTML=Object.entries(I.names).map(([c,n])=>`<option value="${c}"${c===LANG?' selected':''}>${n}</option>`).join('');
+  lsel.addEventListener('change',()=>{try{localStorage.setItem(LKEY,lsel.value)}catch(e){}location.reload()});
+
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const ROSE='#c75b64', HOT='#b03a45', INK='#f5f5f5';
+
+  const fronts=[
+    {r:'1',c:'#b03a45',n:'Vulnerability alerts',s:'Top priority',d:'Newly published CVEs and vendor advisories matched to the exact software and versions in your environment, so you are alerted only to those that affect you.'},
+    {r:'2',c:'#c75b64',n:'Dark web monitoring',s:'Second priority',d:'Forums, marketplaces and leak sites monitored for your domains, exposed employee credentials and offers of access to your systems.'},
+    {r:'3',c:'#8a8a92',n:'Threat feeds',s:'Third priority',d:'Indicators of compromise and campaign reporting that show which vulnerabilities are being actively exploited, and by whom.'}
+  ];
+  document.getElementById('fgrid').innerHTML=fronts.map(f=>`<div class="front" style="--c:${f.c}"><div class="rank">${f.r}</div><small>${f.s}</small><h3>${f.n}</h3><p>${f.d}</p></div>`).join('');
+
+  /* CLIENTS: shown only after each client has agreed in writing. Empty this list to hide the section. */
+  /* badge: 'silver' ($750 plan), 'gold' ($1,500 plan) or '' for none. Set it to the plan each client actually pays for. */
+  const CLIENTS=[{name:'moveeldef',tld:'.com',url:'https://moveeldef.com',badge:'silver'},{name:'relopartner',tld:'.org',url:'https://relopartner.org',badge:'gold'}];
+  {const cs=document.getElementById('clients');if(cs){if(!CLIENTS.length)cs.remove();else document.getElementById('clist').innerHTML=CLIENTS.map(c=>`<a href="${c.url}" target="_blank" rel="noopener">${c.badge?`<img class="cbadge" src="badges/cybernet-badge-${c.badge}.svg" alt="${c.badge==='gold'?'Gold':'Silver'} Protected by CyberNet badge" title="${c.badge==='gold'?'Gold':'Silver'}: Protected by CyberNet" width="52" height="52">`:''}<em>${c.name}<span>${c.tld}</span></em></a>`).join('')}}
+  const plans=[
+    {n:'Intelligence',p:'$750',per:'per month',badge:'silver',items:['External attack surface mapping','Vulnerability alerts specific to your stack','Dark web monitoring','Threat feed analysis','Analyst verification of every finding','Monthly report of threats and recommended improvements','Silver "Protected by CyberNet" badge for your website'],cta:'Choose Intelligence',v:'Intelligence'},
+    {n:'Intelligence and Remediation',p:'$1,500',per:'per month',best:1,badge:'gold',items:['Everything in Intelligence','Gold "Protected by CyberNet" badge for your website','Step-by-step remediation guidance','Architecture recommendations matched to your vulnerabilities','Upgrade paths for end-of-life runtimes and frameworks','Identification of incompatible languages or components in your stack'],cta:'Choose Intelligence and Remediation',v:'Intelligence and Remediation'},
+    {n:'AI Application Review',p:'$500',per:'one-time engagement',items:['Analyst review of a website or app built with AI tools','Exposed secrets, authentication gaps and input handling','Dependency and hosting configuration','Scalability and maintainability assessment','Written report with a remediation step for each issue'],cta:'Request a review',v:'AI Application Review'}
+  ];
+  document.getElementById('plans').innerHTML=plans.map(p=>`<div class="plan peek-me${p.best?' best':''}${p.badge?' has-badge':''}">${p.badge?`<img class="pbadge" src="badges/cybernet-badge-${p.badge}.svg" alt="${p.badge==='gold'?'Gold':'Silver'} Protected by CyberNet badge" width="92" height="92">`:''}${p.best?'<span class="badge">Most complete</span>':''}<h3>${p.n}</h3><div class="price">${p.p}</div><div class="per">${p.per}</div><ul>${p.items.map(i=>`<li>${i}</li>`).join('')}</ul><a class="btn ${p.best?'hot':'line'}" href="#/contact" data-plan="${p.v}">${p.cta}</a></div>`).join('');
+
+  /* blog */
+  const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  /* Original newspaper-style illustrations, one per topic. A post's own `image` replaces them. */
+  let artN=0;
+  const ARTMAP={'Stolen credentials':'key','Dark web':'hood','Vulnerability':'server','Social engineering':'phone'};
+  function art(kind,seed){
+    const k='a'+(artN++),I='#1d1a17',R='#9c1f35',P='#efe7d6';
+    const defs=`<defs><pattern id="h${k}" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="7" stroke="${I}" stroke-width="2.2"/></pattern><pattern id="x${k}" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V7M0 0H7" stroke="${I}" stroke-width="2"/></pattern><pattern id="d${k}" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="4.5" cy="4.5" r="1.7" fill="${I}"/></pattern><pattern id="f${k}" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="4.5" cy="4.5" r="1" fill="${I}"/></pattern><radialGradient id="g${k}" cx="${seed%2?30:70}%" cy="20%" r="80%"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient><mask id="m${k}"><rect width="800" height="400" fill="#fff"/><rect width="800" height="400" fill="url(#g${k})"/></mask></defs>`;
+    const bg=`<rect width="800" height="400" fill="${P}"/><rect width="800" height="400" fill="url(#f${k})" mask="url(#m${k})" opacity=".7"/><path d="M0 352H800" stroke="${I}" stroke-width="3"/><rect y="352" width="800" height="48" fill="url(#h${k})" opacity=".55"/>`;
+    const T=(x,y,t,sz,ex='')=>`<text x="${x}" y="${y}" font-family="Old Standard TT,Georgia,serif" font-size="${sz}" fill="${I}" ${ex}>${t}</text>`;
+    const S={
+      key:`<g transform="translate(70 50) rotate(-4)"><rect width="270" height="120" rx="6" fill="${P}" stroke="${I}" stroke-width="4"/><rect width="270" height="30" fill="url(#x${k})"/>${T(16,62,'USER: j.smith',20,'font-family="monospace"')}${T(16,94,'PASS: ••••••••',20,'font-family="monospace"')}<g transform="translate(150 70) rotate(-14)"><rect width="110" height="40" fill="none" stroke="${R}" stroke-width="4"/>${T(12,29,'NO MFA',22,`fill="${R}" font-weight="700" letter-spacing="2"`)}</g></g>
+        <path d="M470 175V112a75 75 0 0 1 150 0v18" fill="none" stroke="${I}" stroke-width="26"/><path d="M470 175V112a75 75 0 0 1 150 0v18" fill="none" stroke="${P}" stroke-width="8" opacity=".8"/>
+        <rect x="430" y="170" width="240" height="180" rx="16" fill="url(#x${k})" stroke="${I}" stroke-width="7"/><rect x="452" y="192" width="196" height="136" rx="10" fill="${P}" opacity=".55"/><circle cx="550" cy="245" r="20" fill="${I}"/><path d="M540 250h20l8 50h-36z" fill="${I}"/>
+        <g transform="translate(0 0)"><circle cx="190" cy="268" r="58" fill="url(#h${k})" stroke="${I}" stroke-width="7"/><circle cx="190" cy="268" r="20" fill="${P}" stroke="${I}" stroke-width="5"/><rect x="244" y="258" width="300" height="20" fill="${I}"/><path d="M470 278v26h16v-26M500 278v18h14v-18" fill="${I}" stroke="${I}" stroke-width="4"/></g>`,
+      hood:`<circle cx="660" cy="92" r="52" fill="url(#d${k})" stroke="${I}" stroke-width="3"/>
+        <g opacity=".75">${[...Array(9)].map((_,c)=>[...Array(9)].map((_,r)=>T(36+c*22,46+r*30,(c*7+r*3+seed)%2,17,'font-family="monospace"')).join('')).join('')}</g>
+        <path d="M250 352C252 290 290 250 330 214C322 130 370 70 430 70S540 130 530 214C570 250 608 290 610 352Z" fill="url(#x${k})" stroke="${I}" stroke-width="6"/>
+        <path d="M372 230C366 150 400 112 430 112S494 150 488 230Q430 262 372 230Z" fill="${I}"/><circle cx="410" cy="190" r="5" fill="${R}"/><circle cx="450" cy="190" r="5" fill="${R}"/>
+        <path d="M300 300H560L590 352H270Z" fill="${I}"/><path d="M308 300L322 228H538L552 300Z" fill="${P}" stroke="${I}" stroke-width="6"/><rect x="336" y="240" width="188" height="48" fill="url(#h${k})" opacity=".4"/>${T(362,272,'LOGINS FOR SALE',17,`font-weight="700" fill="${R}" letter-spacing="1"`)}`,
+      server:`<rect x="300" y="50" width="210" height="302" rx="6" fill="url(#h${k})" stroke="${I}" stroke-width="7"/>${[0,1,2,3,4,5].map(r=>`<rect x="318" y="${68+r*46}" width="174" height="32" fill="${P}" stroke="${I}" stroke-width="4"/><circle cx="470" cy="${84+r*46}" r="6" fill="${r==2?R:I}"/><path d="M332 ${84+r*46}h90" stroke="${I}" stroke-width="4" stroke-dasharray="6 6"/>`).join('')}
+        <path d="M410 50L388 120L428 160L396 236L436 280L414 352" fill="none" stroke="${R}" stroke-width="8"/>${T(318,38,'FILE TRANSFER',20,'font-weight="700" letter-spacing="3"')}
+        <g transform="translate(70 160) rotate(14)"><rect x="40" y="0" width="150" height="44" fill="${P}" stroke="${I}" stroke-width="5"/><rect x="40" y="0" width="90" height="44" fill="url(#h${k})"/><rect x="0" y="12" width="40" height="20" fill="${I}"/><path d="M-30 22H0" stroke="${I}" stroke-width="10"/><path d="M190 22H250" stroke="${I}" stroke-width="4"/>${T(140,30,'SQL',18,`font-weight="700" fill="${R}"`)}</g>
+        ${[[580,80,-12],[640,170,9],[570,250,-4],[690,60,18]].map(([x,y,r])=>`<g transform="translate(${x} ${y}) rotate(${r})"><rect width="88" height="110" fill="${P}" stroke="${I}" stroke-width="4"/>${[0,1,2,3,4,5].map(l=>`<path d="M12 ${18+l*15}h${l%3?64:44}" stroke="${I}" stroke-width="4"/>`).join('')}</g>`).join('')}
+        <path d="M520 140q30-20 46-40M524 210q40 0 70-20M520 280q30 10 50 0" fill="none" stroke="${I}" stroke-width="3" stroke-dasharray="8 7"/>`,
+      phone:`<path d="M500 330c30 0 20-30 44-30s14 30 40 30 16-30 40-30" fill="none" stroke="${I}" stroke-width="5" opacity="0"/>
+        <path d="M170 340L222 212Q232 192 256 192H424Q448 192 458 212L510 340Z" fill="url(#h${k})" stroke="${I}" stroke-width="7" stroke-linejoin="round"/>
+        <rect x="160" y="336" width="360" height="16" rx="6" fill="${I}"/>
+        <circle cx="340" cy="272" r="58" fill="${P}" stroke="${I}" stroke-width="6"/>${[...Array(10)].map((_,j)=>{const a=(-60+j*27)*Math.PI/180;return `<circle cx="${(340+38*Math.cos(a)).toFixed(1)}" cy="${(272+38*Math.sin(a)).toFixed(1)}" r="8" fill="${P}" stroke="${I}" stroke-width="3"/>`}).join('')}<circle cx="340" cy="272" r="17" fill="${I}"/><path d="M388 236l14-10" stroke="${I}" stroke-width="5"/>
+        <rect x="236" y="168" width="22" height="30" fill="${I}"/><rect x="422" y="168" width="22" height="30" fill="${I}"/>
+        <path d="M232 150Q340 128 448 150" fill="none" stroke="${I}" stroke-width="26" stroke-linecap="round"/>
+        <path d="M188 150q8-34 58-30q16 2 14 24q-2 30-30 34q-46 4-42-28Z" fill="${I}"/><path d="M492 150q-8-34-58-30q-16 2-14 24q2 30 30 34q46 4 42-28Z" fill="${I}"/>
+        <path d="M200 158c-28 10-40 40-18 60s-10 44 10 60 0 40-12 54" fill="none" stroke="${I}" stroke-width="5" stroke-dasharray="14 4"/>
+        <path d="M150 96q-14 22 0 44M128 84q-24 34 0 68M530 96q14 22 0 44M552 84q24 34 0 68" fill="none" stroke="${R}" stroke-width="5" stroke-linecap="round"/>
+        <path d="M560 160H780V300H628L590 336L600 300H560Z" fill="${P}" stroke="${I}" stroke-width="5"/>${T(576,198,'“Hi, it’s me. I lost',20,'font-style="italic"')}${T(576,228,'my phone. Can you',20,'font-style="italic"')}${T(576,258,'reset my password?”',20,'font-style="italic"')}${T(576,288,'— caller posing as staff',13,`fill="${R}"`)}`
+    };
+    let sc=S[kind];
+    if(!sc){const cx=420+(seed%300),cy=60+(seed>>8)%180;sc=`<circle cx="${cx}" cy="${cy}" r="140" fill="url(#d${k})" stroke="${R}" stroke-width="4"/>`}
+    return `<svg viewBox="0 0 800 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${defs}${bg}${sc}</svg>`;
+  }
+  function fig(p){
+    let h=0;for(const c of p.slug)h=(h*31+c.charCodeAt(0))>>>0;
+    const pic=p.image?`<img src="${esc(p.image)}" alt="${esc(p.caption||'')}" loading="lazy">`:art(p.art||ARTMAP[p.tag],h);
+    const cap=(p.caption||p.credit)?`<figcaption><span>${esc(p.caption||'')}</span>${p.credit||!p.image?`<small>${esc(p.credit||'Illustration: CyberNet')}</small>`:''}</figcaption>`:'';
+    return `<figure class="np-fig"><div class="pic">${pic}</div>${cap}</figure>`;
+  }
+  const issue=i=>POSTS.length-i, ptilt=i=>[-1.6,1.2,-.7,1.8,-1.2,.6][i%6];
+  const EARS=['Verified by analysts','Free edition'];
+  document.getElementById('posts').innerHTML=POSTS.map((p,i)=>{const nx=POSTS[(i+1)%POSTS.length];return `<button class="post" type="button" data-slug="${esc(p.slug)}" style="--tilt:${ptilt(i)}deg"><span class="np-mast">The CyberNet Dispatch</span><span class="np-line"><span>Vol. I · No. ${issue(i)}</span><span>${esc(p.date)}</span><span>${esc(p.read)}</span></span><span class="np-kick">${esc(p.tag)}</span><h3>${esc(p.title)}</h3>${fig(p)}<p class="np-cols">${esc(p.summary)}</p>${POSTS.length>1?`<span class="np-inside"><b>Inside</b>${esc(nx.title)}</span>`:''}<span class="np-more"><span>Read the full story</span><span>Page 1 →</span></span></button>`}).join('');
+  /* blog front page, built from POSTS so new posts land on it automatically */
+  (function(){
+    const fp=document.getElementById('frontpage');if(!fp||!POSTS.length)return;const L=POSTS[0],rest=POSTS.slice(1,4);
+    const first=(L.body||[]).find(l=>!l.startsWith('## ')&&!l.startsWith('- '))||L.summary;
+    const today=new Date().toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'});
+    const nums=POSTS.slice(0,4).filter(p=>p.facts&&p.facts[0]).map(p=>`<div><b>${esc(p.facts[0][0])}</b><span>${esc(p.facts[0][1])}</span></div>`).join('');
+    fp.innerHTML=`<span class="fp-stamp">Latest edition</span><div class="np-ears"><span class="np-ear">${EARS[0]}</span><p class="np-big">The CyberNet Dispatch</p><span class="np-ear">${EARS[1]}</span></div><p class="np-sub">How real breaches happened, and what they mean for companies like yours</p><div class="np-line"><span>Vol. I · No. ${POSTS.length}</span><span>${esc(today)}</span><span>${POSTS.length} ${POSTS.length===1?'story':'stories'} in this edition</span></div>
+    <div class="fp-grid"><a class="fp-lead" href="#post-${esc(L.slug)}"><span class="np-kick">${esc(L.tag)}</span><h3>${esc(L.title)}</h3>${fig(L)}<p class="stand">${esc(L.summary)}</p><p class="cols">${esc(first)}</p><span class="fp-more">Continued on page 2 →</span></a>
+    <div class="fp-side">${rest.map((o,j)=>`<a href="#post-${esc(o.slug)}"><span class="np-kick">${esc(o.tag)}</span><h4>${esc(o.title)}</h4>${j===0?fig(o):''}<p>${esc(o.summary)}</p><span class="fp-more">Page ${j+3} →</span></a>`).join('')}</div></div>
+    ${nums?`<div class="fp-nums"><h5>The week in numbers</h5>${nums}</div>`:''}`;
+  })();
+  function richBody(p){
+    let h=body(p.body);
+    if(p.steps&&p.steps.length){const box=`<div class="steps"><h5>How the attack worked</h5><ol>${p.steps.map((t,k)=>`<li style="transition-delay:${k*.18}s">${esc(t)}</li>`).join('')}</ol></div>`;const m=h.match(/<h2>How it happened<\/h2>/i);h=m?h.replace(m[0],m[0]+box):box+h}
+    if(p.quote){let i=-1;for(let k=0;k<4;k++){const n=h.indexOf('</p>',i+1);if(n<0)break;i=n}if(i>0)h=h.slice(0,i+4)+`<blockquote class="pq">${esc(p.quote)}</blockquote>`+h.slice(i+4)}
+    return h;
+  }
+  function body(lines){let out='',ul=false;for(const l of lines){if(l.startsWith('- ')){if(!ul){out+='<ul>';ul=true}out+=`<li>${esc(l.slice(2))}</li>`;continue}if(ul){out+='</ul>';ul=false}out+=l.startsWith('## ')?`<h2>${esc(l.slice(3))}</h2>`:`<p>${esc(l)}</p>`}return out+(ul?'</ul>':'')}
+  const reader=document.getElementById('reader'),rbody=document.getElementById('rbody');let lastY=0;
+  {const rp=document.getElementById('rprog');let t=false;reader.addEventListener('scroll',()=>{if(t)return;t=true;requestAnimationFrame(()=>{t=false;const m=reader.scrollHeight-reader.clientHeight;rp.style.transform='scaleX('+(m>0?Math.min(1,reader.scrollTop/m):0).toFixed(4)+')'})},{passive:true})}
+  function route(){
+    const m=location.hash.match(/^#post-([a-z0-9-]+)$/),p=m&&POSTS.find(x=>x.slug===m[1]);
+    if(!p){if(reader.classList.contains('open')){reader.classList.remove('open');document.body.style.overflow='';const t=location.hash.length>1&&document.getElementById(location.hash.slice(1));t?t.scrollIntoView():scrollTo(0,lastY)}return}
+    if(!reader.classList.contains('open'))lastY=scrollY;
+    const n=issue(POSTS.indexOf(p));
+    const others=POSTS.filter(x=>x!==p).slice(0,3);
+    rbody.innerHTML=`<div class="np-ears"><span class="np-ear">${EARS[0]}</span><p class="np-big">The CyberNet Dispatch</p><span class="np-ear">${EARS[1]}</span></div><p class="np-sub">Breach intelligence for technology companies</p><div class="np-line"><span>Vol. I · No. ${n}</span><span>${esc(p.date)}</span><span>${esc(p.read)}</span></div>
+    <div class="np-front"><div class="lead"><span class="np-kick">${esc(p.tag)}</span><h1 id="rtitle">${esc(p.title)}</h1><p class="stand">${esc(p.summary)}</p><p class="byl">By CyberNet Analysts</p>${fig(p)}<div class="cols">${p.facts?`<div class="facts"><h3>By the numbers</h3>${p.facts.map(f=>`<div><b>${esc(f[0])}</b><span>${esc(f[1])}</span></div>`).join('')}</div>`:''}${richBody(p)}</div>${p.timeline&&p.timeline.length?`<div class="tl"><h5>Timeline</h5><ol>${p.timeline.map((t,k)=>`<li style="transition-delay:${k*.15}s"><b>${esc(t[0])}</b><span>${esc(t[1])}</span></li>`).join('')}</ol></div>`:''}${p.sources&&p.sources.length?`<div class="src"><h4>Sources</h4><ol>${p.sources.map(s=>`<li><a href="${esc(s[1])}" target="_blank" rel="noopener">${esc(s[0])}</a></li>`).join('')}</ol></div>`:''}</div>
+    <aside class="also">${others.length?`<h3>Also in this issue</h3>${others.map((o,j)=>`<a href="#post-${esc(o.slug)}"><span class="np-kick">${esc(o.tag)}</span><h4>${esc(o.title)}</h4>${j===0?fig(o):''}<p>${esc(o.summary)}</p><span class="cont">Continued on page ${j+2}</span></a>`).join('')}`:''}<div class="notice"><b>Notice</b><p>Is your company leaving the same doors open? Our analysts will map your external network and tell you.</p><a class="btn hot sm" href="#/contact">Speak to an analyst</a></div></aside></div>`;
+    if(!still){rbody.classList.remove('spin');void rbody.offsetWidth;rbody.classList.add('spin')}
+    rbody.querySelectorAll('.steps,.tl').forEach(el=>{const io=new IntersectionObserver(es=>{if(es[0].isIntersecting){el.classList.add('on');io.disconnect()}},{root:reader,threshold:.25});io.observe(el)});
+    reader.classList.add('open');document.body.style.overflow='hidden';reader.scrollTop=0;document.getElementById('rclose').focus();
+  }
+  document.getElementById('posts').addEventListener('click',e=>{const b=e.target.closest('.post');if(b)location.hash='post-'+b.dataset.slug});
+  let readerFrom='#blog';addEventListener('hashchange',e=>{const o=new URL(e.oldURL).hash;if(/^#post-/.test(location.hash)&&!/^#post-/.test(o))readerFrom=o==='#/blog'?o:'#blog'});
+  document.getElementById('rclose').addEventListener('click',()=>{location.hash=readerFrom});
+  addEventListener('keydown',e=>{if(e.key==='Escape'&&reader.classList.contains('open'))location.hash=readerFrom});
+  addEventListener('hashchange',route);route();
+
+  /* carousel */
+  const rail=document.getElementById('posts'),dots=document.getElementById('dots');
+  dots.innerHTML=POSTS.map(()=>'<i></i>').join('');
+  const cards=()=>[...rail.querySelectorAll('.post')];
+  function cur(){const l=rail.getBoundingClientRect().left;let b=0,d=1e9;cards().forEach((c,i)=>{const x=Math.abs(c.getBoundingClientRect().left-l);if(x<d){d=x;b=i}});return b}
+  function go(i){const c=cards(),n=Math.max(0,Math.min(c.length-1,i));rail.scrollTo({left:c[n].offsetLeft-c[0].offsetLeft,behavior:still?'auto':'smooth'})}
+  function mark(){const i=cur();[...dots.children].forEach((d,k)=>d.classList.toggle('on',k===i))}
+  rail.addEventListener('scroll',mark,{passive:true});mark();
+  document.getElementById('prev').addEventListener('click',()=>go(cur()-1));
+  document.getElementById('next').addEventListener('click',()=>go(cur()+1));
+  rail.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();go(cur()+1)}if(e.key==='ArrowLeft'){e.preventDefault();go(cur()-1)}});
+  let dragX=null,startL=0,moved=false;
+  rail.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;dragX=e.clientX;startL=rail.scrollLeft;moved=false});
+  addEventListener('pointermove',e=>{if(dragX===null)return;const dx=e.clientX-dragX;if(Math.abs(dx)>6){moved=true;rail.classList.add('drag')}if(moved)rail.scrollLeft=startL-dx});
+  addEventListener('pointerup',()=>{if(dragX===null)return;dragX=null;if(moved){rail.classList.remove('drag');go(cur())}});
+  rail.addEventListener('click',e=>{if(moved){e.stopPropagation();e.preventDefault();moved=false}},true);
+
+  translateDOM(document.body);
+
+  /* visit trackers: only after consent, kept in memory in this tab, never sent */
+  const ok=()=>{try{return localStorage.getItem('cybernet-consent')==='yes'}catch(e){return false}};
+  const dwell={};let dwellOn=null,dwellT=0;
+  document.getElementById('plans').addEventListener('pointerover',e=>{if(!ok())return;const pl=e.target.closest('.plan');const n=pl&&pl.querySelector('h3').textContent;if(n!==dwellOn){if(dwellOn)dwell[dwellOn]=(dwell[dwellOn]||0)+Date.now()-dwellT;dwellOn=n;dwellT=Date.now()}});
+  document.getElementById('plans').addEventListener('pointerleave',()=>{if(dwellOn)dwell[dwellOn]=(dwell[dwellOn]||0)+Date.now()-dwellT;dwellOn=null});
+  let maxScroll=0;addEventListener('scroll',()=>{if(ok())maxScroll=Math.max(maxScroll,scrollY+innerHeight)},{passive:true});
+  const tLoad=Date.now();
+  const trail=[];let lastT=0;
+  addEventListener('pointermove',e=>{const t=performance.now();if(t-lastT<60||trail.length>5000||!ok())return;lastT=t;trail.push([e.pageX,e.pageY])},{passive:true});
+  addEventListener('scroll',()=>{const t=performance.now();if(t-lastT<120||trail.length>5000||!ok())return;lastT=t;trail.push([innerWidth/2,scrollY+innerHeight/2,1])},{passive:true});
+  const secNames={top:'Opening',approach:'Methodology',fronts:'Coverage',urgent:'Change Healthcare story',findings:'Example findings',pricing:'Pricing','ai-review':'AI application review',blog:'Insights',contact:'Contact',story:'This story'};
+  const secTime={},secIn={};
+  document.querySelectorAll('header.hero,section').forEach(s=>{if(!s.id)s.id=s.classList.contains('urgent')?'urgent':'findings'});
+  const sio=new IntersectionObserver(es=>{const t=Date.now();for(const x of es){const id=x.target.id;if(x.isIntersecting){if(ok())secIn[id]=t}else if(secIn[id]){secTime[id]=(secTime[id]||0)+t-secIn[id];delete secIn[id]}}},{threshold:.5});
+  document.querySelectorAll('header.hero,section').forEach(s=>sio.observe(s));
+  let seen=0;
+
+  /* the watcher */
+  const BANDIT=`<svg class="bandit" viewBox="0 0 132 112" aria-hidden="true">
+    <defs><radialGradient id="eg" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#c75b64" stop-opacity=".55"/><stop offset="1" stop-color="#c75b64" stop-opacity="0"/></radialGradient>
+    <linearGradient id="hd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2c2c31"/><stop offset=".45" stop-color="#0f0f11"/><stop offset="1" stop-color="#050505"/></linearGradient></defs>
+    <path d="M8 112 C6 54 30 6 66 6 C102 6 126 54 124 112Z" fill="url(#hd)"/>
+    <path d="M16 112 C14 62 34 18 62 10" fill="none" stroke="#8a8a92" stroke-width="2" stroke-opacity=".7"/>
+    <path d="M66 6 C70 22 68 30 64 36" fill="none" stroke="#000" stroke-opacity=".35" stroke-width="3"/>
+    <ellipse cx="66" cy="66" rx="34" ry="38" fill="#0b0b0c"/>
+    <ellipse cx="66" cy="60" rx="40" ry="20" fill="url(#eg)"/>
+    <rect x="30" y="50" width="72" height="20" rx="10" fill="#030303"/>
+    <path d="M100 58 l16 -6 l-4 10 l6 6 l-18 -2z" fill="#030303"/>
+    <g class="lid">
+      <ellipse cx="52" cy="60" rx="8" ry="4.5" fill="#c75b64"/><ellipse cx="80" cy="60" rx="8" ry="4.5" fill="#c75b64"/>
+      <circle class="pu" cx="52" cy="60" r="2.6" fill="#1a0306"/><circle class="pu" cx="80" cy="60" r="2.6" fill="#1a0306"/>
+    </g>
+    <path d="M54 88 q12 5 24 0" stroke="#1f1f23" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  </svg>`;
+  const HANDS=`<svg class="hands" viewBox="0 0 120 30" aria-hidden="true">
+    ${[14,84].map(x=>`<g transform="translate(${x} 0)"><rect x="0" y="10" width="26" height="20" rx="7" fill="#0f0f11"/>${[0,6.5,13,19.5].map(f=>`<rect x="${f}" y="${2+(f%13?1:0)}" width="6.5" height="17" rx="3.2" fill="#1a1a1d" stroke="#8a8a92" stroke-opacity=".6" stroke-width="1"/>`).join('')}</g>`).join('')}
+  </svg>`;
+  const lines=['I see you.','Interesting choice.','Still unpatched?','Taking notes.'].map(s=>T(s));
+  document.querySelectorAll('.peek-me').forEach((el,i)=>{
+    const w=document.createElement('div');w.className='peek top';el.before(w);
+    w.innerHTML=BANDIT+`<span class="whisper">${lines[i%lines.length]}</span>`;w.append(el);w.insertAdjacentHTML('beforeend',HANDS);
+    const pus=w.querySelectorAll('.pu'),svg=w.querySelector('.bandit');
+    w.addEventListener('pointerenter',()=>{if(ok())seen++});
+    w.addEventListener('pointermove',e=>{const r=svg.getBoundingClientRect(),cx=r.left+r.width/2,cy=r.top+r.height*.54,dx=e.clientX-cx,dy=e.clientY-cy,l=Math.hypot(dx,dy)||1;pus.forEach(p=>p.style.transform=`translate(${(dx/l*4).toFixed(2)}px,${(dy/l*2).toFixed(2)}px)`)});
+  });
+  if(matchMedia('(hover: none)').matches){
+    const wio=new IntersectionObserver(es=>{for(const e of es){e.target.classList.toggle('watch',e.isIntersecting);if(e.isIntersecting&&ok())seen++}},{rootMargin:'-35% 0px -35% 0px'});
+    document.querySelectorAll('.peek').forEach(p=>wio.observe(p));
+  }
+
+  /* scroll reveal hooks (CSS does the animating) */
+  const big=document.getElementById('big');let wi=0;
+  big.innerHTML=big.innerHTML.replace(/(<b>.*?<\/b>|[^\s<]+)/g,m=>`<span class="w" style="--i:${wi++}">${m}</span>`);
+  document.querySelectorAll('section:not(.story) h2,section .lede,.step,.verify,.peek,.code,form,.chips,.posts').forEach(e=>e.classList.add('rv'));
+  document.querySelectorAll('.front').forEach(e=>e.classList.add('rl'));
+  document.querySelectorAll('#radar,.eye').forEach(e=>e.classList.add('rz'));
+
+  /* consent + browser readout */
+  const KEY='cybernet-consent';
+  const getC=()=>{try{return localStorage.getItem(KEY)}catch(e){return null}};
+  const setC=v=>{try{localStorage.setItem(KEY,v)}catch(e){}};
+  const cbox=document.getElementById('consent');
+  if(!getC())setTimeout(()=>cbox.classList.add('show'),1200);
+  document.getElementById('callow').addEventListener('click',()=>{setC('yes');cbox.classList.remove('show')});
+  document.getElementById('cdeny').addEventListener('click',()=>{setC('no');cbox.classList.remove('show')});
+  let pending=false,built=false;
+  const stage=document.getElementById('stage'),story=document.getElementById('story');
+  function allow(){if(getC()==='yes'){buildStory();return}cbox.classList.add('show');document.getElementById('callow').focus();pending=true}
+  document.getElementById('reveal').addEventListener('click',allow);
+  document.getElementById('callow').addEventListener('click',()=>{const r=story.getBoundingClientRect();if(pending||(r.top<innerHeight&&r.bottom>0))buildStory()});
+  new IntersectionObserver(es=>{if(es[0].isIntersecting&&getC()==='yes')buildStory()},{threshold:0}).observe(story);
+
+  function parseUA(){
+    const ua=navigator.userAgent,d=navigator.userAgentData;
+    let os='Unknown',br='Unknown';
+    if(/iPhone|iPad|iPod/.test(ua))os='iOS '+((ua.match(/OS (\d+)[_.](\d+)/)||[]).slice(1,3).join('.'));
+    else if(/Android/.test(ua))os='Android '+((ua.match(/Android ([\d.]+)/)||[])[1]||'');
+    else if(/Mac OS X/.test(ua))os=(navigator.maxTouchPoints>1?'iPadOS':'macOS');
+    else if(/Windows/.test(ua))os='Windows';
+    else if(/CrOS/.test(ua))os='ChromeOS';
+    else if(/Linux/.test(ua))os='Linux';
+    const m=ua.match(/(Edg|OPR|SamsungBrowser|Firefox|FxiOS|CriOS|Chrome|Version)\/([\d]+)/);
+    if(m){const n={Edg:'Edge',OPR:'Opera',SamsungBrowser:'Samsung Internet',FxiOS:'Firefox',CriOS:'Chrome',Version:'Safari'}[m[1]]||m[1];br=n+' '+m[2]}
+    if(d&&d.platform&&os==='Unknown')os=d.platform;
+    const touch=navigator.maxTouchPoints>0,w=Math.min(screen.width,screen.height);
+    const dev=/iPad|Tablet/.test(ua)||(os==='iPadOS')||(touch&&w>=600&&!/Mobi/.test(ua)&&/Android/.test(ua))?'Tablet':(/Mobi|iPhone/.test(ua)?'Phone':'Desktop or laptop');
+    return {os:os.trim(),br,dev};
+  }
+  function fmtDur(ms){const s=Math.round(ms/1000);return s<60?T('{n} seconds',{n:s}):T('{m} min {s} s',{m:Math.floor(s/60),s:s%60})}
+  function gpu(){try{const c=document.createElement('canvas'),g=c.getContext('webgl')||c.getContext('experimental-webgl');if(!g)return 'Not shared';const x=g.getExtension('WEBGL_debug_renderer_info');return (x?g.getParameter(x.UNMASKED_RENDERER_WEBGL):g.getParameter(g.RENDERER))||'Not shared'}catch(e){return 'Not shared'}}
+  function drawReplay(cv,upto){
+    const r=cv.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,2);cv.width=r.width*d;cv.height=r.height*d;const x=cv.getContext('2d');x.setTransform(d,0,0,d,0,0);
+    const W=r.width,H=r.height,docH=document.documentElement.scrollHeight,docW=document.documentElement.scrollWidth,top=22;
+    x.clearRect(0,0,W,H);
+    const secs=[...document.querySelectorAll('header.hero,section')];
+    secs.forEach((s,i)=>{const a=(s.offsetTop/docH)*W,b=((s.offsetTop+s.offsetHeight)/docH)*W;x.fillStyle=i%2?'#121214':'#1a1a1d';x.fillRect(a,top,b-a,H-top);
+      x.fillStyle='#a8a8ad';x.font='11px "Manrope",sans-serif';const lab=T(secNames[s.id]||'').split(' ')[0];if(b-a>x.measureText(lab).width+6)x.fillText(lab,a+3,14)});
+    x.globalCompositeOperation='lighter';
+    const n=Math.min(trail.length,upto);
+    for(let i=0;i<n;i++){const [px,py,sc]=trail[i],X=(py/docH)*W,Y=top+(px/docW)*(H-top);
+      const g=x.createRadialGradient(X,Y,0,X,Y,sc?6:9);g.addColorStop(0,sc?'rgba(138,138,146,.5)':'rgba(176,58,69,.45)');g.addColorStop(1,'rgba(176,58,69,0)');x.fillStyle=g;x.fillRect(X-9,Y-9,18,18)}
+    x.globalCompositeOperation='source-over';
+    if(n){const [px,py]=trail[n-1];x.fillStyle='#fff';x.beginPath();x.arc((py/docH)*W,top+(px/docW)*(H-top),3.5,0,7);x.fill()}
+  }
+  function replay(){const cv=document.getElementById('heat');if(!cv)return;if(still||!trail.length){drawReplay(cv,trail.length);return}let i=0;const step=Math.max(4,Math.ceil(trail.length/150));(function f(){i+=step;drawReplay(cv,i);if(i<trail.length)requestAnimationFrame(f)})()}
+  /* Vulnerability table. Last checked 12 December 2026. Add new entries at the top of each list. */
+  const VULNS={
+    chromium:[
+      {cve:'CVE-2026-125350',fix:[157],what:'Use-after-free in the XML parser',st:'Exploited in the wild',src:'https://www.bleepingcomputer.com/news/security/google-patches-eighth-chrome-zero-day-exploited-in-attacks-this-year/'},
+      {cve:'CVE-2026-87491',fix:[153],what:'Out-of-bounds write in the V8 JavaScript engine',st:'Exploited in the wild',src:'https://www.securityweek.com/chrome-153-patches-seventh-zero-day-of-2026/'},
+      {cve:'CVE-2025-10585',fix:[140],what:'Type confusion in the V8 JavaScript engine',st:'Exploited in the wild',src:'https://nvd.nist.gov/vuln/detail/CVE-2025-10585'}
+    ],
+    firefox:[
+      {cve:'CVE-2026-15718',fix:[152],what:'Invalid pointer in WebAssembly, fixed in 152.0.6',st:'Public exploit code',src:'https://threatprotect.qualys.com/2026/07/15/mozilla-firefox-zero-day-vulnerabilities-exploited-in-attacks-cve-2026-15718-cve-2026-15719/'}
+    ],
+    ios:[
+      {cve:'CVE-2026-86950',fix:[26,7],what:'Out-of-bounds write in CoreGraphics, fixed in 26.7.1',st:'Exploited in targeted attacks',src:'https://theregister.com/security/2026/09/29/apple-patches-coregraphics-zero-day-already-exploited-in-targeted-attacks/5299721'},
+      {cve:'CVE-2026-20700',fix:[26,3],what:'Memory corruption in dyld',st:'Exploited in targeted attacks',src:'https://helpnetsecurity.com/2026/02/12/apple-zero-day-fixed-cve-2026-20700'},
+      {cve:'CVE-2025-43300',fix:[18,6],what:'Out-of-bounds write in ImageIO, fixed in 18.6.2',st:'Exploited in targeted attacks',src:'https://support.apple.com/124925'}
+    ]
+  };
+  // Latest-version estimates: a known release plus a 4-week cadence.
+  const LATEST={chromium:{v:157,d:'2026-11-10'},firefox:{v:152,d:'2026-06-23'}};
+  function estLatest(k){const a=LATEST[k],[y,m,dd]=a.d.split('-').map(Number),t=new Date(y,m-1,dd);return a.v+Math.max(0,Math.floor((Date.now()-t)/(28*864e5)))}
+  const lt=(a,b)=>{for(let i=0;i<b.length;i++){const x=a[i]||0;if(x!==b[i])return x<b[i]}return false};
+  let IPI=null;
+  async function adBlocked(){try{const b=document.createElement('div');b.className='adsbox ad-banner ad_unit sponsored-ad pub_300x250';b.style.cssText='position:absolute;left:-9999px;top:0;width:300px;height:250px';b.innerHTML='&nbsp;';document.body.appendChild(b);await new Promise(r=>setTimeout(r,150));const cs=getComputedStyle(b),hid=!b.offsetHeight||cs.display==='none'||cs.visibility==='hidden';b.remove();return hid}catch(e){return false}}
+  function traitCount(){let n=0;const nv=navigator;[nv.userAgent,nv.platform,screen.width,devicePixelRatio,screen.colorDepth,Intl.DateTimeFormat().resolvedOptions().timeZone,(nv.languages||[]).join(),nv.hardwareConcurrency,nv.deviceMemory,nv.maxTouchPoints,nv.connection&&nv.connection.effectiveType].forEach(v=>{if(v!==undefined&&v!==null&&v!=='')n++});n+=2;if(gpu())n++;return n}
+  async function vulnReport(){
+    const ua=navigator.userAgent,box=document.getElementById('vrep'),f=[];
+    let fam=null,ver=null,name='';
+    let m;
+    if(/iPhone|iPad|iPod/.test(ua)){fam='ios';m=ua.match(/Version\/(\d+)(?:\.(\d+))?/);if(!m){m=ua.match(/OS (\d+)_(\d+)/);if(m&&+m[1]>=18)m=null}ver=m?[+m[1],+(m[2]||0)]:null;name='iOS '+(ver?ver.join('.'):'')}
+    else if((m=ua.match(/Firefox\/(\d+)/))){fam='firefox';ver=[+m[1]];name='Firefox '+m[1]}
+    else if((m=ua.match(/(Edg|OPR|Chrome)\/(\d+)/))&&!/Version\/[\d.]+ .*Safari/.test(ua)){fam='chromium';ver=[+m[2]];name=({Edg:'Edge',OPR:'Opera',Chrome:'Chrome'})[m[1]]+' '+m[2]}
+    if(fam&&ver){
+      for(const v of VULNS[fam])if(lt(ver,v.fix))f.push({sev:'Critical',t:v.cve+': '+T(v.what),d:T('{name} is older than the version that fixed this.',{name})+' '+T('Status: {st}.',{st:T(v.st)}),fix:T('Update now and restart the browser.'),src:v.src});
+      if(LATEST[fam]){const L=estLatest(fam),gap=L-ver[0];if(gap>=2&&!f.length)f.push({sev:'High',t:T('{name} is about {n} versions behind',{name,n:gap}),d:T('Every release fixes security bugs. The current release is around version {v}.',{v:L}),fix:T('Turn on automatic updates and restart the browser.')})}
+    }
+    try{if(navigator.userAgentData&&/Windows/.test(ua)){const hv=await navigator.userAgentData.getHighEntropyValues(['platformVersion']);const mj=parseInt(hv.platformVersion,10);if(mj>0&&mj<13)f.push({sev:'High',t:T('Windows 10 no longer receives free security updates'),d:T('Microsoft ended support for Windows 10 on 14 October 2025. New vulnerabilities found since then stay unpatched without paid Extended Security Updates.'),fix:T('Upgrade to Windows 11 or enrol in Extended Security Updates.'),src:'https://support.microsoft.com/en-us/windows/windows-10-support-has-ended-on-october-14-2025-2ca8b313-1946-43d3-b55c-2b95b107f281'})}}catch(e){}
+    /* exposure checks: real, and true for most phones even when fully patched */
+    const ios=/iPhone|iPad|iPod/.test(ua),mob=ios||/Android|Mobi/.test(ua),e=[];
+    if(IPI&&IPI.ip){const relay=/cloudflare|akamai|fastly|apple|private relay|vpn|m247|datacamp|nord|proton|mullvad|express|surfshark|zscaler/i.test(IPI.org||'');
+      if(!relay)e.push({sev:'High',t:T('Your real IP address and provider are visible to every site'),d:T('Any website you open can see {ip}, that you are on {org}, and that you are near {city}. This is what attackers use to find and target a network.',{ip:IPI.ip,org:IPI.org||T('your provider'),city:IPI.city||T('your city')}),fix:ios?T('Turn on iCloud Private Relay in Settings, under your name and iCloud, or use a trusted VPN.'):T('Use a trusted VPN, especially on public Wi-Fi.')})}
+    if(!(await adBlocked()))e.push({sev:'Medium',t:T('No tracker blocking detected'),d:T('A test element that blockers normally hide stayed visible. Ad and tracking scripts on other sites can most likely run freely and build a profile of you.'),fix:ios?T('Install a content blocker from the App Store and switch it on in Settings, under Safari and Extensions.'):T('Use a browser with built-in tracker blocking, or a reputable blocker extension.')});
+    const tc=traitCount();e.push({sev:'Medium',t:T('{n} details identify this device without cookies',{n:tc}),d:T('Your screen, graphics chip, time zone, language and more were readable here without asking. Combined, details like these can recognise a device again even after cookies are cleared.'),fix:ios?T("Set Safari's Advanced Tracking and Fingerprinting Protection to All Browsing."):T('Use a browser with fingerprinting protection, such as Firefox or Brave.')});
+    if(!navigator.globalPrivacyControl)e.push({sev:'Low',t:T("Your browser doesn't ask sites not to sell your data"),d:T("It doesn't send the Global Privacy Control signal, which in places such as California legally requires sites to stop selling or sharing your data."),fix:T('Use a browser that supports Global Privacy Control, such as Firefox, Brave or DuckDuckGo, and switch it on.')});
+    const card=(x,cls)=>`<div class="vf${cls}"><span class="sev${x.sev==='Critical'?' crit':x.sev==='Medium'?' med':x.sev==='Low'?' low':''}">${T(x.sev)}</span><b>${esc(x.t)}</b><p>${esc(x.d)}</p><p class="fx"><strong>${T('Fix:')}</strong> ${esc(x.fix)}${x.src?` <a href="${esc(x.src)}" target="_blank" rel="noopener">${T('Source')}</a>`:''}</p></div>`;
+    const dev=mob?T('phone'):T('device');
+    let html='<div class="vgrid">';
+    const RANK={Critical:0,High:1,Medium:2,Low:3},all=f.map(x=>[x,'']).concat(e.map(x=>[x,' exp'])).sort((a,b)=>RANK[a[0].sev]-RANK[b[0].sev]);
+    if(all.length)html+=card(all[0][0],all[0][1]);
+    else html+=`<div class="vf ok"><span class="sev okb">${T('Patched')}</span><b>${name?T('No known vulnerabilities found in {name}',{name:esc(name)}):T('No known vulnerabilities found')}</b><p>${T('Your software is up to date as far as we can tell from here. But being patched is not the same as being private:')}</p></div>`;
+    html+='</div>';
+    document.getElementById('spotline').innerHTML=f.length?T('This is one device. Your company has <em>hundreds</em>.'):T('Your {dev} is patched. Your company\'s <em>300 devices</em> probably aren\'t.',{dev});
+    document.getElementById('spotsub').textContent=f.length?T('Our analysts find these across your whole network, every month.'):T('And every one of them leaks like this. That is exactly what we check.');
+    box.innerHTML=html;remeasure();
+    box.insertAdjacentHTML('beforeend','<p class="vnote">'+T("Checked in your browser against CyberNet's vulnerability list, last updated 12 December 2026. Browsers hide minor version numbers, so a match means likely affected.")+'</p>');remeasure();
+  }
+
+  function fillVisit(){
+    if(!built)return;
+    for(const id in secIn){secTime[id]=(secTime[id]||0)+Date.now()-secIn[id];secIn[id]=Date.now()}
+    document.getElementById('s-vs').innerHTML=`<span><b>${fmtDur(Date.now()-tLoad)}</b>${T('on this page')}</span><span><b>${Math.round(Math.max(maxScroll,scrollY+innerHeight)).toLocaleString()}</b>${T('pixels scrolled')}</span><span><b>${trail.length.toLocaleString()}</b>${T('movements recorded')}</span><span><b>${seen}</b>${T('times the watcher saw you')}</span>`;
+    const lin=Object.entries(secTime).filter(([k,v])=>k!=='contact'&&k!=='story'&&v>=1000).sort((a,b)=>b[1]-a[1]).slice(0,3),mx=lin.length?lin[0][1]:1;
+    document.getElementById('s-lin').innerHTML=lin.map(([k,v])=>`<div><span>${esc(T(secNames[k]||k))}</span><i style="width:${Math.max(8,v/mx*100)}%"></i><em>${fmtDur(v)}</em></div>`).join('');
+    if(dwellOn){dwell[dwellOn]=(dwell[dwellOn]||0)+Date.now()-dwellT;dwellT=Date.now()}
+    const top=Object.entries(dwell).sort((a,b)=>b[1]-a[1])[0];
+    document.getElementById('s-eye').innerHTML=top?T('You spent <em>{t}</em> looking at {p}.',{t:esc(fmtDur(top[1])),p:esc(T(top[0]))}):T('You scrolled past our pricing without stopping.');
+    document.getElementById('s-seen').textContent=seen?T(seen>1?'The watcher saw you {n} times. You probably didn\'t think of him as tracking anything. Most tracking doesn\'t look like tracking.':'The watcher saw you once. You probably didn\'t think of him as tracking anything. Most tracking doesn\'t look like tracking.',{n:seen}):T('The watcher never caught you, but this page still logged every move. Most tracking doesn\'t look like tracking.');
+  }
+  function hdeck(){const st=document.getElementById('s-hw'),dots=document.getElementById('hdots'),pv=document.querySelector('.hprev'),nx=document.querySelector('.hnext');if(!st||st.dataset.ok)return;st.dataset.ok=1;
+    const cards=[...st.children];dots.innerHTML=cards.map(()=>'<i></i>').join('');const ds=[...dots.children];
+    const step=()=>cards.length>1?cards[1].offsetLeft-cards[0].offsetLeft:st.clientWidth;
+    const vis=()=>Math.max(1,Math.floor((st.clientWidth+4)/step()));
+    const upd=()=>{const i=Math.round(st.scrollLeft/step()),v=vis();ds.forEach((d,k)=>d.classList.toggle('on',k>=i&&k<i+v));pv.disabled=st.scrollLeft<4;nx.disabled=st.scrollLeft+st.clientWidth>=st.scrollWidth-4};
+    pv.onclick=()=>st.scrollBy({left:-step()*vis(),behavior:'smooth'});nx.onclick=()=>st.scrollBy({left:step()*vis(),behavior:'smooth'});
+    ds.forEach((d,k)=>d.onclick=()=>st.scrollTo({left:k*step(),behavior:'smooth'}));
+    st.addEventListener('scroll',()=>requestAnimationFrame(upd),{passive:true});addEventListener('resize',upd);upd();}
+  async function buildStory(){
+    if(built)return;built=true;pending=false;
+    stage.classList.remove('locked');
+    const u=parseUA(),tz=Intl.DateTimeFormat().resolvedOptions().timeZone;
+    const put=(k,v)=>{const el=document.getElementById(k);if(el)el.textContent=v};
+    put('s-dev',T(u.dev));
+    const NS=T('Not shared');const hw=[['Operating system',u.os],['Browser',u.br],['Graphics card',gpu()],['Processor',navigator.hardwareConcurrency?T('{n} cores',{n:navigator.hardwareConcurrency}):NS],['Memory',navigator.deviceMemory?T('At least {n} GB',{n:navigator.deviceMemory}):NS],['Screen',screen.width+' × '+screen.height+' at '+(devicePixelRatio||1)+'x'],['Language',(navigator.languages||[navigator.language]).slice(0,3).join(', ')],['Dark mode',T(matchMedia('(prefers-color-scheme: dark)').matches?'On':'Off')],['Connection',navigator.connection&&navigator.connection.effectiveType?navigator.connection.effectiveType.toUpperCase()+(navigator.connection.downlink?T(', about {n} Mbps',{n:navigator.connection.downlink}):'')+(navigator.connection.rtt?T(', {n} ms latency',{n:navigator.connection.rtt}):''):NS],['Arrived from',document.referrer?new URL(document.referrer).hostname:T('Direct visit')]];
+    document.getElementById('s-hw').innerHTML=hw.map(([k,v],i)=>`<div title="${esc(v)}"><i>${String(i+1).padStart(2,'0')}</i><span>${esc(T(k))}</span><b>${esc(v)}</b></div>`).join('');hdeck();
+    const clock=()=>T('Your clock says {t} in {tz}.',{t:new Date().toLocaleTimeString([], {hour:'2-digit',minute:'2-digit'}),tz:tz.replace(/_/g,' ')});
+    put('s-clock',clock());
+    let bat=false;
+    try{if(navigator.getBattery){const b=await navigator.getBattery();bat=true;const showB=()=>{const pc=Math.round(b.level*100);put('s-bat',pc+'%');put('s-clock',T(b.charging?'Plugged in and charging.':'Not charging, running on battery.')+' '+clock());const f=document.getElementById('s-bfill');f.dataset.w=pc;f.classList.toggle('chg',b.charging);if(step===4)f.style.width=pc+'%'};showB();b.addEventListener('chargingchange',showB);b.addEventListener('levelchange',showB)}}catch(e){}
+    if(!bat){document.getElementById('s-batt').classList.add('none');put('s-k3',T('When you are'));put('s-bat',new Date().toLocaleTimeString([], {hour:'2-digit',minute:'2-digit'}));put('s-clock',T('Your time zone is {tz}. Your browser hides your battery, but not your clock.',{tz:tz.replace(/_/g,' ')}))}
+    vulnReport();
+    fillVisit();
+    try{
+      const ctl=new AbortController();setTimeout(()=>ctl.abort(),6000);
+      const r=await fetch('https://ipapi.co/json/',{signal:ctl.signal});if(!r.ok)throw 0;const j=await r.json();IPI=j;vulnReport();
+      put('s-ip',j.ip||T('Unavailable'));put('s-loc',[j.city,j.region,j.country_name].filter(Boolean).join(', '));put('s-isp',j.org?T('Your internet provider: {isp}',{isp:j.org}):'');
+    }catch(e){
+      put('s-ip',tz.split('/').pop().replace(/_/g,' '));put('s-loc',T('Somewhere near here, judging by your time zone.'));put('s-isp',T('Your exact IP lookup was blocked on this network or preview. On the live site, it shows here.'));
+    }
+    remeasure();
+  }
+
+  let typed=false;
+  function typeWait(){if(typed||still)return;typed=true;const el=document.getElementById('tw'),t=el.textContent;el.textContent='';let i=0;(function n(){el.textContent=t.slice(0,++i);if(i<t.length)setTimeout(n,i===5?260:90)})()}
+
+  /* page progress bar: transform only, page height cached so the phone's address bar can't make it jump */
+  {const pb=document.getElementById('prog');let max=1,w=innerWidth,t=false;const m=()=>{max=Math.max(1,document.documentElement.scrollHeight-document.documentElement.clientHeight)};m();new ResizeObserver(m).observe(document.body);addEventListener('resize',()=>{if(innerWidth!==w){w=innerWidth;m()}});const u=()=>{t=false;pb.style.transform='scaleX('+Math.min(1,scrollY/max).toFixed(4)+')'};addEventListener('scroll',()=>{if(!t){t=true;requestAnimationFrame(u)}},{passive:true});u()}
+  /* scroll driver: the story locks in place and every scroll, swipe or key press shows the next chapter */
+  const chs=[...stage.querySelectorAll('.ch')],NC=chs.length,srail=document.getElementById('srail'),scount=document.getElementById('scount');
+  srail.innerHTML=chs.map(()=>'<i></i>').join('');
+  let step=-1,sc=0,sLocked=false,sArmed=true,inStory=false,sLastStep=0,sLastW=0,sLastY=scrollY;
+  const rootEl=document.documentElement;
+  function sPopKids(c){c.querySelectorAll('.vf,.sgrid>div,.hstrip>div,.vnote').forEach((el,k)=>{el.style.transitionDelay=(.25+k*.1)+'s';el.classList.add('in')})}
+  function remeasure(){sPopKids(chs[sc])}
+  function storyGo(force,s){
+    if(s===undefined)s=sc;
+    document.getElementById('sred').style.opacity=(s>=7?1:s/14).toFixed(2);
+    stage.classList.toggle('watching',s>1&&s<8&&built&&inStory);if(s===0&&inStory)typeWait();
+    if(s===step&&!force)return;step=s;
+    [...srail.children].forEach((d,i)=>d.classList.toggle('on',i===s));
+    if(!built)return;
+    if(s===4){const f=document.getElementById('s-bfill');f.style.width=(f.dataset.w||0)+'%'}
+    if(s===5||s===6)fillVisit();
+    if(s===5)replay();
+  }
+  function sshow(i,dir){
+    sc=i;chs.forEach((c,k)=>{c.classList.toggle('on',k===i);c.classList.toggle('past',k<i)});
+    const c=chs[i];c.scrollTop=dir<0?c.scrollHeight:0;sPopKids(c);
+    scount.textContent=(i+1)+' / '+NC;stage.classList.toggle('last',i===NC-1);storyGo(true,i);
+  }
+  const sSnap=()=>scrollTo({top:Math.round(story.getBoundingClientRect().top+scrollY),behavior:'instant'});
+  function slockOn(dir){sLocked=true;sArmed=false;inStory=true;rootEl.classList.add('slock','instory');sSnap();sshow(dir>0?0:NC-1,dir);sLastStep=performance.now()}
+  function slockOff(dir){
+    sLocked=false;rootEl.classList.remove('slock');
+    if(dir>0)document.getElementById('contact').scrollIntoView({behavior:still?'auto':'smooth'});
+    else if(dir<0)scrollBy({top:-innerHeight*.7,behavior:still?'auto':'smooth'});
+  }
+  function sgo(dir){
+    const now=performance.now();if(now-sLastStep<550)return;sLastStep=now;
+    const n=sc+dir;if(n<0||n>=NC){slockOff(dir);return}sshow(n,dir);
+  }
+  const sAtEdge=(dir)=>{const c=chs[sc];return dir>0?c.scrollTop+c.clientHeight>=c.scrollHeight-2:c.scrollTop<=1};
+  addEventListener('scroll',()=>{
+    const y=scrollY,dir=y>sLastY?1:y<sLastY?-1:0;sLastY=y;
+    const r=story.getBoundingClientRect(),vh=innerHeight;
+    if(sLocked){if(Math.abs(r.top)>2)sSnap();return}
+    const out=r.bottom<=0||r.top>=vh;if(out){sArmed=true;if(inStory){inStory=false;rootEl.classList.remove('instory');storyGo(true)}}
+    if(sArmed&&dir&&r.top<=vh*.12&&r.bottom>=vh*.88)slockOn(dir);
+  },{passive:true});
+  addEventListener('wheel',e=>{
+    if(!sLocked)return;if(Math.abs(e.deltaX)>Math.abs(e.deltaY)&&e.target.closest&&e.target.closest('.hstrip'))return;const dir=e.deltaY>0?1:-1,now=performance.now(),gap=now-sLastW;sLastW=now;
+    if(!sAtEdge(dir)&&e.target.closest&&e.target.closest('.ch.on'))return;
+    e.preventDefault();if(Math.abs(e.deltaY)<3)return;
+    if(gap>220||now-sLastStep>1300)sgo(dir);
+  },{passive:false});
+  let sTy0=null,sTx0=0,sEdgeDn=false,sEdgeUp=false;
+  addEventListener('touchstart',e=>{if(!sLocked)return;sTy0=e.touches[0].clientY;sTx0=e.touches[0].clientX;sEdgeDn=sAtEdge(1);sEdgeUp=sAtEdge(-1)},{passive:true});
+  addEventListener('touchmove',e=>{if(!sLocked||sTy0===null)return;const dy=sTy0-e.touches[0].clientY,dx=sTx0-e.touches[0].clientX,dir=dy>0?1:-1;if(Math.abs(dx)>Math.abs(dy)&&e.target.closest('.hstrip'))return;if((dir>0&&sEdgeDn)||(dir<0&&sEdgeUp)||!e.target.closest('.ch.on'))e.preventDefault()},{passive:false});
+  addEventListener('touchend',e=>{if(!sLocked||sTy0===null)return;const dy=sTy0-e.changedTouches[0].clientY,dx=sTx0-e.changedTouches[0].clientX;sTy0=null;if(Math.abs(dy)<35||Math.abs(dx)>Math.abs(dy))return;const dir=dy>0?1:-1;if((dir>0&&sEdgeDn)||(dir<0&&sEdgeUp))sgo(dir)},{passive:true});
+  addEventListener('keydown',e=>{if(!sLocked||/INPUT|TEXTAREA|SELECT/.test(e.target.tagName))return;const k=e.key;const dir=['ArrowDown','PageDown',' '].includes(k)?1:['ArrowUp','PageUp'].includes(k)?-1:0;if(!dir)return;e.preventDefault();sLastStep=0;sgo(dir)});
+  stage.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(a&&sLocked){sLocked=false;rootEl.classList.remove('slock')}});
+  addEventListener('resize',()=>{if(sLocked)sSnap()});
+  sshow(0,1);
+  function sRelease(){if(sLocked){sLocked=false;sArmed=false;rootEl.classList.remove('slock')}}
+
+  /* contact and blog also have their own pages at #/contact and #/blog; every in-page link also releases the locked story */
+  function pageRoute(force){
+    const pg={'#/contact':'pg-contact','#/blog':'pg-blog'}[location.hash],cls=document.body.classList,on=cls.contains('pg-contact')||cls.contains('pg-blog');
+    if(pg){sRelease();cls.remove('pg-contact','pg-blog');cls.add(pg,'pg');scrollTo({top:0,behavior:'instant'});return}
+    if(on||force){cls.remove('pg-contact','pg-blog','pg');const id=decodeURIComponent(location.hash.slice(1)),t=id&&!id.startsWith('post-')&&document.getElementById(id);if(t)t.scrollIntoView({behavior:on?'instant':(still?'auto':'smooth')});else if(on)scrollTo({top:0,behavior:'instant'})}
+  }
+  document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a)return;sRelease();if(a.getAttribute('href')===location.hash){e.preventDefault();pageRoute(true)}},true);
+  addEventListener('hashchange',()=>pageRoute());pageRoute();
+  setInterval(()=>{if(step===1)document.getElementById('s-time').textContent=fmtDur(Date.now()-tLoad)},1000);
+  document.getElementById('s-time').textContent=fmtDur(Date.now()-tLoad);
+  const spu=stage.querySelectorAll('.spu'),sband=document.getElementById('sband');
+  addEventListener('pointermove',e=>{if(!stage.classList.contains('watching'))return;const r=sband.getBoundingClientRect(),dx=e.clientX-(r.left+r.width/2),dy=e.clientY-(r.top+r.height*.54),l=Math.hypot(dx,dy)||1;spu.forEach(p=>p.style.transform=`translate(${(dx/l*4).toFixed(2)}px,${(dy/l*2).toFixed(2)}px)`)},{passive:true});
+
+  const sel=document.getElementById('plan');
+  document.addEventListener('click',e=>{const a=e.target.closest('[data-plan]');if(!a)return;const i=plans.findIndex(p=>p.v===a.dataset.plan);if(i>=0)sel.selectedIndex=i});
+  const form=document.getElementById('f');
+  form.addEventListener('submit',e=>{e.preventDefault();if(form.reportValidity())document.getElementById('sent').style.display='block'});
+
+
+  function fit(cv){const r=cv.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,2);cv.width=Math.max(1,r.width*d);cv.height=Math.max(1,r.height*d);const x=cv.getContext('2d');x.setTransform(d,0,0,d,0,0);return {x,w:r.width,h:r.height}}
+
+  /* globe */
+  const gc=document.getElementById('globe');let G=fit(gc);
+  const N=1100,pts=[];
+  for(let i=0;i<N;i++){const y=1-2*(i+.5)/N,r=Math.sqrt(1-y*y),a=i*2.39996;pts.push([Math.cos(a)*r,y,Math.sin(a)*r])}
+  const home=[.35,.25,.9];{const l=Math.hypot(...home);for(let i=0;i<3;i++)home[i]/=l}
+  let rot=0,mx=0,my=0;const tilt=-.25;
+  const arcs=[],flashes=[];
+  function rndPt(){const u=Math.random()*2-1,a=Math.random()*6.283,r=Math.sqrt(1-u*u);return [Math.cos(a)*r,u,Math.sin(a)*r]}
+  function slerp(a,b,t){const d=Math.max(-1,Math.min(1,a[0]*b[0]+a[1]*b[1]+a[2]*b[2])),o=Math.acos(d)||1e-4,s=Math.sin(o)||1e-4,k1=Math.sin((1-t)*o)/s,k2=Math.sin(t*o)/s,lift=1+Math.sin(Math.PI*t)*.22*o;return [(a[0]*k1+b[0]*k2)*lift,(a[1]*k1+b[1]*k2)*lift,(a[2]*k1+b[2]*k2)*lift]}
+  function reset(a){a.a=rndPt();a.t=0;a.bad=Math.random()<.18;a.sp=.004+Math.random()*.006}
+  for(let i=0;i<12;i++){const a={};reset(a);a.t=Math.random();arcs.push(a)}
+  addEventListener('pointermove',e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5},{passive:true});
+  // rotate so 'home' stays on the visible face: rotation applied to the whole globe, home rotates too
+  function proj(p,cx,cy,R){let [x,y,z]=p;const c=Math.cos(rot),s=Math.sin(rot);[x,z]=[x*c+z*s,-x*s+z*c];const tl=tilt+my*.3,ct=Math.cos(tl),st=Math.sin(tl);[y,z]=[y*ct-z*st,y*st+z*ct];return [cx+x*R,cy-y*R,z]}
+  /* one swallow circles your network and its flight path forms the shield; attacks stop at the shield */
+  const SW=new Path2D('M50 14 C53.5 14 55.5 17 55.5 22 L56 30 C70 28 86 34 97 54 C86 45 70 43 58 48 L57 60 L68 92 C62 82 56 74 50 71 C44 74 38 82 32 92 L43 60 L42 48 C30 43 14 45 3 54 C14 34 30 28 44 30 L44.5 22 C44.5 17 46.5 14 50 14 Z');
+  let swA=0,shieldGlow=0,HP={x:0,y:0,r:40,ok:false};const hits=[];
+  function drawGlobe(){
+    const {x,w,h}=G;x.clearRect(0,0,w,h);
+    const wide=w>860,R=wide?Math.min(h*.4,w*.3):Math.min(w*.55,h*.26),cx=wide?w*.7:w*.55,cy=wide?h*.46:h*.27;
+    const g=x.createRadialGradient(cx,cy,Math.max(0,R*.2),cx,cy,Math.max(1,R*1.6));g.addColorStop(0,'#c75b641c');g.addColorStop(1,'#c75b6400');x.fillStyle=g;x.beginPath();x.arc(cx,cy,R*1.6,0,7);x.fill();
+    x.strokeStyle='#c75b6433';x.lineWidth=1;x.beginPath();x.arc(cx,cy,R,0,7);x.stroke();
+    for(const p of pts){const [px,py,z]=proj(p,cx,cy,R);if(z<-.05)continue;x.fillStyle=`rgba(210,210,215,${.12+z*.6})`;x.fillRect(px,py,1.6,1.6)}
+    const [hx,hy,hz]=proj(home,cx,cy,R);const front=hz>-.1,SR=wide?34:26;HP={x:hx,y:hy,r:SR,ok:front};
+    for(const a of arcs){
+      let head=a.t;
+      if(front){/* stop the trail at the shield edge */let [px,py]=proj(slerp(a.a,home,head),cx,cy,R);let it=0;while(Math.hypot(px-hx,py-hy)<SR&&head>0&&it<40){head-=.01;[px,py]=proj(slerp(a.a,home,head),cx,cy,R);it++}if(it)a.hit=[px,py]}
+      const n=24,tail=Math.max(0,head-.35);x.beginPath();
+      for(let i=0;i<=n;i++){const t=tail+(head-tail)*i/n,[px,py]=proj(slerp(a.a,home,t),cx,cy,R);i?x.lineTo(px,py):x.moveTo(px,py)}
+      const [sx,sy]=proj(slerp(a.a,home,tail),cx,cy,R),[ex,ey]=proj(slerp(a.a,home,head),cx,cy,R);
+      const lg=x.createLinearGradient(sx,sy,ex,ey);lg.addColorStop(0,'rgba(176,58,69,0)');lg.addColorStop(1,a.bad?HOT:'#c98a90');
+      x.strokeStyle=lg;x.lineWidth=a.bad?2.2:1.3;x.stroke();
+      x.fillStyle=a.bad?HOT:INK;x.beginPath();x.arc(ex,ey,a.bad?3:2,0,7);x.fill();
+    }
+    if(!front)return;
+    /* shield: faint dome plus the ring the swallow keeps drawing */
+    const dome=x.createRadialGradient(hx,hy,SR*.2,hx,hy,SR);dome.addColorStop(0,'rgba(199,91,100,0)');dome.addColorStop(1,`rgba(199,91,100,${.08+shieldGlow*.22})`);x.fillStyle=dome;x.beginPath();x.arc(hx,hy,SR,0,7);x.fill();
+    x.strokeStyle=`rgba(244,238,238,${.16+shieldGlow*.35})`;x.lineWidth=1.2;x.beginPath();x.arc(hx,hy,SR,0,7);x.stroke();
+    for(let i=0;i<28;i++){const a0=swA-i*.07;x.strokeStyle=`rgba(244,238,238,${.75*(1-i/28)})`;x.lineWidth=2.4*(1-i/28)+.4;x.beginPath();x.arc(hx,hy,SR,a0-.075,a0);x.stroke()}
+    /* impacts on the shield */
+    for(const f of hits){const k=f.t,an=Math.atan2(f.y-hy,f.x-hx);x.strokeStyle=`rgba(244,238,238,${.9*(1-k)})`;x.lineWidth=2.5;x.beginPath();x.arc(hx,hy,SR,an-.35-k*.3,an+.35+k*.3);x.stroke();
+      x.strokeStyle=`rgba(199,91,100,${1-k})`;x.lineWidth=1.4;for(let i=0;i<6;i++){const d=an+(i-2.5)*.35,r0=SR+2+k*4,r1=SR+6+k*16;x.beginPath();x.moveTo(hx+Math.cos(d)*r0,hy+Math.sin(d)*r0);x.lineTo(hx+Math.cos(d)*r1,hy+Math.sin(d)*r1);x.stroke()}}
+    /* the dot */
+    x.strokeStyle='#c75b64aa';x.setLineDash([3,5]);x.beginPath();x.arc(hx,hy,16,0,7);x.stroke();x.setLineDash([]);
+    x.fillStyle=ROSE;x.beginPath();x.arc(hx,hy,6,0,7);x.fill();
+    /* the swallow */
+    const bx=hx+Math.cos(swA)*SR,by=hy+Math.sin(swA)*SR,sz=wide?32:24,fl=1-.2*Math.abs(Math.sin(performance.now()/90));
+    x.save();x.translate(bx,by);x.rotate(swA+Math.PI);x.scale(sz/100*fl,sz/100);x.translate(-50,-52);x.shadowColor='#e0707a';x.shadowBlur=18;x.fillStyle='#050505';x.fill(SW);x.shadowBlur=8;x.fill(SW);x.shadowBlur=0;x.lineWidth=100/sz*1.1;x.strokeStyle='rgba(240,150,158,.75)';x.stroke(SW);x.restore();
+    const l1=T('Your network'),l2=T('analyst on watch');x.font='600 13px "Manrope",sans-serif';const lw=Math.max(x.measureText(l1).width,x.measureText(l2).width+4),off=SR+16,lx=hx+off+lw>w-12?hx-off-lw:hx+off;x.fillStyle=INK;x.fillText(l1,lx,hy-6);
+    x.font='13px "Manrope",sans-serif';x.fillStyle='#a8a8ad';x.fillText(l2,lx,hy+12);
+  }
+  function stepGlobe(){
+    rot=Math.sin(Date.now()/9000)*.5+mx*.4; // sway so your network stays in view
+    swA+=.05;
+    for(const a of arcs){a.t+=a.sp;if(a.hit){hits.push({x:a.hit[0],y:a.hit[1],t:0});shieldGlow=1;a.hit=null;reset(a)}else if(a.t>=1)reset(a)}
+    for(const f of hits)f.t+=.03;while(hits.length&&hits[0].t>=1)hits.shift();
+    shieldGlow*=.93;
+  }
+
+  /* radar */
+  const rc=document.getElementById('radar');let Rd=fit(rc);
+  const nodes=[
+    {n:'Firewall',a:.3,d:.45},{n:'Web app · Node 20',a:1.3,d:.7},{n:'Mail gateway',a:2.3,d:.5},
+    {n:'Billing · PHP 8.1',a:3.2,d:.72,bad:1},{n:'Object storage',a:4.1,d:.4},{n:'CI runner',a:4.9,d:.66},{n:'Staging server',a:6.0,d:.72,bad:1}
+  ];
+  let sweep=1;
+  function drawRadar(){
+    const {x,w,h}=Rd,cx=w/2,cy=h/2,R=Math.min(w,h)/2-6;x.clearRect(0,0,w,h);
+    const bg=x.createRadialGradient(cx,cy,0,cx,cy,Math.max(1,R));bg.addColorStop(0,'#1f1f23');bg.addColorStop(1,'#0f0f11');x.fillStyle=bg;x.beginPath();x.arc(cx,cy,R,0,7);x.fill();
+    x.strokeStyle='#ffffff16';x.lineWidth=1;for(let i=1;i<=4;i++){x.beginPath();x.arc(cx,cy,R*i/4,0,7);x.stroke()}
+    x.beginPath();x.moveTo(cx-R,cy);x.lineTo(cx+R,cy);x.moveTo(cx,cy-R);x.lineTo(cx,cy+R);x.stroke();
+    for(let i=0;i<40;i++){const a=sweep-i*.02;x.strokeStyle=`rgba(199,91,100,${.35*(1-i/40)})`;x.lineWidth=3;x.beginPath();x.moveTo(cx,cy);x.lineTo(cx+Math.cos(a)*R,cy+Math.sin(a)*R);x.stroke()}
+    x.strokeStyle='#ffffff12';x.lineWidth=1;
+    for(const n of nodes){x.beginPath();x.moveTo(cx,cy);x.lineTo(cx+Math.cos(n.a)*n.d*R,cy+Math.sin(n.a)*n.d*R);x.stroke()}
+    const fs=Math.max(12,Math.min(15,R/17));
+    for(const n of nodes){
+      const nx=cx+Math.cos(n.a)*n.d*R,ny=cy+Math.sin(n.a)*n.d*R;
+      const since=((sweep-n.a)%6.2832+6.2832)%6.2832,lit=still?1:Math.max(0,1-since/2.5);
+      x.fillStyle=n.bad?HOT:`rgba(245,245,245,${.35+.65*lit})`;
+      x.beginPath();x.arc(nx,ny,n.bad?7:5,0,7);x.fill();
+      if(n.bad){x.strokeStyle=`rgba(176,58,69,${.3+.7*lit})`;x.lineWidth=2;x.beginPath();x.arc(nx,ny,12+lit*10,0,7);x.stroke()}
+      x.font=`${n.bad?600:500} ${fs}px "Manrope",sans-serif`;
+      const tw=x.measureText(n.n).width;let tx=nx>cx?nx-tw-16:nx+16;tx=Math.max(4,Math.min(w-tw-4,tx));
+      x.fillStyle=n.bad?ROSE:`rgba(245,245,245,${.5+.5*lit})`;x.fillText(n.n,tx,ny+fs*.35);
+      if(n.bad){x.font=`${fs-1}px "Manrope",sans-serif`;x.fillStyle='#a8a8ad';x.fillText(T('flagged for analyst'),tx,ny+fs*1.6)}
+    }
+    x.fillStyle=ROSE;x.beginPath();x.arc(cx,cy,5,0,7);x.fill();
+  }
+
+  const vis={g:true,r:true};
+  const ro=new ResizeObserver(()=>{G=fit(gc);Rd=fit(rc);if(still&&gc.clientWidth){drawGlobe();drawRadar()}});ro.observe(gc);ro.observe(rc);
+  const io=new IntersectionObserver(es=>{for(const e of es)vis[e.target===gc?'g':'r']=e.isIntersecting});io.observe(gc);io.observe(rc);
+  function loop(){if(vis.g&&gc.clientWidth){stepGlobe();drawGlobe()}if(vis.r&&rc.clientWidth){sweep+=.02;drawRadar()}requestAnimationFrame(loop)}
+  if(still){drawGlobe();drawRadar()}else loop();
+  document.fonts&&document.fonts.ready.then(()=>{if(still)drawRadar()});
+}
+
+  /* star-burst buttons */
+  (function(){const P='<svg viewBox="0 0 784.11 815.53" aria-hidden="true"><path d="M392.05 0c-20.9,210.08 -184.06,378.41 -392.05,407.78 207.96,29.37 371.12,197.68 392.05,407.74 20.93,-210.06 184.09,-378.37 392.05,-407.74 -207.98,-29.38 -371.16,-197.69 -392.06,-407.78z"/></svg>';
+    const add=b=>{if(b.querySelector('.st'))return;for(let k=1;k<=6;k++){const d=document.createElement('span');d.className='st s'+k;d.innerHTML=P;b.appendChild(d)}};
+    const scan=()=>document.querySelectorAll('.btn').forEach(add);scan();
+    new MutationObserver(scan).observe(document.body,{childList:true,subtree:true});})();
+
+  /* AI review ring */
+  (function(){const svg=document.getElementById('ring');if(!svg)return;const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+    const items=[['Exposed secrets','API keys, tokens and passwords left in the code or the browser.'],['Authentication','Logins, sessions and who is allowed to see which data.'],['Injection and XSS','Inputs that let attackers run their own queries or scripts.'],['Dependencies','Outdated or vulnerable packages the AI pulled in.'],['Headers and hosting','Security headers, TLS and how the app is deployed.'],['Maintainability','Whether your team can safely change and grow the code.']];
+    const R=178,r=100,n=items.length,gap=1.6,rad=a=>(a-90)*Math.PI/180,pt=(a,rr)=>[rr*Math.cos(rad(a)),rr*Math.sin(rad(a))].map(v=>v.toFixed(2));
+    const touch=matchMedia('(hover:none)').matches,ct=document.getElementById('rct'),cd=document.getElementById('rcd');
+    const def=[T('What we check'),T(touch?'Tap a segment':'Hover a segment')];ct.textContent=def[0];cd.textContent=def[1];
+    const wrap=(t,max)=>{const w=t.split(' '),L=[];let c='';for(const x of w){if(c&&(c+' '+x).length>max){L.push(c);c=x}else c=c?c+' '+x:x}L.push(c);return L};
+    let html='';items.forEach(([lab],k)=>{const a0=k*360/n+gap/2,a1=(k+1)*360/n-gap/2,m=(a0+a1)/2,[x0,y0]=pt(a0,R),[x1,y1]=pt(a1,R),[x2,y2]=pt(a1,r),[x3,y3]=pt(a0,r);
+      const [dx,dy]=pt(m,12),[tx,ty]=pt(m,(R+r)/2),L=wrap(T(lab),12),lh=15,fs=Math.max(...L.map(l=>l.length))>15?' style="font-size:11px"':'';
+      html+=`<g role="listitem" tabindex="0" data-k="${k}" style="--dx:${dx}px;--dy:${dy}px;transform-origin:${tx}px ${ty}px"><path d="M${x0} ${y0}A${R} ${R} 0 0 1 ${x1} ${y1}L${x2} ${y2}A${r} ${r} 0 0 0 ${x3} ${y3}Z"/>${L.map((l,j)=>`<text x="${tx}" y="${(+ty+(j-(L.length-1)/2)*lh).toFixed(1)}"${fs}>${esc(l)}</text>`).join('')}</g>`});
+    svg.innerHTML=html+`<circle class="hub" r="${r-8}"/>`;
+    const gs=[...svg.querySelectorAll('g')];
+    const set=g=>{gs.forEach(x=>x.classList.toggle('on',x===g));if(g){const it=items[+g.dataset.k];ct.textContent=T(it[0]);cd.textContent=T(it[1])}else{ct.textContent=def[0];cd.textContent=def[1]}};
+    gs.forEach(g=>{g.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse')set(g)});g.addEventListener('focus',()=>{if(g.matches(':focus-visible'))set(g)});g.addEventListener('click',()=>set(!touch||!g.classList.contains('on')?g:null))});
+    svg.addEventListener('pointerleave',e=>{if(e.pointerType==='mouse')set(null)});svg.addEventListener('focusout',e=>{if(!svg.contains(e.relatedTarget))set(null)});
+  })();
+
+  /* founder credentials: our own badge artwork (not Cisco's). Add img/url when official Credly badges are recovered. */
+  (function(){const CREDS=[{n:'CCNP',lv:'Professional',i:'Cisco',c:['#d07a38','#8e2c35']},{n:'CCNA',lv:'Associate',i:'Cisco',c:['#c9ccd3','#6d7280']},{n:'CCST',sub:'Cybersecurity',lv:'Technician',i:'Cisco',c:['#b8434d','#4a1218']},{n:'NIST',lv:'Course',i:'',c:['#7d8a9c','#2c3340']},{n:'OSINT',lv:'Course',i:'',c:['#7d8a9c','#2c3340']}];
+    const el=document.getElementById('creds');if(!el)return;if(!CREDS.length){el.remove();return}
+    const e=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+    const art=(c,k)=>`<svg viewBox="0 0 120 132" width="58" height="64" aria-hidden="true"><defs><linearGradient id="cg${k}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${c.c[0]}"/><stop offset="1" stop-color="${c.c[1]}"/></linearGradient></defs>
+      <path d="M60 4 L112 26 V70 C112 100 88 120 60 128 C32 120 8 100 8 70 V26 Z" fill="url(#cg${k})"/>
+      <path d="M60 12 L104 31 V70 C104 95 84 112 60 119 C36 112 16 95 16 70 V31 Z" fill="#0b0b0c"/>
+      <text x="60" y="${c.sub?60:66}" text-anchor="middle" font-family="Manrope,sans-serif" font-weight="700" font-size="${c.n.length>4?22:26}" fill="#f5f5f5">${e(c.n)}</text>
+      ${c.sub?`<text x="60" y="76" text-anchor="middle" font-family="Manrope,sans-serif" font-weight="600" font-size="10.5" fill="${c.c[0]}">${e(c.sub.toUpperCase())}</text>`:''}
+      <text x="60" y="${c.sub?92:88}" text-anchor="middle" font-family="Manrope,sans-serif" font-size="9" letter-spacing="1.5" fill="#a8a8ad">${e(c.lv.toUpperCase())}</text>
+      <path d="M40 100 H80" stroke="${c.c[0]}" stroke-width="2" stroke-linecap="round"/></svg>`;
+    const tile=(c,k,dup)=>{const inner=(c.img?`<img src="${e(c.img)}" alt="" width="46" height="50">`:art(c,k+(dup?'d':'')))+`<span><b>${e(c.n+(c.sub?' '+c.sub:''))}</b>${c.i?`<small>${e(c.i)}</small>`:''}</span>`;return c.url?`<a class="ctile" href="${e(c.url)}" target="_blank" rel="noopener">${inner}</a>`:`<span class="ctile">${inner}</span>`};
+    const group=(dup)=>`<div class="cgrp"${dup?' aria-hidden="true"':''}><span class="ck">${T('Founder credentials')}</span>${CREDS.map((c,k)=>tile(c,k,dup)).join('')}</div>`;
+    el.innerHTML=`<div class="ctrack">${group(0)}${group(1)}${group(1)}${group(1)}</div>`})();
+</script>
+
+<script>
+/* swallow flies from the logo to the punchline, turning from red to orange */
+(()=>{const sec=document.getElementById('why-swallow'),ic=document.getElementById('swicon'),fly=document.getElementById('swfly'),pu=document.getElementById('swpunch');if(!sec||!ic||!fly||!pu)return;
+const em=pu.querySelector('em'),path=fly.querySelector('path');
+const A=[255,42,61],B=[217,130,63],mix=t=>`rgb(${A.map((a,i)=>Math.round(a+(B[i]-a)*t)).join(',')})`;
+const rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function lastWord(){/* box of the last word of the phrase ("does" in English), so the swallow perches on it */
+ const w=document.createTreeWalker(em,NodeFilter.SHOW_TEXT);let n,lastN=null;while(n=w.nextNode())if(n.data.trim())lastN=n;
+ if(!lastN)return em.getBoundingClientRect();const t=lastN.data.replace(/\s+$/,''),m=t.match(/(\S+)$/);
+ const g=new Range();const st=m?t.length-m[1].length:0;g.setStart(lastN,st);g.setEnd(lastN,t.length);
+ const rs=g.getClientRects();return rs[rs.length-1]||em.getBoundingClientRect()}
+function geo(){const r=(fly.offsetParent||sec).getBoundingClientRect(),i=ic.getBoundingClientRect(),e=lastWord();
+ const sw=i.width*47/106; // swallow width inside the logo
+ return{x0:i.left-r.left+i.width/2,y0:i.top-r.top+i.height*55/106,s0:sw,
+  x1:(e.left+e.right)/2-r.left,y1:e.top-r.top+e.height*.34-Math.max(18,Math.min(26,e.height*.55))*.42,s1:Math.max(18,Math.min(26,e.height*.55))}}
+function place(x,y,s,rot,flap,col){fly.style.width=s+'px';fly.style.height=s*.9+'px';
+ fly.style.transform=`translate(${x-s/2}px,${y-s*.45}px) rotate(${rot}deg) scaleX(${flap})`;path.style.fill=col}
+function perch(){const g=geo();place(g.x1,g.y1,g.s1,0,1,mix(1));fly.style.opacity=1;ic.classList.add('empty');em.classList.add('lit')}
+function frame(t,now){const g=geo();
+ const dx=g.x1-g.x0,dy=g.y1-g.y0,c1={x:g.x0+dx*.15,y:g.y0-Math.max(90,Math.abs(dx)*.35)},c2={x:g.x0+dx*.75,y:Math.min(g.y0,g.y1)-Math.max(120,Math.abs(dy)*.25)};
+ const B3=(a,b,c,d,t)=>{const u=1-t;return u*u*u*a+3*u*u*t*b+3*u*t*t*c+t*t*t*d};
+ const x=B3(g.x0,c1.x,c2.x,g.x1,t),y=B3(g.y0,c1.y,c2.y,g.y1,t),e=Math.min(1,t+.01),x2=B3(g.x0,c1.x,c2.x,g.x1,e),y2=B3(g.y0,c1.y,c2.y,g.y1,e);
+ const land=Math.max(0,(t-.85)/.15),lift=Math.min(1,t/.06);
+ const rot=(Math.atan2(y2-y,x2-x)*180/Math.PI+90)*(1-land)*lift;
+ const flap=1-.45*Math.abs(Math.sin(now/55))*(1-land)*lift;
+ place(x,y,g.s0+(g.s1-g.s0)*t,rot,flap,mix(Math.min(1,t*1.15)))}
+if(rm){perch();addEventListener('resize',perch);return}
+/* flight progress follows the scroll: starts as the section comes up, lands when the punchline reaches the upper middle of the screen */
+let target=0,cur=-1,last=0;
+function prog(){const vh=innerHeight,r=sec.getBoundingClientRect(),q=pu.getBoundingClientRect();
+ const start=r.top-vh*.75,end=q.top-vh*.42;return Math.max(0,Math.min(1,start/(start-end)))}
+function loop(now){target=prog();const moving=Math.abs(target-cur)>.0005;
+ if(moving)cur=cur<0?target:cur+(target-cur)*.18;
+ if(cur<=0){fly.style.opacity=0;ic.classList.remove('empty')}else{fly.style.opacity=1;ic.classList.add('empty')}
+ if(moving||now-last<400){if(moving)last=now;if(cur>0)frame(cur,now)}
+ em.classList.toggle('lit',cur>.98);requestAnimationFrame(loop)}
+requestAnimationFrame(loop);
+})();
+</script>
+</body>
+</html>
