@@ -270,7 +270,13 @@ window.I18N={
 "That is the job we chose. CyberNet carries word of new threats to the companies we watch over. Become a partner and join our client network, so you hear about the threats that matter before they reach you.",
 "Tap or swipe to compare",
 "See all features",
-"Show fewer"
+"Show fewer",
+"Delivered daily",
+"The Dispatch,",
+"in your feed",
+"We post a new insight every day on Instagram and TikTok: breach breakdowns, fresh threats and quick fixes you can act on. Read them there too.",
+"We post a new insight every day on Instagram: breach breakdowns, fresh threats and quick fixes you can act on. Read them there too. TikTok is coming soon.",
+"Coming soon"
 ],
 "es": [
 "Inicio de CyberNet",
@@ -529,7 +535,13 @@ window.I18N={
 "Ese es el trabajo que elegimos. CyberNet lleva noticias de nuevas amenazas a las empresas que protegemos. Hágase socio y únase a nuestra red de clientes para conocer las amenazas que importan antes de que le alcancen.",
 "Toca o desliza para comparar",
 "Ver todas las funciones",
-"Mostrar menos"
+"Mostrar menos",
+"Entregado a diario",
+"The Dispatch,",
+"en tu feed",
+"Publicamos un nuevo análisis cada día en Instagram y TikTok: brechas explicadas, amenazas recientes y soluciones rápidas que puede aplicar. Léalos también allí.",
+"Publicamos un nuevo análisis cada día en Instagram: brechas explicadas, amenazas recientes y soluciones rápidas que puede aplicar. Léalos también allí. TikTok llegará pronto.",
+"Próximamente"
 ],
 "fr": [
 "Accueil CyberNet",
@@ -788,7 +800,13 @@ window.I18N={
 "C'est la mission que nous avons choisie. CyberNet porte la nouvelle des menaces émergentes aux entreprises que nous protégeons. Devenez partenaire et rejoignez notre réseau de clients pour connaître les menaces qui comptent avant qu'elles ne vous atteignent.",
 "Touchez ou balayez pour comparer",
 "Voir toutes les fonctionnalités",
-"Afficher moins"
+"Afficher moins",
+"Livré chaque jour",
+"The Dispatch,",
+"dans votre fil",
+"Nous publions une nouvelle analyse chaque jour sur Instagram et TikTok : brèches décortiquées, nouvelles menaces et correctifs rapides à appliquer. Retrouvez-les aussi là-bas.",
+"Nous publions une nouvelle analyse chaque jour sur Instagram : brèches décortiquées, nouvelles menaces et correctifs rapides à appliquer. Retrouvez-les aussi là-bas. TikTok arrive bientôt.",
+"Bientôt"
 ],
 "de": [
 "CyberNet Startseite",
@@ -1047,7 +1065,13 @@ window.I18N={
 "Diese Aufgabe haben wir uns ausgesucht. CyberNet überbringt den Unternehmen, über die wir wachen, Nachricht von neuen Bedrohungen. Werden Sie Partner und treten Sie unserem Kundennetzwerk bei, damit Sie von den relevanten Bedrohungen erfahren, bevor sie Sie erreichen.",
 "Tippen oder wischen zum Vergleichen",
 "Alle Leistungen anzeigen",
-"Weniger anzeigen"
+"Weniger anzeigen",
+"Täglich zugestellt",
+"The Dispatch,",
+"in Ihrem Feed",
+"Wir veröffentlichen jeden Tag eine neue Analyse auf Instagram und TikTok: aufgeschlüsselte Datenlecks, neue Bedrohungen und schnelle Maßnahmen zum Umsetzen. Lesen Sie sie auch dort.",
+"Wir veröffentlichen jeden Tag eine neue Analyse auf Instagram: aufgeschlüsselte Datenlecks, neue Bedrohungen und schnelle Maßnahmen zum Umsetzen. Lesen Sie sie auch dort. TikTok folgt in Kürze.",
+"Bald verfügbar"
 ],
 "pt": [
 "Página inicial da CyberNet",
@@ -1306,7 +1330,13 @@ window.I18N={
 "Esse é o trabalho que escolhemos. A CyberNet leva notícias de novas ameaças às empresas que protegemos. Torne-se parceiro e junte-se à nossa rede de clientes para saber das ameaças que importam antes que elas cheguem até você.",
 "Toque ou deslize para comparar",
 "Ver todos os recursos",
-"Mostrar menos"
+"Mostrar menos",
+"Entregue diariamente",
+"The Dispatch,",
+"no seu feed",
+"Publicamos uma nova análise todos os dias no Instagram e no TikTok: vazamentos explicados, ameaças recentes e correções rápidas que você pode aplicar. Leia também por lá.",
+"Publicamos uma nova análise todos os dias no Instagram: vazamentos explicados, ameaças recentes e correções rápidas que você pode aplicar. Leia também por lá. O TikTok chega em breve.",
+"Em breve"
 ],
 "it": [
 "Home di CyberNet",
@@ -1565,7 +1595,13 @@ window.I18N={
 "È il compito che abbiamo scelto. CyberNet porta notizia delle nuove minacce alle aziende che proteggiamo. Diventate partner ed entrate nella nostra rete di clienti, per conoscere le minacce che contano prima che vi raggiungano.",
 "Tocca o scorri per confrontare",
 "Vedi tutte le funzionalità",
-"Mostra meno"
+"Mostra meno",
+"Consegnato ogni giorno",
+"The Dispatch,",
+"nel tuo feed",
+"Pubblichiamo una nuova analisi ogni giorno su Instagram e TikTok: violazioni spiegate, nuove minacce e soluzioni rapide da applicare. Leggile anche lì.",
+"Pubblichiamo una nuova analisi ogni giorno su Instagram: violazioni spiegate, nuove minacce e soluzioni rapide da applicare. Leggile anche lì. TikTok in arrivo.",
+"Presto disponibile"
 ],
 "nl": [
 "CyberNet home",
@@ -1824,7 +1860,13 @@ window.I18N={
 "Dat is de taak die wij kozen. CyberNet brengt bericht van nieuwe dreigingen naar de bedrijven over wie wij waken. Word partner en sluit u aan bij ons klantennetwerk, zodat u hoort over de dreigingen die ertoe doen voordat ze u bereiken.",
 "Tik of veeg om te vergelijken",
 "Bekijk alle functies",
-"Toon minder"
+"Toon minder",
+"Dagelijks bezorgd",
+"The Dispatch,",
+"in je feed",
+"We plaatsen elke dag een nieuw inzicht op Instagram en TikTok: datalekken uitgelegd, nieuwe dreigingen en snelle oplossingen waarmee u aan de slag kunt. Lees ze daar ook.",
+"We plaatsen elke dag een nieuw inzicht op Instagram: datalekken uitgelegd, nieuwe dreigingen en snelle oplossingen waarmee u aan de slag kunt. Lees ze daar ook. TikTok volgt binnenkort.",
+"Binnenkort"
 ],
 "ar": [
 "الصفحة الرئيسية لـ CyberNet",
@@ -2083,7 +2125,13 @@ window.I18N={
 "هذه هي المهمة التي اخترناها. تنقل CyberNet أخبار التهديدات الجديدة إلى الشركات التي نرعاها. كن شريكًا وانضم إلى شبكة عملائنا، لتعرف بالتهديدات المهمة قبل أن تصل إليك.",
 "انقر أو اسحب للمقارنة",
 "عرض كل الميزات",
-"عرض أقل"
+"عرض أقل",
+"يُسلَّم يوميًا",
+"The Dispatch،",
+"في خلاصتك",
+"ننشر تحليلًا جديدًا كل يوم على إنستغرام وتيك توك: تفكيك الاختراقات، والتهديدات الجديدة، وحلول سريعة يمكنك تطبيقها. اقرأها هناك أيضًا.",
+"ننشر تحليلًا جديدًا كل يوم على إنستغرام: تفكيك الاختراقات، والتهديدات الجديدة، وحلول سريعة يمكنك تطبيقها. اقرأها هناك أيضًا. تيك توك قريبًا.",
+"قريبًا"
 ],
 "zh": [
 "CyberNet 首页",
@@ -2342,7 +2390,13 @@ window.I18N={
 "这就是我们选择的使命。CyberNet 将新威胁的消息传递给我们守护的公司。成为合作伙伴，加入我们的客户网络，在重要威胁抵达之前就获悉它们。",
 "点按或滑动以比较",
 "查看全部功能",
-"收起"
+"收起",
+"每日送达",
+"The Dispatch，",
+"就在你的动态里",
+"我们每天在 Instagram 和 TikTok 上发布新的洞察：数据泄露拆解、最新威胁和可立即采取的快速修复。也欢迎在那里阅读。",
+"我们每天在 Instagram 上发布新的洞察：数据泄露拆解、最新威胁和可立即采取的快速修复。也欢迎在那里阅读。TikTok 即将上线。",
+"即将上线"
 ],
 "ja": [
 "CyberNet ホーム",
@@ -2601,6 +2655,12 @@ window.I18N={
 "それが私たちの選んだ仕事です。CyberNet は、見守る企業に新たな脅威の知らせを届けます。パートナーになってクライアントネットワークに参加し、重要な脅威を、それが届く前に知ってください。",
 "タップまたはスワイプで比較",
 "すべての機能を見る",
-"閉じる"
+"閉じる",
+"毎日お届け",
+"The Dispatch を",
+"あなたのフィードに",
+"Instagram と TikTok で毎日新しいインサイトを投稿しています。侵害事例の解説、最新の脅威、すぐに実践できる対策など。そちらでもぜひご覧ください。",
+"Instagram で毎日新しいインサイトを投稿しています。侵害事例の解説、最新の脅威、すぐに実践できる対策など。そちらでもぜひご覧ください。TikTok も近日公開予定です。",
+"近日公開"
 ]
 };
