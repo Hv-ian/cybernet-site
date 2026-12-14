@@ -264,7 +264,8 @@ window.I18N={
 "Security headers, TLS and how the app is deployed.",
 "Whether your team can safely change and grow the code.",
 "Founder certified",
-"Founder credentials"
+"Founder credentials",
+"Every system on the internet is continuously probed by automated scanners. CyberNet's analysts map your external attack surface, monitor the threats relevant to it, and tell you what to remediate before an attacker finds it first. They only need one way in. We make sure they don't find it."
 ],
 "es": [
 "Inicio de CyberNet",
@@ -517,7 +518,8 @@ window.I18N={
 "Cabeceras de seguridad, TLS y cómo se despliega la aplicación.",
 "Si su equipo puede modificar y ampliar el código con seguridad.",
 "Certificaciones del fundador",
-"Credenciales del fundador"
+"Credenciales del fundador",
+"Todo sistema conectado a internet es sondeado continuamente por escáneres automatizados. Los analistas de CyberNet mapean su superficie de ataque externa, vigilan las amenazas que le afectan y le indican qué corregir antes de que un atacante lo encuentre. Solo necesitan una forma de entrar. Nosotros nos aseguramos de que no la encuentren."
 ],
 "fr": [
 "Accueil CyberNet",
@@ -770,7 +772,8 @@ window.I18N={
 "En-têtes de sécurité, TLS et déploiement de l'application.",
 "Votre équipe peut-elle modifier et faire évoluer le code sans risque.",
 "Certifications du fondateur",
-"Qualifications du fondateur"
+"Qualifications du fondateur",
+"Tout système connecté à internet est sondé en permanence par des scanners automatisés. Les analystes de CyberNet cartographient votre surface d'attaque externe, surveillent les menaces qui la concernent et vous indiquent quoi corriger avant qu'un attaquant ne le trouve. Il leur suffit d'une seule porte d'entrée. Nous veillons à ce qu'ils ne la trouvent pas."
 ],
 "de": [
 "CyberNet Startseite",
@@ -1023,7 +1026,8 @@ window.I18N={
 "Sicherheits-Header, TLS und wie die App bereitgestellt wird.",
 "Ob Ihr Team den Code sicher ändern und erweitern kann.",
 "Zertifizierungen des Gründers",
-"Qualifikationen des Gründers"
+"Qualifikationen des Gründers",
+"Jedes System im Internet wird ständig von automatisierten Scannern abgetastet. Die Analysten von CyberNet erfassen Ihre externe Angriffsfläche, überwachen die relevanten Bedrohungen und sagen Ihnen, was Sie beheben sollten, bevor ein Angreifer es findet. Sie brauchen nur einen Weg hinein. Wir sorgen dafür, dass sie ihn nicht finden."
 ],
 "pt": [
 "Página inicial da CyberNet",
@@ -1276,7 +1280,8 @@ window.I18N={
 "Cabeçalhos de segurança, TLS e como o app é implantado.",
 "Se sua equipe consegue alterar e expandir o código com segurança.",
 "Certificações do fundador",
-"Credenciais do fundador"
+"Credenciais do fundador",
+"Todo sistema na internet é sondado continuamente por scanners automatizados. Os analistas da CyberNet mapeiam sua superfície de ataque externa, monitoram as ameaças relevantes a ela e dizem o que corrigir antes que um atacante encontre. Eles só precisam de uma forma de entrar. Nós garantimos que não a encontrem."
 ],
 "it": [
 "Home di CyberNet",
@@ -1529,7 +1534,8 @@ window.I18N={
 "Header di sicurezza, TLS e modalità di deploy dell'app.",
 "Se il vostro team può modificare e far crescere il codice in sicurezza.",
 "Certificazioni del fondatore",
-"Credenziali del fondatore"
+"Credenziali del fondatore",
+"Ogni sistema su internet viene sondato di continuo da scanner automatici. Gli analisti di CyberNet mappano la vostra superficie di attacco esterna, monitorano le minacce che la riguardano e vi dicono cosa correggere prima che un attaccante lo trovi. A loro basta una sola via d'accesso. Noi facciamo in modo che non la trovino."
 ],
 "nl": [
 "CyberNet home",
@@ -1782,7 +1788,8 @@ window.I18N={
 "Beveiligingsheaders, TLS en hoe de app is uitgerold.",
 "Of uw team de code veilig kan aanpassen en uitbreiden.",
 "Certificeringen van de oprichter",
-"Kwalificaties van de oprichter"
+"Kwalificaties van de oprichter",
+"Elk systeem op internet wordt voortdurend afgetast door geautomatiseerde scanners. De analisten van CyberNet brengen uw externe aanvalsoppervlak in kaart, volgen de dreigingen die ertoe doen en vertellen u wat u moet herstellen voordat een aanvaller het vindt. Zij hebben maar één weg naar binnen nodig. Wij zorgen dat ze die niet vinden."
 ],
 "ar": [
 "الصفحة الرئيسية لـ CyberNet",
@@ -2035,7 +2042,8 @@ window.I18N={
 "ترويسات الأمان وTLS وطريقة نشر التطبيق.",
 "هل يستطيع فريقك تعديل الشيفرة وتطويرها بأمان.",
 "شهادات المؤسس",
-"مؤهلات المؤسس"
+"مؤهلات المؤسس",
+"كل نظام على الإنترنت يتعرض للفحص المستمر من أدوات مسح آلية. يرسم محللو CyberNet خريطة سطح الهجوم الخارجي لديك، ويراقبون التهديدات ذات الصلة به، ويخبرونك بما يجب إصلاحه قبل أن يجده المهاجم. يحتاجون إلى طريق واحد فقط للدخول. ونحن نضمن ألا يجدوه."
 ],
 "zh": [
 "CyberNet 首页",
@@ -2288,7 +2296,8 @@ window.I18N={
 "安全响应头、TLS 以及应用的部署方式。",
 "您的团队能否安全地修改和扩展代码。",
 "创始人认证",
-"创始人资质"
+"创始人资质",
+"互联网上的每个系统都在被自动化扫描器持续探测。CyberNet 的分析师会梳理您的外部攻击面，监控与之相关的威胁，并在攻击者发现之前告诉您需要修复什么。他们只需要一个入口。我们确保他们找不到。"
 ],
 "ja": [
 "CyberNet ホーム",
@@ -2541,6 +2550,7 @@ window.I18N={
 "セキュリティヘッダー、TLS、アプリのデプロイ方法。",
 "チームが安全にコードを変更・拡張できるか。",
 "創業者の認定資格",
-"創業者の資格"
+"創業者の資格",
+"インターネット上のすべてのシステムは、自動スキャナーによって絶えず探られています。CyberNet のアナリストは外部の攻撃対象領域を洗い出し、関連する脅威を監視し、攻撃者に見つかる前に何を修正すべきかをお伝えします。攻撃者に必要な入り口はひとつだけ。私たちはそれを見つけさせません。"
 ]
 };
