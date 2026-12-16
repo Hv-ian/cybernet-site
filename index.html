@@ -787,6 +787,11 @@ body.pg-about #why-swallow{min-height:70svh}
 .guide path{fill:#d9823f;stroke:#0b0b0c;stroke-width:5;paint-order:stroke;stroke-linejoin:round}
 @media(max-width:700px){.guide{width:24px;height:22px}}
 @media(prefers-reduced-motion:reduce){.guide{display:none}}
+/* larger screens: hero text sits right under the navbar instead of at the bottom of a tall screen */
+@media(min-width:701px) and (min-height:820px){
+ .hero{height:auto;min-height:0;padding-top:clamp(110px,11vh,150px);padding-bottom:clamp(36px,6vh,72px)}
+ .hero .wrap{height:auto;justify-content:flex-start}
+}
 </style>
 </head>
 <body>
