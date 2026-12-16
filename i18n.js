@@ -276,7 +276,11 @@ window.I18N={
 "in your feed",
 "We post a new insight every day on Instagram and TikTok: breach breakdowns, fresh threats and quick fixes you can act on. Read them there too.",
 "We post a new insight every day on Instagram: breach breakdowns, fresh threats and quick fixes you can act on. Read them there too. TikTok is coming soon.",
-"Coming soon"
+"Coming soon",
+"How it works",
+"About us",
+"About",
+"CyberNet is an analyst-led threat intelligence service for mid-sized technology companies. More about who we are is coming soon."
 ],
 "es": [
 "Inicio de CyberNet",
@@ -541,7 +545,11 @@ window.I18N={
 "en tu feed",
 "Publicamos un nuevo análisis cada día en Instagram y TikTok: brechas explicadas, amenazas recientes y soluciones rápidas que puede aplicar. Léalos también allí.",
 "Publicamos un nuevo análisis cada día en Instagram: brechas explicadas, amenazas recientes y soluciones rápidas que puede aplicar. Léalos también allí. TikTok llegará pronto.",
-"Próximamente"
+"Próximamente",
+"Cómo funciona",
+"Sobre nosotros",
+"Acerca de",
+"CyberNet es un servicio de inteligencia de amenazas dirigido por analistas para empresas tecnológicas medianas. Pronto contaremos más sobre quiénes somos."
 ],
 "fr": [
 "Accueil CyberNet",
@@ -806,7 +814,11 @@ window.I18N={
 "dans votre fil",
 "Nous publions une nouvelle analyse chaque jour sur Instagram et TikTok : brèches décortiquées, nouvelles menaces et correctifs rapides à appliquer. Retrouvez-les aussi là-bas.",
 "Nous publions une nouvelle analyse chaque jour sur Instagram : brèches décortiquées, nouvelles menaces et correctifs rapides à appliquer. Retrouvez-les aussi là-bas. TikTok arrive bientôt.",
-"Bientôt"
+"Bientôt",
+"Comment ça marche",
+"À propos",
+"À propos de",
+"CyberNet est un service de renseignement sur les menaces mené par des analystes pour les entreprises technologiques de taille moyenne. Nous vous en dirons bientôt plus sur nous."
 ],
 "de": [
 "CyberNet Startseite",
@@ -1071,7 +1083,11 @@ window.I18N={
 "in Ihrem Feed",
 "Wir veröffentlichen jeden Tag eine neue Analyse auf Instagram und TikTok: aufgeschlüsselte Datenlecks, neue Bedrohungen und schnelle Maßnahmen zum Umsetzen. Lesen Sie sie auch dort.",
 "Wir veröffentlichen jeden Tag eine neue Analyse auf Instagram: aufgeschlüsselte Datenlecks, neue Bedrohungen und schnelle Maßnahmen zum Umsetzen. Lesen Sie sie auch dort. TikTok folgt in Kürze.",
-"Bald verfügbar"
+"Bald verfügbar",
+"So funktioniert es",
+"Über uns",
+"Über",
+"CyberNet ist ein analystengeführter Threat-Intelligence-Dienst für mittelgroße Technologieunternehmen. Mehr über uns folgt in Kürze."
 ],
 "pt": [
 "Página inicial da CyberNet",
@@ -1336,7 +1352,11 @@ window.I18N={
 "no seu feed",
 "Publicamos uma nova análise todos os dias no Instagram e no TikTok: vazamentos explicados, ameaças recentes e correções rápidas que você pode aplicar. Leia também por lá.",
 "Publicamos uma nova análise todos os dias no Instagram: vazamentos explicados, ameaças recentes e correções rápidas que você pode aplicar. Leia também por lá. O TikTok chega em breve.",
-"Em breve"
+"Em breve",
+"Como funciona",
+"Sobre nós",
+"Sobre a",
+"A CyberNet é um serviço de inteligência de ameaças conduzido por analistas para empresas de tecnologia de médio porte. Em breve contaremos mais sobre quem somos."
 ],
 "it": [
 "Home di CyberNet",
@@ -1601,7 +1621,11 @@ window.I18N={
 "nel tuo feed",
 "Pubblichiamo una nuova analisi ogni giorno su Instagram e TikTok: violazioni spiegate, nuove minacce e soluzioni rapide da applicare. Leggile anche lì.",
 "Pubblichiamo una nuova analisi ogni giorno su Instagram: violazioni spiegate, nuove minacce e soluzioni rapide da applicare. Leggile anche lì. TikTok in arrivo.",
-"Presto disponibile"
+"Presto disponibile",
+"Come funziona",
+"Chi siamo",
+"Chi è",
+"CyberNet è un servizio di threat intelligence guidato da analisti per aziende tecnologiche di medie dimensioni. Presto vi racconteremo di più su di noi."
 ],
 "nl": [
 "CyberNet home",
@@ -1866,7 +1890,11 @@ window.I18N={
 "in je feed",
 "We plaatsen elke dag een nieuw inzicht op Instagram en TikTok: datalekken uitgelegd, nieuwe dreigingen en snelle oplossingen waarmee u aan de slag kunt. Lees ze daar ook.",
 "We plaatsen elke dag een nieuw inzicht op Instagram: datalekken uitgelegd, nieuwe dreigingen en snelle oplossingen waarmee u aan de slag kunt. Lees ze daar ook. TikTok volgt binnenkort.",
-"Binnenkort"
+"Binnenkort",
+"Hoe het werkt",
+"Over ons",
+"Over",
+"CyberNet is een door analisten geleide dienst voor dreigingsinformatie voor middelgrote technologiebedrijven. Binnenkort meer over wie wij zijn."
 ],
 "ar": [
 "الصفحة الرئيسية لـ CyberNet",
@@ -2131,7 +2159,11 @@ window.I18N={
 "في خلاصتك",
 "ننشر تحليلًا جديدًا كل يوم على إنستغرام وتيك توك: تفكيك الاختراقات، والتهديدات الجديدة، وحلول سريعة يمكنك تطبيقها. اقرأها هناك أيضًا.",
 "ننشر تحليلًا جديدًا كل يوم على إنستغرام: تفكيك الاختراقات، والتهديدات الجديدة، وحلول سريعة يمكنك تطبيقها. اقرأها هناك أيضًا. تيك توك قريبًا.",
-"قريبًا"
+"قريبًا",
+"كيف يعمل",
+"من نحن",
+"حول",
+"CyberNet خدمة استخبارات تهديدات يقودها محللون لشركات التكنولوجيا متوسطة الحجم. المزيد عنا قريبًا."
 ],
 "zh": [
 "CyberNet 首页",
@@ -2396,7 +2428,11 @@ window.I18N={
 "就在你的动态里",
 "我们每天在 Instagram 和 TikTok 上发布新的洞察：数据泄露拆解、最新威胁和可立即采取的快速修复。也欢迎在那里阅读。",
 "我们每天在 Instagram 上发布新的洞察：数据泄露拆解、最新威胁和可立即采取的快速修复。也欢迎在那里阅读。TikTok 即将上线。",
-"即将上线"
+"即将上线",
+"工作方式",
+"关于我们",
+"关于",
+"CyberNet 是一项由分析师主导、面向中型科技公司的威胁情报服务。更多关于我们的介绍即将推出。"
 ],
 "ja": [
 "CyberNet ホーム",
@@ -2661,6 +2697,10 @@ window.I18N={
 "あなたのフィードに",
 "Instagram と TikTok で毎日新しいインサイトを投稿しています。侵害事例の解説、最新の脅威、すぐに実践できる対策など。そちらでもぜひご覧ください。",
 "Instagram で毎日新しいインサイトを投稿しています。侵害事例の解説、最新の脅威、すぐに実践できる対策など。そちらでもぜひご覧ください。TikTok も近日公開予定です。",
-"近日公開"
+"近日公開",
+"仕組み",
+"私たちについて",
+"について",
+"CyberNet は、中規模テクノロジー企業向けのアナリスト主導の脅威インテリジェンスサービスです。私たちについての詳細は近日公開予定です。"
 ]
 };
