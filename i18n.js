@@ -1,5 +1,3 @@
-/* CyberNet translations. Each language list lines up with the English list, item by item.
-   To change a translation, edit the same position in that language's list. */
 window.I18N={
 "names": {
 "en": "English",
@@ -280,7 +278,9 @@ window.I18N={
 "How it works",
 "About us",
 "About",
-"CyberNet is an analyst-led threat intelligence service for mid-sized technology companies. More about who we are is coming soon."
+"CyberNet is an analyst-led threat intelligence service for mid-sized technology companies. More about who we are is coming soon.",
+"Our approach",
+"Our blog"
 ],
 "es": [
 "Inicio de CyberNet",
@@ -549,7 +549,9 @@ window.I18N={
 "Cómo funciona",
 "Sobre nosotros",
 "Acerca de",
-"CyberNet es un servicio de inteligencia de amenazas dirigido por analistas para empresas tecnológicas medianas. Pronto contaremos más sobre quiénes somos."
+"CyberNet es un servicio de inteligencia de amenazas dirigido por analistas para empresas tecnológicas medianas. Pronto contaremos más sobre quiénes somos.",
+"Nuestro enfoque",
+"Nuestro blog"
 ],
 "fr": [
 "Accueil CyberNet",
@@ -818,7 +820,9 @@ window.I18N={
 "Comment ça marche",
 "À propos",
 "À propos de",
-"CyberNet est un service de renseignement sur les menaces mené par des analystes pour les entreprises technologiques de taille moyenne. Nous vous en dirons bientôt plus sur nous."
+"CyberNet est un service de renseignement sur les menaces mené par des analystes pour les entreprises technologiques de taille moyenne. Nous vous en dirons bientôt plus sur nous.",
+"Notre approche",
+"Notre blog"
 ],
 "de": [
 "CyberNet Startseite",
@@ -1087,7 +1091,9 @@ window.I18N={
 "So funktioniert es",
 "Über uns",
 "Über",
-"CyberNet ist ein analystengeführter Threat-Intelligence-Dienst für mittelgroße Technologieunternehmen. Mehr über uns folgt in Kürze."
+"CyberNet ist ein analystengeführter Threat-Intelligence-Dienst für mittelgroße Technologieunternehmen. Mehr über uns folgt in Kürze.",
+"Unser Ansatz",
+"Unser Blog"
 ],
 "pt": [
 "Página inicial da CyberNet",
@@ -1356,7 +1362,9 @@ window.I18N={
 "Como funciona",
 "Sobre nós",
 "Sobre a",
-"A CyberNet é um serviço de inteligência de ameaças conduzido por analistas para empresas de tecnologia de médio porte. Em breve contaremos mais sobre quem somos."
+"A CyberNet é um serviço de inteligência de ameaças conduzido por analistas para empresas de tecnologia de médio porte. Em breve contaremos mais sobre quem somos.",
+"Nossa abordagem",
+"Nosso blog"
 ],
 "it": [
 "Home di CyberNet",
@@ -1625,7 +1633,9 @@ window.I18N={
 "Come funziona",
 "Chi siamo",
 "Chi è",
-"CyberNet è un servizio di threat intelligence guidato da analisti per aziende tecnologiche di medie dimensioni. Presto vi racconteremo di più su di noi."
+"CyberNet è un servizio di threat intelligence guidato da analisti per aziende tecnologiche di medie dimensioni. Presto vi racconteremo di più su di noi.",
+"Il nostro approccio",
+"Il nostro blog"
 ],
 "nl": [
 "CyberNet home",
@@ -1894,7 +1904,9 @@ window.I18N={
 "Hoe het werkt",
 "Over ons",
 "Over",
-"CyberNet is een door analisten geleide dienst voor dreigingsinformatie voor middelgrote technologiebedrijven. Binnenkort meer over wie wij zijn."
+"CyberNet is een door analisten geleide dienst voor dreigingsinformatie voor middelgrote technologiebedrijven. Binnenkort meer over wie wij zijn.",
+"Onze aanpak",
+"Onze blog"
 ],
 "ar": [
 "الصفحة الرئيسية لـ CyberNet",
@@ -2163,7 +2175,9 @@ window.I18N={
 "كيف يعمل",
 "من نحن",
 "حول",
-"CyberNet خدمة استخبارات تهديدات يقودها محللون لشركات التكنولوجيا متوسطة الحجم. المزيد عنا قريبًا."
+"CyberNet خدمة استخبارات تهديدات يقودها محللون لشركات التكنولوجيا متوسطة الحجم. المزيد عنا قريبًا.",
+"نهجنا",
+"مدونتنا"
 ],
 "zh": [
 "CyberNet 首页",
@@ -2432,7 +2446,9 @@ window.I18N={
 "工作方式",
 "关于我们",
 "关于",
-"CyberNet 是一项由分析师主导、面向中型科技公司的威胁情报服务。更多关于我们的介绍即将推出。"
+"CyberNet 是一项由分析师主导、面向中型科技公司的威胁情报服务。更多关于我们的介绍即将推出。",
+"我们的方法",
+"我们的博客"
 ],
 "ja": [
 "CyberNet ホーム",
@@ -2701,6 +2717,8 @@ window.I18N={
 "仕組み",
 "私たちについて",
 "について",
-"CyberNet は、中規模テクノロジー企業向けのアナリスト主導の脅威インテリジェンスサービスです。私たちについての詳細は近日公開予定です。"
+"CyberNet は、中規模テクノロジー企業向けのアナリスト主導の脅威インテリジェンスサービスです。私たちについての詳細は近日公開予定です。",
+"私たちのアプローチ",
+"ブログ"
 ]
 };

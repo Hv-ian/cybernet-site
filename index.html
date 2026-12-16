@@ -785,11 +785,11 @@ body.pg-about #about .back{display:inline-block}
   <div class="wrap">
     <a class="logo" href="#top" aria-label="CyberNet home"><img class="lg-full" src="logo/cybernet-logo-horizontal-dark.svg" alt="CyberNet" width="138" height="38"><img class="lg-icon" src="logo/cybernet-icon-dark.svg" alt="CyberNet" width="34" height="34"></a>
     <ul id="navlinks">
-      <li><a href="#approach">How it works</a></li>
+      <li><a href="#approach">Our approach</a></li>
       <li><a href="#fronts">Coverage</a></li>
       <li><a href="#pricing">Pricing</a></li>
       <li><a href="#ai-review">AI application review</a></li>
-      <li><a href="#/blog">Insights</a></li>
+      <li><a href="#/blog">Our blog</a></li>
       <li><a href="#/about">About us</a></li>
     </ul>
     <label class="lang"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M2 12h20M12 2c3 3.2 3 16.8 0 20M12 2c-3 3.2-3 16.8 0 20" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><select id="lang" aria-label="Language"></select></label>
@@ -938,7 +938,7 @@ app.get("/api/users/:id", async (req, res) =&gt; {
     <div class="fp" id="frontpage"></div>
     <div class="bhead">
       <div>
-        <h2>Insights</h2>
+        <h2>Our blog</h2>
         <p class="lede" style="margin:0">How major breaches actually happened, and what they mean for organisations like yours. Swipe to read more.</p>
       </div>
       <div class="nav2"><button type="button" id="prev" aria-label="Previous post">&#8592;</button><button type="button" id="next" aria-label="Next post">&#8594;</button></div>
@@ -1388,7 +1388,7 @@ const POSTS = [
   const trail=[];let lastT=0;
   addEventListener('pointermove',e=>{const t=performance.now();if(t-lastT<60||trail.length>5000||!ok())return;lastT=t;trail.push([e.pageX,e.pageY])},{passive:true});
   addEventListener('scroll',()=>{const t=performance.now();if(t-lastT<120||trail.length>5000||!ok())return;lastT=t;trail.push([innerWidth/2,scrollY+innerHeight/2,1])},{passive:true});
-  const secNames={top:'Opening',approach:'Methodology',fronts:'Coverage',urgent:'Change Healthcare story',findings:'Example findings',pricing:'Pricing','ai-review':'AI application review',blog:'Insights',contact:'Contact',story:'This story'};
+  const secNames={top:'Opening',approach:'Our approach',fronts:'Coverage',urgent:'Change Healthcare story',findings:'Example findings',pricing:'Pricing','ai-review':'AI application review',blog:'Our blog',contact:'Contact',story:'This story'};
   const secTime={},secIn={};
   document.querySelectorAll('header.hero,section').forEach(s=>{if(!s.id)s.id=s.classList.contains('urgent')?'urgent':'findings'});
   const sio=new IntersectionObserver(es=>{const t=Date.now();for(const x of es){const id=x.target.id;if(x.isIntersecting){if(ok())secIn[id]=t}else if(secIn[id]){secTime[id]=(secTime[id]||0)+t-secIn[id];delete secIn[id]}}},{threshold:.5});
