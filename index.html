@@ -773,10 +773,20 @@ border:5px dotted #f2ece6;box-shadow:0 2px 6px #0002}
 }
 /* About us: its own page at #/about, hidden on the home page */
 body:not(.pg-about) #about{display:none}
-body.pg-about>:not(nav):not(#about):not(footer):not(#consent):not(script):not(#reader){display:none!important}
+body.pg-about>:not(nav):not(#about):not(#why-swallow):not(footer):not(#consent):not(script):not(#reader){display:none!important}
 body.pg-about #about{min-height:100svh;padding-top:clamp(120px,13vw,170px)}
 body.pg-about #about .back{display:inline-block}
 #about h2{font-size:clamp(40px,6vw,76px);margin-bottom:18px}
+/* swallow story lives on the About page; a guide swallow flies through "Context before intelligence" */
+body:not(.pg-about) #why-swallow{display:none}
+body.pg-about #about{min-height:0;padding-bottom:0}
+body.pg-about #why-swallow{min-height:70svh}
+#approach{position:relative;overflow-x:clip}
+.guide{position:absolute;left:0;top:0;width:34px;height:31px;pointer-events:none;opacity:0;z-index:3;transition:opacity .35s;will-change:transform}
+.guide svg{width:100%;height:100%;display:block;overflow:visible}
+.guide path{fill:#d9823f;stroke:#0b0b0c;stroke-width:5;paint-order:stroke;stroke-linejoin:round}
+@media(max-width:700px){.guide{width:24px;height:22px}}
+@media(prefers-reduced-motion:reduce){.guide{display:none}}
 </style>
 </head>
 <body>
@@ -819,21 +829,8 @@ body.pg-about #about .back{display:inline-block}
 
 <div class="marq cmarq" id="creds" aria-label="Certifications"></div>
 
-<section class="swallow" id="why-swallow" aria-labelledby="sw-h">
-  <div class="wrap swgrid">
-    <svg class="swicon" id="swicon" viewBox="-3 -3 106 106" width="150" height="150" aria-hidden="true"><path d="M50.00 23.00 L50.00 4.00 M73.38 36.50 L89.84 27.00 M73.38 63.50 L89.84 73.00 M50.00 77.00 L50.00 96.00 M26.62 63.50 L10.16 73.00 M26.62 36.50 L10.16 27.00 M50.00 23.00 Q60.52 31.77 73.38 36.50 Q71.04 50.00 73.38 63.50 Q60.52 68.22 50.00 77.00 Q39.48 68.23 26.62 63.50 Q28.96 50.00 26.62 36.50 Q39.48 31.78 50.00 23.00 M50.00 13.00 Q64.42 25.02 82.04 31.50 Q78.84 50.00 82.04 68.50 Q64.42 74.97 50.00 87.00 Q35.58 74.98 17.96 68.50 Q21.16 50.00 17.96 31.50 Q35.58 25.03 50.00 13.00 M50.00 4.00 Q67.93 18.95 89.84 27.00 Q85.85 50.00 89.84 73.00 Q67.93 81.05 50.00 96.00 Q32.07 81.05 10.16 73.00 Q14.15 50.00 10.16 27.00 Q32.07 18.95 50.00 4.00 " fill="none" stroke="#fff" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/><path id="swhome" transform="translate(50 52) scale(.5) translate(-50 -52)" d="M50 14 C53.5 14 55.5 17 55.5 22 L56 30 C70 28 86 34 97 54 C86 45 70 43 58 48 L57 60 L68 92 C62 82 56 74 50 71 C44 74 38 82 32 92 L43 60 L42 48 C30 43 14 45 3 54 C14 34 30 28 44 30 L44.5 22 C44.5 17 46.5 14 50 14 Z" fill="#ff2a3d"/></svg>
-    <div class="swfly" id="swfly" aria-hidden="true"><svg viewBox="0 8 100 90"><path d="M50 14 C53.5 14 55.5 17 55.5 22 L56 30 C70 28 86 34 97 54 C86 45 70 43 58 48 L57 60 L68 92 C62 82 56 74 50 71 C44 74 38 82 32 92 L43 60 L42 48 C30 43 14 45 3 54 C14 34 30 28 44 30 L44.5 22 C44.5 17 46.5 14 50 14 Z"/></svg></div>
-    <div>
-      <p class="ck">Why the swallow</p>
-      <h2 id="sw-h">A messenger that <em>arrives first</em></h2>
-      <p>In Armenian folklore, the swallow is a messenger. It carries good news and longing between people far from home and the homeland they miss.</p>
-      <p>That is the job we chose. CyberNet carries word of new threats to the companies we watch over. Become a partner and join our client network, so you hear about the threats that matter before they reach you.</p>
-      <p class="swpunch" id="swpunch">The news reaches you <em>before the attack does</em>.</p>
-    </div>
-  </div>
-</section>
-
 <section class="band" id="approach">
+  <div class="guide" id="guide" aria-hidden="true"><svg viewBox="0 8 100 90"><path d="M50 14 C53.5 14 55.5 17 55.5 22 L56 30 C70 28 86 34 97 54 C86 45 70 43 58 48 L57 60 L68 92 C62 82 56 74 50 71 C44 74 38 82 32 92 L43 60 L42 48 C30 43 14 45 3 54 C14 34 30 28 44 30 L44.5 22 C44.5 17 46.5 14 50 14 Z"/></svg></div>
   <div class="wrap rgrid">
     <canvas id="radar" role="img" aria-label="Radar sweeping a mapped company network. Firewall, web app, mail gateway, storage and CI runner show as fine; an outdated PHP billing portal and a forgotten staging server are flagged for an analyst."></canvas>
     <div>
@@ -1041,6 +1038,20 @@ app.get("/api/users/:id", async (req, res) =&gt; {
     <p class="ck">About us</p>
     <h2 id="about-h">About <em>CyberNet</em></h2>
     <p class="lede">CyberNet is an analyst-led threat intelligence service for mid-sized technology companies. More about who we are is coming soon.</p>
+  </div>
+</section>
+
+<section class="swallow" id="why-swallow" aria-labelledby="sw-h">
+  <div class="wrap swgrid">
+    <svg class="swicon" id="swicon" viewBox="-3 -3 106 106" width="150" height="150" aria-hidden="true"><path d="M50.00 23.00 L50.00 4.00 M73.38 36.50 L89.84 27.00 M73.38 63.50 L89.84 73.00 M50.00 77.00 L50.00 96.00 M26.62 63.50 L10.16 73.00 M26.62 36.50 L10.16 27.00 M50.00 23.00 Q60.52 31.77 73.38 36.50 Q71.04 50.00 73.38 63.50 Q60.52 68.22 50.00 77.00 Q39.48 68.23 26.62 63.50 Q28.96 50.00 26.62 36.50 Q39.48 31.78 50.00 23.00 M50.00 13.00 Q64.42 25.02 82.04 31.50 Q78.84 50.00 82.04 68.50 Q64.42 74.97 50.00 87.00 Q35.58 74.98 17.96 68.50 Q21.16 50.00 17.96 31.50 Q35.58 25.03 50.00 13.00 M50.00 4.00 Q67.93 18.95 89.84 27.00 Q85.85 50.00 89.84 73.00 Q67.93 81.05 50.00 96.00 Q32.07 81.05 10.16 73.00 Q14.15 50.00 10.16 27.00 Q32.07 18.95 50.00 4.00 " fill="none" stroke="#fff" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/><path id="swhome" transform="translate(50 52) scale(.5) translate(-50 -52)" d="M50 14 C53.5 14 55.5 17 55.5 22 L56 30 C70 28 86 34 97 54 C86 45 70 43 58 48 L57 60 L68 92 C62 82 56 74 50 71 C44 74 38 82 32 92 L43 60 L42 48 C30 43 14 45 3 54 C14 34 30 28 44 30 L44.5 22 C44.5 17 46.5 14 50 14 Z" fill="#ff2a3d"/></svg>
+    <div class="swfly" id="swfly" aria-hidden="true"><svg viewBox="0 8 100 90"><path d="M50 14 C53.5 14 55.5 17 55.5 22 L56 30 C70 28 86 34 97 54 C86 45 70 43 58 48 L57 60 L68 92 C62 82 56 74 50 71 C44 74 38 82 32 92 L43 60 L42 48 C30 43 14 45 3 54 C14 34 30 28 44 30 L44.5 22 C44.5 17 46.5 14 50 14 Z"/></svg></div>
+    <div>
+      <p class="ck">Why the swallow</p>
+      <h2 id="sw-h">A messenger that <em>arrives first</em></h2>
+      <p>In Armenian folklore, the swallow is a messenger. It carries good news and longing between people far from home and the homeland they miss.</p>
+      <p>That is the job we chose. CyberNet carries word of new threats to the companies we watch over. Become a partner and join our client network, so you hear about the threats that matter before they reach you.</p>
+      <p class="swpunch" id="swpunch">The news reaches you <em>before the attack does</em>.</p>
+    </div>
   </div>
 </section>
 
@@ -1833,8 +1844,11 @@ if(rm){perch();addEventListener('resize',perch);return}
 let target=0,cur=-1,last=0;
 function prog(){const vh=innerHeight,r=sec.getBoundingClientRect(),q=pu.getBoundingClientRect();
  const start=r.top-vh*.75,end=q.top-vh*.42;return Math.max(0,Math.min(1,start/(start-end)))}
-function loop(now){target=prog();const moving=Math.abs(target-cur)>.0005;
- if(moving)cur=cur<0?target:cur+(target-cur)*.18;
+let pt=0;function loop(now){const dt=pt?Math.min(50,now-pt):16;pt=now;
+ /* About page is short, so the flight plays by itself once the section is in view, and resets when you leave the page */
+ const r=sec.getBoundingClientRect(),inview=r.height>0&&r.top<innerHeight*.8&&r.bottom>0;target=inview?1:0;
+ if(cur<0)cur=0;const moving=Math.abs(target-cur)>.0005;
+ if(moving)cur=target>cur?Math.min(1,cur+dt/1900):(r.height>0?cur:0);
  if(cur<=0){fly.style.opacity=0;ic.classList.remove('empty')}else{fly.style.opacity=1;ic.classList.add('empty')}
  if(moving||now-last<400){if(moving)last=now;if(cur>0)frame(cur,now)}
  em.classList.toggle('lit',cur>.98);requestAnimationFrame(loop)}
@@ -1894,6 +1908,43 @@ build();mq.addEventListener('change',lay);addEventListener('resize',lay);addEven
 (()=>{const a=document.querySelector('.airmail');if(!a)return;const st=a.querySelector('.am-stampbig');
 const place=()=>{const r=a.getBoundingClientRect(),q=st.getBoundingClientRect();a.style.setProperty('--amx',(q.left-r.left+q.width/2-12)+'px');a.style.setProperty('--amy',(q.top-r.top-4)+'px')};
 new IntersectionObserver((es,o)=>{es.forEach(e=>{if(e.isIntersecting){place();a.classList.add('seen');o.disconnect()}})},{threshold:.5}).observe(a);addEventListener('resize',place)})();
+</script>
+<script>
+/* guide swallow: enters from the left, zigzags around Map, Watch, Verify and Report through the gaps, exits right; reverses on scroll up */
+(()=>{const sec=document.getElementById('approach'),bird=document.getElementById('guide');if(!sec||!bird)return;
+if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+const steps=[...sec.querySelectorAll('.step')];if(steps.length<2)return;
+let P=[];
+function build(){const R=sec.getBoundingClientRect(),W=sec.clientWidth,phone=innerWidth<=700;
+ const B=steps.map(e=>{const r=e.getBoundingClientRect();return{l:r.left-R.left,r:r.right-R.left,t:r.top-R.top,b:r.bottom-R.top}});
+ const off=phone?16:40,xL=Math.max(phone?12:18,B[0].l-off),xR=Math.min(W-(phone?12:18),B[0].r+off);
+ const n=B.length,minH=Math.min(...B.map(b=>b.b-b.t)),c=Math.max(16,Math.min(70,(minH-30)/2.6)),y=14;
+ /* [x, y, key]: key is the reading-line position (in section px) where the bird reaches that point */
+ const pts=[[-60,B[0].t-(phone?160:260),B[0].t-(phone?220:320)],[xL,B[0].t+12,B[0].t+12]];
+ let left=true;
+ for(let i=1;i<n;i++){const bd=B[i].t,x1=left?xL:xR,x2=left?xR:xL;pts.push([x1,bd-y,bd-c],[x2,bd+y,bd+c]);left=!left}
+ const last=B[n-1],xe=left?xL:xR;pts.push([xe,last.b-12,last.b-12],[left?-60:W+60,last.b+(phone?70:90),last.b+(phone?150:200)]);
+ if(left){/* finish on the right */pts.splice(pts.length-1,1,[xR,last.b+20,last.b+60],[W+60,last.b+(phone?80:100),last.b+(phone?170:220)])}
+ P=pts}
+const CR=(a,b,c,d,t)=>{const t2=t*t,t3=t2*t;return .5*((2*b)+(-a+c)*t+(2*a-5*b+4*c-d)*t2+(-a+3*b-3*c+d)*t3)};
+function at(k){const n=P.length;let i=0;while(i<n-2&&k>P[i+1][2])i++;
+ const t=Math.max(0,Math.min(1,(k-P[i][2])/(P[i+1][2]-P[i][2]))),e=t*t*(3-2*t)*.35+t*.65;
+ const a=P[Math.max(0,i-1)],b=P[i],c=P[i+1],d=P[Math.min(n-1,i+2)];
+ return[CR(a[0],b[0],c[0],d[0],e),CR(a[1],b[1],c[1],d[1],e)]}
+let cur=null,rot=0,lx=0,ly=0,vis=false,idle=0;
+function loop(now){const R=sec.getBoundingClientRect();
+ if(R.bottom<-200||R.top>innerHeight+200){if(vis){bird.style.opacity=0;vis=false}cur=null;requestAnimationFrame(loop);return}
+ build();const target=innerHeight*.5-R.top;cur=cur==null?target:cur+(target-cur)*.14;
+ const k0=P[0][2],k1=P[P.length-1][2],on=cur>k0&&cur<k1;
+ if(on!==vis){bird.style.opacity=on?1:0;vis=on}
+ if(on){const[x,y]=at(cur),dx=x-lx,dy=y-ly,sp=Math.hypot(dx,dy);
+  if(sp>.4){const want=Math.atan2(dy,dx)*180/Math.PI+90;let d=((want-rot+540)%360)-180;rot+=d*.25;idle=now}
+  const flap=now-idle<250?1-.4*Math.abs(Math.sin(now/60)):1;
+  const w=bird.offsetWidth,h=bird.offsetHeight;
+  bird.style.transform=`translate(${x-w/2}px,${y-h/2}px) rotate(${rot}deg) scaleX(${flap})`;lx=x;ly=y}
+ requestAnimationFrame(loop)}
+build();addEventListener('resize',build);addEventListener('load',build);if(document.fonts)document.fonts.ready.then(build);
+requestAnimationFrame(loop)})();
 </script>
 </body>
 </html>
