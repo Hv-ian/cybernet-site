@@ -951,6 +951,8 @@ h1 em,h2 em{color:var(--gold2)}
 .f2-close{margin:10px 0 0;max-width:none;font:300 clamp(28px,3.6vw,46px)/1.1 "Manrope",sans-serif;letter-spacing:-.02em;color:var(--ink)}
 .f2-close em{font-style:normal;font-weight:600;color:var(--gold2)}
 .f2-sub{margin:0 0 10px;max-width:none;color:#aab3bd;font-size:clamp(16px,1.4vw,18px)}
+/* "why it matters" line: words brighten as the line reaches the middle of the screen (driven by script) */
+.urgent .w{animation:none!important;opacity:var(--o,.14)!important;transition:none}
 /* smoother word-by-word lighting in the "why it matters" line: longer, overlapping fades */
 @supports (animation-timeline: view()){@media(prefers-reduced-motion:no-preference){
   .urgent .w{opacity:.14;animation:lit2 ease-in-out both;animation-timeline:--u;animation-range:cover calc(8% + var(--i)*1.9%) cover calc(30% + var(--i)*1.9%);will-change:opacity}
@@ -2179,6 +2181,20 @@ requestAnimationFrame(loop)})();
   boot();(document.fonts&&document.fonts.ready||Promise.resolve()).then(boot);
   addEventListener('scroll',onScroll,{passive:true});
   let rt;addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(()=>{layout();onScroll()},120)});
+})();
+</script>
+<script>
+/* "why it matters": each word turns white as the line moves to the centre of the screen; eased so fast scrolling still shows it */
+(()=>{
+  const big=document.getElementById('big');if(!big)return;
+  const W=[...big.querySelectorAll('.w')],N=W.length;if(!N)return;
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches){W.forEach(w=>w.style.setProperty('--o',1));return}
+  let tgt=0,cur=0,raf=0;
+  const measure=()=>{const r=big.getBoundingClientRect(),vh=innerHeight,c=r.top+r.height/2;tgt=Math.max(0,Math.min(1,(vh-c)/(vh/2)))};
+  const draw=()=>{const span=5,t=cur*(N+span);W.forEach((w,i)=>{const k=Math.max(0,Math.min(1,(t-i)/span));w.style.setProperty('--o',(.14+.86*k*k*(3-2*k)).toFixed(3))})};
+  let last=0;const tick=now=>{const dt=last?Math.min(64,now-last):16;last=now;cur+=(tgt-cur)*(1-Math.exp(-dt/420));draw();if(Math.abs(tgt-cur)>.001)raf=requestAnimationFrame(tick);else{cur=tgt;draw();raf=0;last=0}};
+  const on=()=>{measure();if(!raf)raf=requestAnimationFrame(tick)};
+  measure();cur=tgt;draw();addEventListener('scroll',on,{passive:true});addEventListener('resize',on);
 })();
 </script>
 </body>
