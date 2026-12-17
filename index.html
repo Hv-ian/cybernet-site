@@ -953,6 +953,19 @@ h1 em,h2 em{color:var(--gold2)}
 .f2-sub{margin:0 0 10px;max-width:none;color:#aab3bd;font-size:clamp(16px,1.4vw,18px)}
 /* "why it matters" line: words brighten as the line reaches the middle of the screen (driven by script) */
 .urgent .w{animation:none!important;opacity:var(--o,.14)!important;transition:none}
+/* browser findings: plain advisory list instead of tinted cards with pills */
+#vrep .vgrid{gap:0}
+#vrep .vf,#vrep .vf.ok,#vrep .vf.exp{display:grid;grid-template-columns:7.5em minmax(0,1fr);column-gap:22px;row-gap:6px;justify-items:stretch;padding:20px 0;border:0;border-top:1px solid #ffffff1f;border-radius:0;background:none}
+#vrep .vf:last-child{border-bottom:1px solid #ffffff1f}
+#vrep .vf .sev{grid-row:1/span 3;align-self:start;background:none!important;padding:2px 0 0 12px;border-radius:0;border-left:2px solid var(--rose);color:var(--rose);font:600 12px/1.3 "Manrope",sans-serif;letter-spacing:.08em;text-transform:uppercase}
+#vrep .vf .sev.crit{border-color:#e07a82;color:#e8a0a6}
+#vrep .vf .sev.med{border-color:var(--gold);color:var(--gold)}
+#vrep .vf .sev.low,#vrep .vf .okb{border-color:#8a8a92;color:#b7b7bd}
+#vrep .vf b{grid-column:2;font:500 18px/1.35 "Manrope",sans-serif;letter-spacing:-.01em;color:var(--ink)}
+#vrep .vf p{grid-column:2;color:#b9bcc2;font-size:15px;line-height:1.55}
+#vrep .vf .fx{margin-top:4px;color:var(--mute);font-size:14px}
+#vrep .vf .fx strong{color:var(--ink);font-weight:600}
+@media(max-width:560px){#vrep .vf,#vrep .vf.ok,#vrep .vf.exp{grid-template-columns:minmax(0,1fr)}#vrep .vf .sev{grid-row:auto;justify-self:start}#vrep .vf b,#vrep .vf p{grid-column:1}}
 /* smoother word-by-word lighting in the "why it matters" line: longer, overlapping fades */
 @supports (animation-timeline: view()){@media(prefers-reduced-motion:no-preference){
   .urgent .w{opacity:.14;animation:lit2 ease-in-out both;animation-timeline:--u;animation-range:cover calc(8% + var(--i)*1.9%) cover calc(30% + var(--i)*1.9%);will-change:opacity}
