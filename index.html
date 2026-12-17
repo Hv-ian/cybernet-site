@@ -2087,13 +2087,13 @@ const POSTS = [
     const {x,w,h}=G;x.clearRect(0,0,w,h);
     const wide=w>860,band=!wide&&h<w*1.1,R=wide?Math.min(h*.4,w*.3):band?Math.min(w*.36,h*.43):Math.min(w*.55,h*.26),cx=wide?w*.7:band?w*.44:w*.55,cy=wide?h*.46:band?h*.5:h*.27;
     const g=x.createRadialGradient(cx,cy,Math.max(0,R*.2),cx,cy,Math.max(1,R*1.6));g.addColorStop(0,'#a3434d1a');g.addColorStop(1,'#a3434d00');x.fillStyle=g;x.beginPath();x.arc(cx,cy,R*1.6,0,7);x.fill();
-    x.strokeStyle='rgba(227,52,68,.3)';x.lineWidth=1;x.beginPath();x.arc(cx,cy,R,0,7);x.stroke();
+    x.strokeStyle='rgba(227,52,68,.15)';x.lineWidth=1;x.beginPath();x.arc(cx,cy,R,0,7);x.stroke();
     /* sketched Earth: faint pencil grid, then coastlines drawn twice with a slight wobble */
     const line=(pl,j,amp)=>{let on=false,k=j;x.beginPath();for(const q of pl){const [px,py,z]=proj(q,cx,cy,R);k=(k+1)&4095;if(z<0){on=false;continue}const ox=JIT[k]*amp,oy=JIT[(k+97)&4095]*amp;on?x.lineTo(px+ox,py+oy):x.moveTo(px+ox,py+oy);on=true}x.stroke()};
     x.lineCap='round';x.lineJoin='round';
-    x.strokeStyle='rgba(227,52,68,.13)';x.lineWidth=1;GRAT.forEach((g,i)=>line(g,i*31,.6));
-    x.strokeStyle='rgba(235,60,75,.72)';x.lineWidth=1.1;COAST.forEach((c,i)=>line(c,i*53,.8));
-    x.strokeStyle='rgba(235,60,75,.3)';x.lineWidth=.8;COAST.forEach((c,i)=>line(c,i*53+1500,2.2));
+    x.strokeStyle='rgba(227,52,68,.06)';x.lineWidth=1;GRAT.forEach((g,i)=>line(g,i*31,.6));
+    x.strokeStyle='rgba(235,60,75,.32)';x.lineWidth=1.1;COAST.forEach((c,i)=>line(c,i*53,.8));
+    x.strokeStyle='rgba(235,60,75,.12)';x.lineWidth=.8;COAST.forEach((c,i)=>line(c,i*53+1500,2.2));
     const [hx,hy,hz]=proj(home,cx,cy,R);const front=hz>-.1,SR=wide?20:15;HP={x:hx,y:hy,r:SR,ok:front};
     for(const a of arcs){
       let head=a.t;
