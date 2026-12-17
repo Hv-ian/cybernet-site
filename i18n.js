@@ -332,7 +332,16 @@ window.I18N={
 "How major breaches actually happened, and what they mean for organisations like yours.",
 "A new insight every day on Instagram",
 "Your dedicated analyst, available 8 hours a day",
-"24/7 guidance from your analyst team, day or night"
+"24/7 guidance from your analyst team, day or night",
+"Our engine",
+"Ground-breaking research. <em>Built for every business.</em>",
+"Our scanning engine began as our founder's thesis. It searches the internet for everything connected to your organisation, so nothing escapes, and predicts which weaknesses attackers will actually use.",
+"as accurate as EPSS, the industry benchmark for predicting exploits, without its proprietary data.",
+"Family farm",
+"Corner shop",
+"Restaurant",
+"Corporation",
+"From the corner shop to the corporation, the same engine and the same care."
 ],
 "es": [
 "Inicio de CyberNet",
@@ -655,7 +664,16 @@ window.I18N={
 "Cómo ocurrieron realmente las grandes brechas y qué significan para organizaciones como la suya.",
 "Una idea nueva cada día en Instagram",
 "Su analista dedicado, disponible 8 horas al día",
-"Orientación 24/7 de su equipo de analistas, de día o de noche"
+"Orientación 24/7 de su equipo de analistas, de día o de noche",
+"Nuestro motor",
+"Investigación pionera. <em>Hecha para cualquier empresa.</em>",
+"Nuestro motor de escaneo nació como la tesis de nuestro fundador. Busca en internet todo lo conectado a su organización, para que nada se escape, y predice qué debilidades usarán realmente los atacantes.",
+"tan preciso como EPSS, la referencia del sector para predecir exploits, sin sus datos propietarios.",
+"Granja familiar",
+"Tienda de barrio",
+"Restaurante",
+"Corporación",
+"De la tienda de barrio a la gran corporación, el mismo motor y el mismo cuidado."
 ],
 "fr": [
 "Accueil CyberNet",
@@ -978,7 +996,16 @@ window.I18N={
 "Comment les grandes brèches se sont réellement produites, et ce qu'elles signifient pour des organisations comme la vôtre.",
 "Un nouvel éclairage chaque jour sur Instagram",
 "Votre analyste dédié, disponible 8 heures par jour",
-"Accompagnement 24h/24 et 7j/7 par votre équipe d’analystes, de jour comme de nuit"
+"Accompagnement 24h/24 et 7j/7 par votre équipe d’analystes, de jour comme de nuit",
+"Notre moteur",
+"Une recherche novatrice. <em>Pensée pour toutes les entreprises.</em>",
+"Notre moteur d’analyse est né de la thèse de notre fondateur. Il parcourt internet à la recherche de tout ce qui est relié à votre organisation, pour que rien ne lui échappe, et prédit les failles que les attaquants exploiteront réellement.",
+"aussi précis qu’EPSS, la référence du secteur pour prédire les exploitations, sans ses données propriétaires.",
+"Ferme familiale",
+"Commerce de quartier",
+"Restaurant",
+"Grande entreprise",
+"Du commerce de quartier à la grande entreprise, le même moteur et le même soin."
 ],
 "de": [
 "CyberNet Startseite",
@@ -1301,7 +1328,16 @@ window.I18N={
 "Wie große Sicherheitsvorfälle wirklich passiert sind und was sie für Organisationen wie Ihre bedeuten.",
 "Jeden Tag ein neuer Einblick auf Instagram",
 "Ihr persönlicher Analyst, 8 Stunden am Tag erreichbar",
-"Beratung rund um die Uhr durch Ihr Analystenteam, Tag und Nacht"
+"Beratung rund um die Uhr durch Ihr Analystenteam, Tag und Nacht",
+"Unsere Engine",
+"Bahnbrechende Forschung. <em>Für jedes Unternehmen gemacht.</em>",
+"Unsere Scan-Engine entstand als Abschlussarbeit unseres Gründers. Sie durchsucht das Internet nach allem, was mit Ihrer Organisation verbunden ist, damit nichts entgeht, und sagt voraus, welche Schwachstellen Angreifer tatsächlich nutzen.",
+"so genau wie EPSS, der Branchenmaßstab für Exploit-Vorhersagen, ohne dessen proprietäre Daten.",
+"Familienbauernhof",
+"Laden um die Ecke",
+"Restaurant",
+"Konzern",
+"Vom Laden um die Ecke bis zum Konzern: dieselbe Engine und dieselbe Sorgfalt."
 ],
 "pt": [
 "Página inicial da CyberNet",
@@ -1624,7 +1660,16 @@ window.I18N={
 "Como as grandes violações aconteceram realmente e o que significam para organizações como a sua.",
 "Uma nova análise todos os dias no Instagram",
 "O seu analista dedicado, disponível 8 horas por dia",
-"Orientação 24/7 da sua equipa de analistas, de dia ou de noite"
+"Orientação 24/7 da sua equipa de analistas, de dia ou de noite",
+"O nosso motor",
+"Investigação inovadora. <em>Feita para qualquer negócio.</em>",
+"O nosso motor de análise nasceu como a tese do nosso fundador. Procura na internet tudo o que está ligado à sua organização, para que nada escape, e prevê que fragilidades os atacantes vão realmente usar.",
+"tão preciso como o EPSS, a referência do setor para prever exploits, sem os seus dados proprietários.",
+"Quinta familiar",
+"Loja de bairro",
+"Restaurante",
+"Grande empresa",
+"Da loja de bairro à grande empresa, o mesmo motor e o mesmo cuidado."
 ],
 "it": [
 "Home di CyberNet",
@@ -1947,7 +1992,16 @@ window.I18N={
 "Come sono andate davvero le grandi violazioni e cosa significano per organizzazioni come la tua.",
 "Un nuovo approfondimento ogni giorno su Instagram",
 "Il tuo analista dedicato, disponibile 8 ore al giorno",
-"Supporto 24/7 dal tuo team di analisti, giorno e notte"
+"Supporto 24/7 dal tuo team di analisti, giorno e notte",
+"Il nostro motore",
+"Ricerca innovativa. <em>Pensata per ogni azienda.</em>",
+"Il nostro motore di scansione è nato come tesi del nostro fondatore. Cerca in internet tutto ciò che è collegato alla tua organizzazione, perché nulla sfugga, e prevede quali debolezze gli attaccanti useranno davvero.",
+"preciso quanto EPSS, il riferimento del settore per prevedere gli exploit, senza i suoi dati proprietari.",
+"Azienda agricola",
+"Negozio di quartiere",
+"Ristorante",
+"Grande azienda",
+"Dal negozio di quartiere alla grande azienda, lo stesso motore e la stessa cura."
 ],
 "nl": [
 "CyberNet home",
@@ -2270,7 +2324,16 @@ window.I18N={
 "Hoe grote datalekken echt gebeurden en wat ze betekenen voor organisaties zoals de uwe.",
 "Elke dag een nieuw inzicht op Instagram",
 "Uw eigen analist, 8 uur per dag beschikbaar",
-"24/7 begeleiding door uw analistenteam, dag en nacht"
+"24/7 begeleiding door uw analistenteam, dag en nacht",
+"Onze engine",
+"Baanbrekend onderzoek. <em>Gemaakt voor elk bedrijf.</em>",
+"Onze scanengine begon als de scriptie van onze oprichter. Hij doorzoekt het internet naar alles wat met uw organisatie verbonden is, zodat niets ontsnapt, en voorspelt welke zwakke plekken aanvallers echt gaan gebruiken.",
+"zo nauwkeurig als EPSS, de standaard in de sector voor het voorspellen van exploits, zonder de eigen data van EPSS.",
+"Familieboerderij",
+"Buurtwinkel",
+"Restaurant",
+"Groot bedrijf",
+"Van de buurtwinkel tot het grote bedrijf: dezelfde engine en dezelfde zorg."
 ],
 "ar": [
 "الصفحة الرئيسية لـ CyberNet",
@@ -2593,7 +2656,16 @@ window.I18N={
 "كيف وقعت الاختراقات الكبرى فعلًا، وماذا تعني لمؤسسات مثل مؤسستك.",
 "رؤية جديدة كل يوم على إنستغرام",
 "محللك المخصص، متاح 8 ساعات يوميًا",
-"إرشاد على مدار الساعة من فريق المحللين، ليلًا ونهارًا"
+"إرشاد على مدار الساعة من فريق المحللين، ليلًا ونهارًا",
+"محركنا",
+"بحث رائد. <em>مصمَّم لكل الأعمال.</em>",
+"بدأ محرك الفحص لدينا كأطروحة مؤسسنا. يبحث في الإنترنت عن كل ما يرتبط بمؤسستك حتى لا يفلت شيء، ويتنبأ بنقاط الضعف التي سيستغلها المهاجمون فعلًا.",
+"بدقة EPSS، المعيار المرجعي في القطاع للتنبؤ بالاستغلال، دون بياناته الخاصة.",
+"مزرعة عائلية",
+"متجر الحي",
+"مطعم",
+"شركة كبرى",
+"من متجر الحي إلى الشركة الكبرى، المحرك نفسه والعناية نفسها."
 ],
 "zh": [
 "CyberNet 首页",
@@ -2916,7 +2988,16 @@ window.I18N={
 "重大数据泄露事件究竟是如何发生的，以及它们对像你这样的组织意味着什么。",
 "每天在 Instagram 上发布一条新洞察",
 "您的专属分析师，每天在线 8 小时",
-"分析师团队 24/7 全天候指导，无论昼夜"
+"分析师团队 24/7 全天候指导，无论昼夜",
+"我们的引擎",
+"开创性的研究。<em>为每一家企业打造。</em>",
+"我们的扫描引擎源自创始人的学位论文。它在整个互联网中搜寻与您组织相关的一切，不放过任何遗漏，并预测攻击者真正会利用哪些弱点。",
+"的 EPSS 准确度。EPSS 是预测漏洞利用的行业基准，而我们无需其专有数据。",
+"家庭农场",
+"街角小店",
+"餐厅",
+"大型企业",
+"从街角小店到大型企业，同一个引擎，同样的用心。"
 ],
 "ja": [
 "CyberNet ホーム",
@@ -3239,6 +3320,15 @@ window.I18N={
 "大規模な侵害が実際にどう起きたのか、そして貴社のような組織にとって何を意味するのか。",
 "Instagram で毎日新しい情報を発信中",
 "専任アナリストが1日8時間対応",
-"アナリストチームによる24時間365日のサポート、昼夜を問わず"
+"アナリストチームによる24時間365日のサポート、昼夜を問わず",
+"私たちのエンジン",
+"画期的な研究。<em>あらゆるビジネスのために。</em>",
+"私たちのスキャンエンジンは、創業者の学位論文から生まれました。組織につながるあらゆるものをインターネット上で探し出し、見逃しを防ぎ、攻撃者が実際に悪用する弱点を予測します。",
+"EPSS（エクスプロイト予測の業界標準）と同等の精度を、その独自データなしで実現。",
+"家族経営の農場",
+"街角の商店",
+"レストラン",
+"大企業",
+"街角の商店から大企業まで、同じエンジンと同じ心配りで。"
 ]
 };

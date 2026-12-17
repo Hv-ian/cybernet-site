@@ -1024,6 +1024,29 @@ body:not(.pg-blog) #posts .post .np-fig figcaption,body:not(.pg-blog) #posts .po
 .ai-tools{list-style:none;display:flex;flex-wrap:wrap;gap:10px;margin:2px 0 18px;padding:0}
 .ai-tools li{display:inline-flex;align-items:center;gap:8px;padding:7px 14px 7px 11px;border:1px solid #ecdcb426;border-radius:999px;color:#ecdcb4;font-size:14px;letter-spacing:.01em;background:#ffffff05}
 .ai-tools svg{width:18px;height:18px;flex:none}
+
+/* engine: research story, small to big businesses under one scan */
+.engine{margin-top:22px;padding:clamp(26px,4vw,52px);border-radius:8px;background:radial-gradient(120% 140% at 85% 0%,#2a1a1d 0%,#121518 55%,#0e1114 100%);border:1px solid #ecdcb41f;color:#f1ebe0;overflow:hidden}
+.eg-top{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(20px,4vw,60px);align-items:end}
+.engine .ck{margin:0 0 10px;color:var(--gold);font-size:12.5px;letter-spacing:.16em;text-transform:uppercase}
+.engine h3{font:300 clamp(28px,3.6vw,48px)/1.05 "Manrope",sans-serif;letter-spacing:-.025em;margin:0 0 14px;color:#f5f1ea}
+.engine h3 em{font-style:normal;font-weight:600;color:var(--gold2)}
+.eg-copy>p:last-child{margin:0;color:#c9c3b8;font-size:16.5px;line-height:1.6;max-width:56ch}
+.eg-stat{border-left:1px solid #ecdcb433;padding-left:clamp(16px,2vw,28px)}
+.eg-stat b{display:block;font:200 clamp(64px,8vw,112px)/.9 "Manrope",sans-serif;letter-spacing:-.05em;background:linear-gradient(180deg,#f3e6c4,#b8925a);-webkit-background-clip:text;background-clip:text;color:transparent}
+.eg-stat span{display:block;margin-top:10px;color:#bdb6aa;font-size:14.5px;line-height:1.5;max-width:30ch}
+.eg-scene{position:relative;margin-top:clamp(28px,4vw,48px);padding:34px 0 6px;--T:7s}
+.eg-net{position:absolute;left:6%;right:6%;top:0;height:46px;border:1px dashed #ecdcb440;border-bottom:0;border-radius:50% 50% 0 0/100% 100% 0 0}
+.eg-row{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(10px,2vw,28px);position:relative;z-index:1;--n:4}
+.eg-b{text-align:center;color:#8c8578}
+.eg-art{position:relative;color:#5f5a52;transition:color 1.2s ease}.eg-b.lit .eg-art{color:#d9c49a;transition:color .25s ease}.eg-b.lit .eg-b-p,.eg-b.lit p{color:#e9e1d2}
+.eg-art>svg:first-child{width:100%;max-width:200px;height:auto;display:block;margin:0 auto}
+.eg-ok{position:absolute;top:2%;right:12%;width:26px;height:26px;fill:#d2b47e22;stroke:var(--gold);stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round;opacity:0;scale:.6;transition:opacity .6s ease,scale .6s ease}.eg-b.lit .eg-ok{opacity:1;scale:1;transition:opacity .25s ease,scale .45s cubic-bezier(.2,1.6,.4,1)}
+.eg-b p{margin:12px 0 0;font-size:14px;letter-spacing:.04em;color:#8c8578;transition:color .8s ease}
+.eg-beam{position:absolute;top:0;bottom:30px;left:0;width:2px;z-index:2;background:linear-gradient(180deg,#0000,var(--gold2) 30%,var(--gold) 70%,#0000);box-shadow:0 0 18px 2px #d2b47e40;opacity:0;transition:opacity .4s ease}.eg-beam.on{opacity:1}
+.engine .eg-foot{margin:22px auto 0;max-width:none;text-align:center;color:#9d968a;font-size:15px}
+@media(max-width:760px){.eg-top{grid-template-columns:minmax(0,1fr)}.eg-stat{border-left:0;border-top:1px solid #ecdcb433;padding:18px 0 0}.eg-row{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:26px;--n:2}.eg-net{display:none}}
+@media(prefers-reduced-motion:reduce){.eg-art{color:#d9c49a}.eg-ok{opacity:1;scale:1}.eg-beam{display:none}}
 </style>
 </head>
 <body>
@@ -1088,12 +1111,21 @@ body:not(.pg-blog) #posts .post .np-fig figcaption,body:not(.pg-blog) #posts .po
     <h2>Coverage, prioritised by <em>risk</em></h2>
     <p class="lede">Exploitable vulnerabilities are the most direct route into your environment, so they come first. Dark web monitoring and threat feeds add context on who is targeting organisations like yours, and how.</p>
     <div class="fgrid" id="fgrid"></div>
-    <div class="verify">
-      <figure class="analyst"><img src="images/analyst-review.svg" alt="An analyst at a laptop working through a checklist of findings" width="960" height="648"></figure>
-      <div>
-        <h3>Every finding is reviewed by an analyst</h3>
-        <p>Our analysts assess each finding against your infrastructure and make the final call on what is reported. You receive considered intelligence, not a stream of automated alerts.</p>
+    <div class="engine" id="engine">
+      <div class="eg-top">
+        <div class="eg-copy">
+          <p class="ck">Our engine</p>
+          <h3>Ground-breaking research. <em>Built for every business.</em></h3>
+          <p>Our scanning engine began as our founder's thesis. It searches the internet for everything connected to your organisation, so nothing escapes, and predicts which weaknesses attackers will actually use.</p>
+        </div>
+        <div class="eg-stat"><b>90%</b><span>as accurate as EPSS, the industry benchmark for predicting exploits, without its proprietary data.</span></div>
       </div>
+      <div class="eg-scene" aria-label="A family farm, a corner shop, a restaurant and a corporation, all protected by the same engine">
+        <div class="eg-net" aria-hidden="true"></div>
+        <div class="eg-beam" aria-hidden="true"></div>
+        <ul class="eg-row"><li class="eg-b"><div class="eg-art"><svg viewBox="0 0 160 130" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 118H154"/><path d="M14 118V72l20-20 26-8 26 8 20 20v46"/><path d="M14 72h92"/><path d="M46 118V88h28v30M46 88l28 30M74 88l-28 30"/><rect x="52" y="58" width="16" height="12" rx="1"/><path d="M118 118V58a12 12 0 0 1 24 0v60"/><path d="M118 74h24M118 92h24"/><path d="M6 126h40M60 126h50M122 126h32" opacity=".45"/></svg><svg class="eg-ok" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.4 9.4-8 11-4.6-1.6-8-6-8-11V5z"/><path d="M8.5 12l2.5 2.5 4.5-5" fill="none"/></svg></div><p>Family farm</p></li><li class="eg-b"><div class="eg-art"><svg viewBox="0 0 160 130" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 118H154"/><path d="M24 118V54h112v64"/><path d="M18 54l8-20h108l8 20"/><path d="M18 54c0 7 12 7 12 0 0 7 13 7 13 0 0 7 12 7 12 0 0 7 13 7 13 0 0 7 12 7 12 0 0 7 13 7 13 0 0 7 12 7 12 0 0 7 13 7 13 0 0 7 12 7 12 0"/><path d="M42 34l-4 20M66 34l-2 20M94 34l2 20M118 34l4 20" opacity=".5"/><rect x="34" y="72" width="50" height="30" rx="2"/><path d="M34 87h50M50 72v30M66 72v30" opacity=".55"/><path d="M98 118V72h26v46"/><circle cx="118" cy="96" r="1.6" fill="currentColor"/></svg><svg class="eg-ok" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.4 9.4-8 11-4.6-1.6-8-6-8-11V5z"/><path d="M8.5 12l2.5 2.5 4.5-5" fill="none"/></svg></div><p>Corner shop</p></li><li class="eg-b"><div class="eg-art"><svg viewBox="0 0 160 130" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 118H154"/><path d="M20 118V52h80v66"/><path d="M14 52h92l-6-14H20z"/><path d="M84 38V22h10v16"/><path d="M89 16c-4-4 4-6 0-10" opacity=".55"/><path d="M30 88h30"/><path d="M33 88a12 12 0 0 1 24 0"/><path d="M45 74v2"/><path d="M68 118V68h22v50"/><path d="M118 118V84M110 118h16"/><path d="M106 84h24M118 84V56M104 66c4-14 24-14 28 0z"/><path d="M30 100h30" opacity=".5"/></svg><svg class="eg-ok" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.4 9.4-8 11-4.6-1.6-8-6-8-11V5z"/><path d="M8.5 12l2.5 2.5 4.5-5" fill="none"/></svg></div><p>Restaurant</p></li><li class="eg-b"><div class="eg-art"><svg viewBox="0 0 160 130" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 118H154"/><path d="M48 118V20h48v98"/><path d="M72 20V6"/><path d="M96 118V48h34v70"/><path d="M26 118V64h22"/><path d="M58 32h8M78 32h8M58 46h8M78 46h8M58 60h8M78 60h8M58 74h8M78 74h8M58 88h8M78 88h8" opacity=".6"/><path d="M106 60h14M106 74h14M106 88h14M34 76h8M34 90h8" opacity=".6"/><path d="M64 118v-14h16v14"/></svg><svg class="eg-ok" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.4 9.4-8 11-4.6-1.6-8-6-8-11V5z"/><path d="M8.5 12l2.5 2.5 4.5-5" fill="none"/></svg></div><p>Corporation</p></li></ul>
+      </div>
+      <p class="eg-foot">From the corner shop to the corporation, the same engine and the same care.</p>
     </div>
   </div>
 </section>
@@ -1353,7 +1385,7 @@ app.get("/api/users/:id", async (req, res) =&gt; {
   <div class="row"><button class="btn hot sm" type="button" id="callow">Allow</button><button class="btn line sm" type="button" id="cdeny">Decline</button></div>
 </div>
 
-<footer><div class="wrap"><span>CyberNet · Analyst-led threat intelligence for mid-sized technology companies</span><span>© 2026 CyberNet · Analyst illustration by unDraw</span></div></footer>
+<footer><div class="wrap"><span>CyberNet · Analyst-led threat intelligence for mid-sized technology companies</span><span>© 2026 CyberNet</span></div></footer>
 
 <script>
 /* ==========================================================
@@ -2289,6 +2321,16 @@ for(const e of[l.a,l.b]){const q=pr(e,R);if(q[2]>0&&u<1.2){x.fillStyle=`rgba(${l
 const loop=t=>{const dt=Math.min(50,t-(t0||t));t0=t;draw(dt);raf=requestAnimationFrame(loop)};
 const sync=()=>{const run=mq.matches&&box.classList.contains('on');if(run&&!raf){size();if(RM){draw(0);for(let i=0;i<5;i++){add();L[L.length-1].t=L[L.length-1].d*.9}draw(0)}else{t0=0;raf=requestAnimationFrame(loop)}}else if(!run&&raf){cancelAnimationFrame(raf);raf=0}};
 new MutationObserver(sync).observe(box,{attributes:true,attributeFilter:['class']});mq.addEventListener('change',sync);addEventListener('resize',()=>{if(raf)size()});sync()})();
+</script>
+<script>
+/* engine scene: one beam sweeps across every business and each one lights up as it is scanned */
+(()=>{const sc=document.querySelector('.eg-scene');if(!sc)return;const beam=sc.querySelector('.eg-beam'),bs=[...sc.querySelectorAll('.eg-b')];
+if(matchMedia('(prefers-reduced-motion: reduce)').matches){bs.forEach(b=>b.classList.add('lit'));return}
+const T=7000;let raf=0,t0=0;
+const tick=t=>{if(!t0)t0=t;const ph=((t-t0)%T)/T,W=sc.clientWidth,r=sc.getBoundingClientRect();
+const f=Math.min(1,ph/.62),x=f*W;beam.style.transform=`translateX(${x}px)`;beam.classList.toggle('on',ph>.01&&ph<.62);
+bs.forEach(b=>{const q=b.getBoundingClientRect(),cx=q.left-r.left+q.width/2;b.classList.toggle('lit',x>=cx&&ph<.9)});raf=requestAnimationFrame(tick)};
+new IntersectionObserver(es=>{for(const e of es){if(e.isIntersecting&&!raf){t0=0;raf=requestAnimationFrame(tick)}else if(!e.isIntersecting&&raf){cancelAnimationFrame(raf);raf=0}}}).observe(sc)})();
 </script>
 </body>
 </html>
