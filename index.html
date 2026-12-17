@@ -966,6 +966,11 @@ h1 em,h2 em{color:var(--gold2)}
 #vrep .vf .fx{margin-top:4px;color:var(--mute);font-size:14px}
 #vrep .vf .fx strong{color:var(--ink);font-weight:600}
 @media(max-width:560px){#vrep .vf,#vrep .vf.ok,#vrep .vf.exp{grid-template-columns:minmax(0,1fr)}#vrep .vf .sev{grid-row:auto;justify-self:start}#vrep .vf b,#vrep .vf p{grid-column:1}}
+/* one clear message: matte paper block, no glow */
+.f2-one{background:#f1ebe0;border:0;border-radius:6px;box-shadow:0 24px 50px -24px #000;padding:clamp(26px,3.4vw,42px) clamp(36px,5.5vw,76px)}
+.f2-one p{color:#1d1916;font-weight:500}
+.f2-svg path{filter:none}
+#f2dot{fill:#e9dcc0;filter:none}
 /* smoother word-by-word lighting in the "why it matters" line: longer, overlapping fades */
 @supports (animation-timeline: view()){@media(prefers-reduced-motion:no-preference){
   .urgent .w{opacity:.14;animation:lit2 ease-in-out both;animation-timeline:--u;animation-range:cover calc(8% + var(--i)*1.9%) cover calc(30% + var(--i)*1.9%);will-change:opacity}
