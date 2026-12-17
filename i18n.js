@@ -309,7 +309,16 @@ window.I18N={
 "Plain words, direct line",
 "No dashboards to decode. A message from someone who knows your setup, and whom you can simply reply to.",
 "Illustrative briefing for a fictional company.",
-"Example briefing from a CyberNet analyst"
+"Example briefing from a CyberNet analyst",
+"Most providers send everything at once.",
+"Your analyst reads it all. You get one message.",
+"One person. <em>Assigned only to your company.</em>",
+"In an emergency",
+"You call one person who already knows your systems. No ticket, no queue.",
+"When you want advice",
+"A new vendor, a strange email, a change to your setup. Ask the person who watches it every day.",
+"Every day",
+"They watch your systems and write to you in plain words the moment something matters."
 ],
 "es": [
 "Inicio de CyberNet",
@@ -609,7 +618,16 @@ window.I18N={
 "Palabras claras, línea directa",
 "Sin paneles que descifrar. Un mensaje de alguien que conoce su configuración y al que puede responder sin más.",
 "Informe ilustrativo para una empresa ficticia.",
-"Ejemplo de informe de un analista de CyberNet"
+"Ejemplo de informe de un analista de CyberNet",
+"La mayoría de los proveedores lo envían todo a la vez.",
+"Su analista lo lee todo. Usted recibe un solo mensaje.",
+"Una persona. <em>Asignada solo a su empresa.</em>",
+"En una emergencia",
+"Llama a una persona que ya conoce sus sistemas. Sin tickets, sin colas.",
+"Cuando quiere consejo",
+"Un proveedor nuevo, un correo extraño, un cambio en su configuración. Pregunte a quien la vigila cada día.",
+"Cada día",
+"Vigila sus sistemas y le escribe con palabras sencillas en cuanto algo importa."
 ],
 "fr": [
 "Accueil CyberNet",
@@ -909,7 +927,16 @@ window.I18N={
 "Des mots simples, une ligne directe",
 "Aucun tableau de bord à déchiffrer. Un message de quelqu'un qui connaît votre environnement, et à qui vous pouvez simplement répondre.",
 "Note illustrative pour une entreprise fictive.",
-"Exemple de note d'un analyste CyberNet"
+"Exemple de note d'un analyste CyberNet",
+"La plupart des prestataires envoient tout à la fois.",
+"Votre analyste lit tout. Vous recevez un seul message.",
+"Une personne. <em>Attribuée à votre seule entreprise.</em>",
+"En cas d'urgence",
+"Vous appelez une personne qui connaît déjà vos systèmes. Pas de ticket, pas de file d'attente.",
+"Quand vous voulez un conseil",
+"Un nouveau fournisseur, un e-mail étrange, un changement dans votre environnement. Demandez à celui qui le surveille chaque jour.",
+"Chaque jour",
+"Il surveille vos systèmes et vous écrit en termes simples dès que quelque chose compte."
 ],
 "de": [
 "CyberNet Startseite",
@@ -1209,7 +1236,16 @@ window.I18N={
 "Klare Worte, direkter Draht",
 "Keine Dashboards zum Entschlüsseln. Eine Nachricht von jemandem, der Ihre Umgebung kennt und dem Sie einfach antworten können.",
 "Beispiel-Briefing für ein fiktives Unternehmen.",
-"Beispiel-Briefing eines CyberNet-Analysten"
+"Beispiel-Briefing eines CyberNet-Analysten",
+"Die meisten Anbieter schicken alles auf einmal.",
+"Ihr Analyst liest alles. Sie bekommen eine Nachricht.",
+"Eine Person. <em>Nur für Ihr Unternehmen zuständig.</em>",
+"Im Notfall",
+"Sie rufen eine Person an, die Ihre Systeme bereits kennt. Kein Ticket, keine Warteschlange.",
+"Wenn Sie Rat brauchen",
+"Ein neuer Dienstleister, eine seltsame E-Mail, eine Änderung an Ihrer Umgebung. Fragen Sie die Person, die sie täglich beobachtet.",
+"Jeden Tag",
+"Er überwacht Ihre Systeme und schreibt Ihnen in klaren Worten, sobald etwas wichtig wird."
 ],
 "pt": [
 "Página inicial da CyberNet",
@@ -1509,7 +1545,16 @@ window.I18N={
 "Palavras simples, linha direta",
 "Sem painéis para decifrar. Uma mensagem de alguém que conhece o seu ambiente e a quem pode simplesmente responder.",
 "Relatório ilustrativo para uma empresa fictícia.",
-"Exemplo de relatório de um analista CyberNet"
+"Exemplo de relatório de um analista CyberNet",
+"A maioria dos fornecedores envia tudo de uma vez.",
+"O seu analista lê tudo. Você recebe uma só mensagem.",
+"Uma pessoa. <em>Atribuída apenas à sua empresa.</em>",
+"Numa emergência",
+"Liga a uma pessoa que já conhece os seus sistemas. Sem pedidos de suporte, sem filas.",
+"Quando quer um conselho",
+"Um novo fornecedor, um e-mail estranho, uma mudança no seu ambiente. Pergunte a quem o vigia todos os dias.",
+"Todos os dias",
+"Vigia os seus sistemas e escreve-lhe em palavras simples assim que algo importa."
 ],
 "it": [
 "Home di CyberNet",
@@ -1809,7 +1854,16 @@ window.I18N={
 "Parole semplici, linea diretta",
 "Nessuna dashboard da decifrare. Un messaggio da qualcuno che conosce il vostro ambiente e a cui potete semplicemente rispondere.",
 "Briefing illustrativo per un'azienda fittizia.",
-"Esempio di briefing di un analista CyberNet"
+"Esempio di briefing di un analista CyberNet",
+"La maggior parte dei fornitori invia tutto insieme.",
+"Il vostro analista legge tutto. Voi ricevete un solo messaggio.",
+"Una persona. <em>Assegnata solo alla vostra azienda.</em>",
+"In caso di emergenza",
+"Chiamate una persona che conosce già i vostri sistemi. Nessun ticket, nessuna coda.",
+"Quando vi serve un consiglio",
+"Un nuovo fornitore, un'email strana, una modifica al vostro ambiente. Chiedete a chi lo sorveglia ogni giorno.",
+"Ogni giorno",
+"Sorveglia i vostri sistemi e vi scrive con parole semplici appena qualcosa conta."
 ],
 "nl": [
 "CyberNet home",
@@ -2109,7 +2163,16 @@ window.I18N={
 "Gewone taal, directe lijn",
 "Geen dashboards om te ontcijferen. Een bericht van iemand die uw omgeving kent en aan wie u gewoon kunt antwoorden.",
 "Voorbeeldbriefing voor een fictief bedrijf.",
-"Voorbeeldbriefing van een CyberNet-analist"
+"Voorbeeldbriefing van een CyberNet-analist",
+"De meeste aanbieders sturen alles tegelijk.",
+"Uw analist leest alles. U krijgt één bericht.",
+"Eén persoon. <em>Alleen aan uw bedrijf toegewezen.</em>",
+"Bij een noodgeval",
+"U belt één persoon die uw systemen al kent. Geen ticket, geen wachtrij.",
+"Als u advies wilt",
+"Een nieuwe leverancier, een vreemde e-mail, een wijziging in uw omgeving. Vraag het aan wie er elke dag op let.",
+"Elke dag",
+"Hij bewaakt uw systemen en schrijft u in gewone taal zodra er iets belangrijk is."
 ],
 "ar": [
 "الصفحة الرئيسية لـ CyberNet",
@@ -2409,7 +2472,16 @@ window.I18N={
 "كلمات بسيطة وخط مباشر",
 "لا لوحات معقدة تحتاج إلى فك رموزها. رسالة من شخص يعرف بيئتك، ويمكنك الرد عليه ببساطة.",
 "موجز توضيحي لشركة خيالية.",
-"مثال على موجز من محلّل CyberNet"
+"مثال على موجز من محلّل CyberNet",
+"معظم الشركات ترسل كل شيء دفعة واحدة.",
+"محلّلك يقرأ كل شيء. وأنت تتلقى رسالة واحدة.",
+"شخص واحد. <em>مخصّص لشركتك وحدها.</em>",
+"في حالات الطوارئ",
+"تتصل بشخص واحد يعرف أنظمتك مسبقًا. بلا تذاكر ولا انتظار.",
+"عندما تحتاج إلى مشورة",
+"مورّد جديد، أو بريد إلكتروني غريب، أو تغيير في بيئتك. اسأل من يراقبها كل يوم.",
+"كل يوم",
+"يراقب أنظمتك ويكتب إليك بكلمات بسيطة فور حدوث ما يستحق الاهتمام."
 ],
 "zh": [
 "CyberNet 首页",
@@ -2709,7 +2781,16 @@ window.I18N={
 "通俗语言，直接联系",
 "无需解读复杂的仪表盘。一条来自熟悉您环境的人的消息，您直接回复即可。",
 "以虚构公司为例的示意简报。",
-"CyberNet 分析师简报示例"
+"CyberNet 分析师简报示例",
+"大多数服务商一次性把所有东西都发给您。",
+"您的分析师读完所有内容，您只收到一条消息。",
+"一个人，<em>只为贵公司负责。</em>",
+"遇到紧急情况时",
+"您只需联系一位早已熟悉您系统的人。无需工单，无需排队。",
+"需要建议时",
+"新供应商、可疑邮件、系统配置变更，直接问每天守护它的那个人。",
+"每一天",
+"他持续监控您的系统，一旦有重要情况，就用通俗的语言写信告诉您。"
 ],
 "ja": [
 "CyberNet ホーム",
@@ -3009,6 +3090,15 @@ window.I18N={
 "平易な言葉と直通の窓口",
 "読み解くべきダッシュボードはありません。御社の環境を知る担当者からのメッセージに、そのまま返信できます。",
 "架空の企業を例にしたブリーフィングです。",
-"CyberNet アナリストによるブリーフィングの例"
+"CyberNet アナリストによるブリーフィングの例",
+"多くの事業者は、すべてを一度に送ってきます。",
+"アナリストがすべてに目を通し、お客様に届くのは一通のメッセージだけです。",
+"担当は一人。<em>御社だけを受け持ちます。</em>",
+"緊急時には",
+"御社のシステムを熟知した一人に直接連絡できます。チケットも順番待ちもありません。",
+"相談したいときは",
+"新しい取引先、不審なメール、構成の変更。毎日見守っている担当者に聞いてください。",
+"毎日",
+"システムを見守り、重要なことがあればすぐに平易な言葉でご連絡します。"
 ]
 };
