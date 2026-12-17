@@ -1104,6 +1104,13 @@ nav .logo:hover .net-roots .nr-l path{animation:nrgrow 1.2s cubic-bezier(.3,.6,.
 .cm-lead{flex:none;margin:0;padding:0 26px 0 max(5vw,20px);font:600 12px "Manrope",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);white-space:nowrap;position:relative;z-index:1}
 .cm-view{flex:1;min-width:0;overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent,#000 40px,#000 calc(100% - 40px),transparent);mask:linear-gradient(90deg,transparent,#000 40px,#000 calc(100% - 40px),transparent)}
 @media(max-width:700px){.cmarq#creds{flex-direction:column;align-items:stretch;gap:8px}.cm-lead{padding:4px 0 0;text-align:center;font-size:11px}}
+
+/* the golden circle spins and the star is born from it */
+#f2ring{opacity:0}
+#f2ring circle{fill:none;stroke:var(--gold);transform-box:fill-box;transform-origin:center}
+#f2ring .ra{stroke-width:1.6;stroke-dasharray:3 7;animation:f2spin 3.2s linear infinite}
+#f2ring .rb{stroke-width:1;stroke-dasharray:46 22;opacity:.6;animation:f2spin 2.2s linear infinite reverse}
+@keyframes f2spin{to{rotate:360deg}}
 </style>
 </head>
 <body>
@@ -1196,7 +1203,7 @@ nav .logo:hover .net-roots .nr-l path{animation:nrgrow 1.2s cubic-bezier(.3,.6,.
 <section class="focus2" id="analyst" aria-labelledby="focus-h">
   <div class="f2" id="f2">
     <div class="f2-stage" id="f2stage">
-      <svg class="f2-svg" id="f2svg" aria-hidden="true"><path id="f2a"/><path id="f2b"/><circle id="f2dot" r="4.5"/></svg>
+      <svg class="f2-svg" id="f2svg" aria-hidden="true"><path id="f2a"/><path id="f2b"/><g id="f2ring"><circle class="ra" r="10"/><circle class="rb" r="10"/></g><circle id="f2dot" r="4.5"/></svg>
       <div class="f2-head">
         <h2 id="focus-h">We take care of our customers <em>uniquely</em></h2>
         <div class="f2-caps"><p class="f2-cap on" id="f2c1"><i></i>Most providers send unclear alerts at once.</p><p class="f2-cap" id="f2c2"><i></i>Your analyst reads it all. You get one message.</p></div>
@@ -2285,7 +2292,7 @@ requestAnimationFrame(loop)})();
 <script>
 /* one focus: a pile of jargon -> a line -> one message -> a path down to your analyst */
 (()=>{
-  const f2=document.getElementById('f2'),stage=document.getElementById('f2stage'),boxes=document.getElementById('f2boxes'),pile=document.getElementById('f2pile'),msg=document.getElementById('f2msg'),svg=document.getElementById('f2svg'),pa=document.getElementById('f2a'),pb=document.getElementById('f2b'),dot=document.getElementById('f2dot'),cnt=document.getElementById('ncount'),c1=document.getElementById('f2c1'),c2=document.getElementById('f2c2'),path=document.getElementById('f2path'),fill=document.getElementById('f2fill');
+  const f2=document.getElementById('f2'),stage=document.getElementById('f2stage'),boxes=document.getElementById('f2boxes'),pile=document.getElementById('f2pile'),msg=document.getElementById('f2msg'),svg=document.getElementById('f2svg'),pa=document.getElementById('f2a'),pb=document.getElementById('f2b'),dot=document.getElementById('f2dot'),ring=document.getElementById('f2ring'),cnt=document.getElementById('ncount'),c1=document.getElementById('f2c1'),c2=document.getElementById('f2c2'),path=document.getElementById('f2path'),fill=document.getElementById('f2fill');
   if(!f2)return;
   const J=['DMARC p=none','SPF softfail ~all','DKIM selector rotation','DNS spoofing risk','DNSSEC not enabled','CVSS 7.5 (AV:N/AC:H)','TLS 1.0 cipher suites','HSTS preload missing','CAA record absent','Open port 8443/tcp','IOC hash match','SIEM rule 4471 fired','BGP route anomaly','X-Frame-Options missing','MITRE ATT&CK T1566','Subdomain takeover risk','SMB signing disabled','CSP unsafe-inline','MTA-STS not configured','Weak Diffie-Hellman','EPSS 0.12','Wildcard certificate','Server banner disclosure','Cookie without Secure flag','SSH weak MAC','Typosquat domain seen','Reverse DNS mismatch','CORS wildcard origin','Expired DKIM key','NTP amplification'];
   const ROWS=[4,4,4,4,3,3,3,2,2,1];
@@ -2301,7 +2308,7 @@ requestAnimationFrame(loop)})();
       base[k]={x:Math.max(-bw*.15,Math.min(pw-bw*.85,cx-bw/2)),y:cy-bh/2,r:(rnd()-.5)*10,w:bw,h:bh}}});
     const sx=stage.offsetWidth,sy=stage.offsetHeight,P={x:pile.offsetLeft,y:pile.offsetTop,w:pw,h:ph},M={x:msg.offsetLeft,y:msg.offsetTop,w:msg.offsetWidth,h:msg.offsetHeight};
     svg.setAttribute('viewBox',`0 0 ${sx} ${sy}`);
-    L={mob,sx:P.x+pw/2,sy:P.y+ph/2,ex:P.x+pw/2,ey:P.y+ph/2};pa.setAttribute('d','');
+    L={mob,mw:M.w,sx:P.x+pw/2,sy:P.y+ph/2,ex:P.x+pw/2,ey:P.y+ph/2};pa.setAttribute('d','');
     {const b0={x:M.x+M.w/2,y:M.y+M.h};pb.setAttribute('d',`M${b0.x} ${b0.y} L${sx/2} ${sy}`)}
     L.pa=pa.getTotalLength?pa.getTotalLength()||0:0;L.pb=pb.getTotalLength?pb.getTotalLength()||0:0;L.P=P;
     for(const p of [pa,pb]){const l=p.getTotalLength();p.style.strokeDasharray=l+' '+(l+1)}
@@ -2315,9 +2322,12 @@ requestAnimationFrame(loop)})();
       const x=o.x+(tx-o.w/2-o.x)*e,y=o.y+(ty-o.h/2-o.y)*e;b.style.transform=`translate(${x.toFixed(1)}px,${y.toFixed(1)}px) rotate(${(o.r*(1-e)).toFixed(2)}deg) scale(${(1-.85*e).toFixed(3)})`;b.style.opacity=(1-cl((e-.6)/.4)).toFixed(3)});
     document.querySelector('.f2-count').style.opacity=1-cl((p-.14)/.1);
     const a=ease(cl((p-.3)/.22));pa.style.strokeDashoffset=L.pa*(1-a);pa.style.opacity=L.mob?0:1;
-    const showDot=p>.14&&p<.56;dot.style.opacity=showDot?1:0;
-    if(showDot){let pt;pt={x:L.sx,y:L.sy};dot.setAttribute('cx',pt.x);dot.setAttribute('cy',pt.y);dot.setAttribute('r',(4.5+cl((p-.3)/.2)*8).toFixed(1))}
-    const m=ease(cl((p-.5)/.12));msg.style.opacity=m;msg.style.transform=`scale(${(.15+.85*m).toFixed(3)})`;msg.classList.toggle('on',p>.56);
+    const birth=ease(cl((p-.47)/.15)),grow=ease(cl((p-.26)/.2));
+    const showDot=p>.14&&p<.62;dot.style.opacity=showDot?(1-birth).toFixed(3):0;
+    if(showDot){dot.setAttribute('cx',L.sx);dot.setAttribute('cy',L.sy);dot.setAttribute('r',(4.5+grow*5).toFixed(1))}
+    const rr=12+grow*L.mw*.16+birth*L.mw*.32;ring.style.opacity=(cl((p-.26)/.08)*(1-birth)).toFixed(3);
+    ring.querySelectorAll('circle').forEach((c,k)=>{c.setAttribute('cx',L.sx);c.setAttribute('cy',L.sy);c.setAttribute('r',(rr*(k?1.22:1)).toFixed(1))});
+    const m=birth;msg.style.opacity=m;msg.style.transform=`scale(${(.04+.96*m).toFixed(3)}) rotate(${((1-m)*-144).toFixed(1)}deg)`;msg.classList.toggle('on',p>.6);
     c1.classList.toggle('on',p<.42);c2.classList.toggle('on',p>=.42);
     const bb=ease(cl((p-.74)/.24));pb.style.strokeDashoffset=L.pb*(1-bb);
     fill.parentNode.style.setProperty('--q',q.toFixed(4));
