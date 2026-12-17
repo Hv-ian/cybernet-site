@@ -348,7 +348,8 @@ window.I18N={
 "Cloud, offices and thousands of accounts",
 "One engine, <em>tailored to every business</em>",
 "Groundbreaking",
-"threat intelligence software"
+"threat intelligence software",
+"Our analysts are certified in"
 ],
 "es": [
 "Inicio de CyberNet",
@@ -687,7 +688,8 @@ window.I18N={
 "Nube, oficinas y miles de cuentas",
 "Un solo motor, <em>adaptado a cada empresa</em>",
 "Pionero",
-"software de inteligencia de amenazas"
+"software de inteligencia de amenazas",
+"Nuestros analistas están certificados en"
 ],
 "fr": [
 "Accueil CyberNet",
@@ -1026,7 +1028,8 @@ window.I18N={
 "Cloud, bureaux et des milliers de comptes",
 "Un seul moteur, <em>adapté à chaque entreprise</em>",
 "Novateur",
-"logiciel de renseignement sur les menaces"
+"logiciel de renseignement sur les menaces",
+"Nos analystes sont certifiés en"
 ],
 "de": [
 "CyberNet Startseite",
@@ -1365,7 +1368,8 @@ window.I18N={
 "Cloud, Büros und Tausende Konten",
 "Eine Engine, <em>auf jedes Unternehmen zugeschnitten</em>",
 "Bahnbrechende",
-"Threat-Intelligence-Software"
+"Threat-Intelligence-Software",
+"Unsere Analysten sind zertifiziert in"
 ],
 "pt": [
 "Página inicial da CyberNet",
@@ -1704,7 +1708,8 @@ window.I18N={
 "Nuvem, escritórios e milhares de contas",
 "Um só motor, <em>adaptado a cada negócio</em>",
 "Inovador",
-"software de inteligência de ameaças"
+"software de inteligência de ameaças",
+"Os nossos analistas são certificados em"
 ],
 "it": [
 "Home di CyberNet",
@@ -2043,7 +2048,8 @@ window.I18N={
 "Cloud, uffici e migliaia di account",
 "Un solo motore, <em>su misura per ogni azienda</em>",
 "Innovativo",
-"software di threat intelligence"
+"software di threat intelligence",
+"I nostri analisti sono certificati in"
 ],
 "nl": [
 "CyberNet home",
@@ -2382,7 +2388,8 @@ window.I18N={
 "Cloud, kantoren en duizenden accounts",
 "Eén engine, <em>afgestemd op elk bedrijf</em>",
 "Baanbrekende",
-"threat-intelligence-software"
+"threat-intelligence-software",
+"Onze analisten zijn gecertificeerd in"
 ],
 "ar": [
 "الصفحة الرئيسية لـ CyberNet",
@@ -2721,7 +2728,8 @@ window.I18N={
 "السحابة والمكاتب وآلاف الحسابات",
 "محرك واحد، <em>مصمَّم خصيصًا لكل نشاط</em>",
 "رائد",
-"برنامج لاستخبارات التهديدات"
+"برنامج لاستخبارات التهديدات",
+"محللونا حاصلون على شهادات في"
 ],
 "zh": [
 "CyberNet 首页",
@@ -3060,7 +3068,8 @@ window.I18N={
 "云端、办公室和成千上万的账户",
 "同一个引擎，<em>为每家企业量身定制</em>",
 "开创性",
-"威胁情报软件"
+"威胁情报软件",
+"我们的分析师持有以下认证"
 ],
 "ja": [
 "CyberNet ホーム",
@@ -3399,6 +3408,7 @@ window.I18N={
 "クラウド、オフィス、数千のアカウント",
 "ひとつのエンジンを、<em>一社一社に合わせて</em>",
 "画期的な",
-"脅威インテリジェンス・ソフトウェア"
+"脅威インテリジェンス・ソフトウェア",
+"当社アナリストの保有資格"
 ]
 };

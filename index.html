@@ -1098,6 +1098,12 @@ nav .logo:hover .net-roots .nr-l path{animation:nrgrow 1.2s cubic-bezier(.3,.6,.
 .eg-tr{stroke:var(--gold);stroke-width:1.6}
 .eg-tip{fill:#f3e6c4;transition:opacity .3s}
 .eg-scene{padding-top:58px}
+
+/* certifications: say who holds them */
+.cmarq#creds{display:flex;align-items:center;overflow:hidden}
+.cm-lead{flex:none;margin:0;padding:0 26px 0 max(5vw,20px);font:600 12px "Manrope",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);white-space:nowrap;position:relative;z-index:1}
+.cm-view{flex:1;min-width:0;overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent,#000 40px,#000 calc(100% - 40px),transparent);mask:linear-gradient(90deg,transparent,#000 40px,#000 calc(100% - 40px),transparent)}
+@media(max-width:700px){.cmarq#creds{flex-direction:column;align-items:stretch;gap:8px}.cm-lead{padding:4px 0 0;text-align:center;font-size:11px}}
 </style>
 </head>
 <body>
@@ -2140,19 +2146,19 @@ const POSTS = [
   })();
 
   /* founder credentials: our own badge artwork (not Cisco's). Add img/url when official Credly badges are recovered. */
-  (function(){const CREDS=[{n:'CCNP',lv:'Professional',i:'Cisco',c:['#d07a38','#8e2c35']},{n:'CCNA',lv:'Associate',i:'Cisco',c:['#c9ccd3','#6d7280']},{n:'CCST',sub:'Cybersecurity',lv:'Technician',i:'Cisco',c:['#b8434d','#4a1218']},{n:'NIST',lv:'Course',i:'',c:['#7d8a9c','#2c3340']},{n:'OSINT',lv:'Course',i:'',c:['#7d8a9c','#2c3340']}];
+  (function(){const CREDS=[{n:'CCNP',lv:'Professional',i:'Cisco',c:['#d07a38','#8e2c35']},{n:'CCNA',lv:'Associate',i:'Cisco',c:['#c9ccd3','#6d7280']},{n:'CCST',sub:'Cybersecurity',lv:'Technician',i:'Cisco',c:['#b8434d','#4a1218']},{n:'NIST',lv:'',i:'',c:['#7d8a9c','#2c3340']},{n:'OSINT',lv:'',i:'',c:['#7d8a9c','#2c3340']}];
     const el=document.getElementById('creds');if(!el)return;if(!CREDS.length){el.remove();return}
     const e=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
     const art=(c,k)=>`<svg viewBox="0 0 120 132" width="58" height="64" aria-hidden="true"><defs><linearGradient id="cg${k}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${c.c[0]}"/><stop offset="1" stop-color="${c.c[1]}"/></linearGradient></defs>
       <path d="M60 4 L112 26 V70 C112 100 88 120 60 128 C32 120 8 100 8 70 V26 Z" fill="url(#cg${k})"/>
       <path d="M60 12 L104 31 V70 C104 95 84 112 60 119 C36 112 16 95 16 70 V31 Z" fill="#0b0b0c"/>
-      <text x="60" y="${c.sub?60:66}" text-anchor="middle" font-family="Manrope,sans-serif" font-weight="700" font-size="${c.n.length>4?22:26}" fill="#f5f5f5">${e(c.n)}</text>
+      <text x="60" y="${c.sub?60:(c.lv?66:72)}" text-anchor="middle" font-family="Manrope,sans-serif" font-weight="700" font-size="${c.n.length>4?22:26}" fill="#f5f5f5">${e(c.n)}</text>
       ${c.sub?`<text x="60" y="76" text-anchor="middle" font-family="Manrope,sans-serif" font-weight="600" font-size="10.5" fill="${c.c[0]}">${e(c.sub.toUpperCase())}</text>`:''}
-      <text x="60" y="${c.sub?92:88}" text-anchor="middle" font-family="Manrope,sans-serif" font-size="9" letter-spacing="1.5" fill="#a8a8ad">${e(c.lv.toUpperCase())}</text>
+      ${c.lv?`<text x="60" y="${c.sub?92:88}" text-anchor="middle" font-family="Manrope,sans-serif" font-size="9" letter-spacing="1.5" fill="#a8a8ad">${e(c.lv.toUpperCase())}</text>`:''}
       <path d="M40 100 H80" stroke="${c.c[0]}" stroke-width="2" stroke-linecap="round"/></svg>`;
     const tile=(c,k,dup)=>{const inner=(c.img?`<img src="${e(c.img)}" alt="" width="46" height="50">`:art(c,k+(dup?'d':'')))+`<span><b>${e(c.n+(c.sub?' '+c.sub:''))}</b>${c.i?`<small>${e(c.i)}</small>`:''}</span>`;return c.url?`<a class="ctile" href="${e(c.url)}" target="_blank" rel="noopener">${inner}</a>`:`<span class="ctile">${inner}</span>`};
     const group=(dup)=>`<div class="cgrp"${dup?' aria-hidden="true"':''}>${CREDS.map((c,k)=>tile(c,k,dup)).join('')}</div>`;
-    el.innerHTML=`<div class="ctrack">${group(0)}${group(1)}${group(1)}${group(1)}</div>`})();
+    el.innerHTML=`<p class="cm-lead">${(window.I18N&&window.I18N[document.documentElement.lang]&&window.I18N[document.documentElement.lang][window.I18N.en.indexOf("Our analysts are certified in")])||"Our analysts are certified in"}</p><div class="cm-view"><div class="ctrack">${group(0)}${group(1)}${group(1)}${group(1)}</div></div>`})();
 </script>
 
 <script>
