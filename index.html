@@ -2100,7 +2100,7 @@ const POSTS = [
      x.strokeStyle=`rgba(150,150,155,${.22+shieldGlow*.3})`;x.lineWidth=1;x.beginPath();x.arc(hx,hy,SR,0,7);x.stroke();
      for(let i=0;i<28;i++){const a0=swA-i*.07;x.strokeStyle=`rgba(0,0,0,${.85*(1-i/28)})`;x.lineWidth=2.6*(1-i/28)+.4;x.beginPath();x.arc(hx,hy,SR+(wide?14:10),a0-.075,a0);x.stroke()}
      for(const f of hits){const k=f.t,an=Math.atan2(f.y-hy,f.x-hx);x.strokeStyle=`rgba(190,190,195,${.6*(1-k)})`;x.lineWidth=2;x.beginPath();x.arc(hx,hy,SR,an-.3-k*.3,an+.3+k*.3);x.stroke()}
-     x.fillStyle='#e3263a';x.beginPath();x.arc(hx,hy,wide?4:3.2,0,7);x.fill()}
+     x.fillStyle='#fff';x.beginPath();x.arc(hx,hy,wide?4:3.2,0,7);x.fill()}
     /* the swallow */
     const OR=SR+(wide?14:10),bx=hx+Math.cos(swA)*OR,by=hy+Math.sin(swA)*OR,sz=wide?32:24,fl=1-.2*Math.abs(Math.sin(performance.now()/90));
     x.save();x.translate(bx,by);x.rotate(swA+Math.PI);x.scale(sz/100*fl,sz/100);x.translate(-50,-52);x.shadowColor='#000';x.shadowBlur=22;x.fillStyle='#050505';x.fill(SW);x.shadowBlur=10;x.fill(SW);x.shadowBlur=0;x.lineWidth=100/sz*1.1;x.strokeStyle='rgba(205,208,214,.55)';x.stroke(SW);x.restore();
