@@ -328,7 +328,7 @@ window.I18N={
 "Subscribe now and get your own analyst.",
 "Subscribe now",
 "The best thing about us? <em>You don't need to know anything about security.</em>",
-"We take care of all of it and keep it simple for you.",
+"We handle everything and keep it simple for you.",
 "How major breaches actually happened, and what they mean for organisations like yours.",
 "A new insight every day on Instagram",
 "Your dedicated analyst, available 8 hours a day",
