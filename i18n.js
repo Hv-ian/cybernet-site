@@ -350,7 +350,8 @@ window.I18N={
 "Groundbreaking",
 "threat intelligence software",
 "Our analysts are certified in",
-"<b>Are you a developer with no time for security?</b> Get your website reviewed for just $500, with a detailed explanation and clear guidance on what to change or add to keep it secure."
+"<b>Are you a developer with no time for security?</b> Get your website reviewed for just $500, with a detailed explanation and clear guidance on what to change or add to keep it secure.",
+"This is only the surface. <em>Our review goes much deeper than what we list here.</em>"
 ],
 "es": [
 "Inicio de CyberNet",
@@ -691,7 +692,8 @@ window.I18N={
 "Pionero",
 "software de inteligencia de amenazas",
 "Nuestros analistas están certificados en",
-"<b>¿Es desarrollador y no tiene tiempo para la seguridad?</b> Haga revisar su sitio web por solo $500, con una explicación detallada y una guía clara de qué cambiar o añadir para mantenerlo seguro."
+"<b>¿Es desarrollador y no tiene tiempo para la seguridad?</b> Haga revisar su sitio web por solo $500, con una explicación detallada y una guía clara de qué cambiar o añadir para mantenerlo seguro.",
+"Esto es solo la superficie. <em>Nuestra revisión va mucho más allá de lo que mostramos aquí.</em>"
 ],
 "fr": [
 "Accueil CyberNet",
@@ -1032,7 +1034,8 @@ window.I18N={
 "Novateur",
 "logiciel de renseignement sur les menaces",
 "Nos analystes sont certifiés en",
-"<b>Développeur sans temps pour la sécurité ?</b> Faites examiner votre site web pour seulement 500 $, avec une explication détaillée et des conseils clairs sur ce qu’il faut modifier ou ajouter pour le sécuriser."
+"<b>Développeur sans temps pour la sécurité ?</b> Faites examiner votre site web pour seulement 500 $, avec une explication détaillée et des conseils clairs sur ce qu’il faut modifier ou ajouter pour le sécuriser.",
+"Ce n’est que la surface. <em>Notre revue va bien plus loin que ce que nous listons ici.</em>"
 ],
 "de": [
 "CyberNet Startseite",
@@ -1373,7 +1376,8 @@ window.I18N={
 "Bahnbrechende",
 "Threat-Intelligence-Software",
 "Unsere Analysten sind zertifiziert in",
-"<b>Sie sind Entwickler und haben keine Zeit für Sicherheit?</b> Lassen Sie Ihre Website für nur $500 prüfen, mit einer ausführlichen Erklärung und klaren Hinweisen, was Sie ändern oder ergänzen sollten, um sie sicher zu halten."
+"<b>Sie sind Entwickler und haben keine Zeit für Sicherheit?</b> Lassen Sie Ihre Website für nur $500 prüfen, mit einer ausführlichen Erklärung und klaren Hinweisen, was Sie ändern oder ergänzen sollten, um sie sicher zu halten.",
+"Das ist nur die Oberfläche. <em>Unsere Prüfung geht viel tiefer als das, was wir hier aufführen.</em>"
 ],
 "pt": [
 "Página inicial da CyberNet",
@@ -1714,7 +1718,8 @@ window.I18N={
 "Inovador",
 "software de inteligência de ameaças",
 "Os nossos analistas são certificados em",
-"<b>É programador e não tem tempo para a segurança?</b> Mande rever o seu site por apenas $500, com uma explicação detalhada e orientação clara sobre o que mudar ou acrescentar para o manter seguro."
+"<b>É programador e não tem tempo para a segurança?</b> Mande rever o seu site por apenas $500, com uma explicação detalhada e orientação clara sobre o que mudar ou acrescentar para o manter seguro.",
+"Isto é apenas a superfície. <em>A nossa revisão vai muito além do que listamos aqui.</em>"
 ],
 "it": [
 "Home di CyberNet",
@@ -2055,7 +2060,8 @@ window.I18N={
 "Innovativo",
 "software di threat intelligence",
 "I nostri analisti sono certificati in",
-"<b>Sei uno sviluppatore senza tempo per la sicurezza?</b> Fai revisionare il tuo sito web per soli $500, con una spiegazione dettagliata e indicazioni chiare su cosa cambiare o aggiungere per mantenerlo sicuro."
+"<b>Sei uno sviluppatore senza tempo per la sicurezza?</b> Fai revisionare il tuo sito web per soli $500, con una spiegazione dettagliata e indicazioni chiare su cosa cambiare o aggiungere per mantenerlo sicuro.",
+"Questa è solo la superficie. <em>La nostra revisione va molto più a fondo di quanto elenchiamo qui.</em>"
 ],
 "nl": [
 "CyberNet home",
@@ -2396,7 +2402,8 @@ window.I18N={
 "Baanbrekende",
 "threat-intelligence-software",
 "Onze analisten zijn gecertificeerd in",
-"<b>Bent u ontwikkelaar zonder tijd voor beveiliging?</b> Laat uw website reviewen voor slechts $500, met een uitgebreide uitleg en duidelijke aanwijzingen over wat u moet aanpassen of toevoegen om hem veilig te houden."
+"<b>Bent u ontwikkelaar zonder tijd voor beveiliging?</b> Laat uw website reviewen voor slechts $500, met een uitgebreide uitleg en duidelijke aanwijzingen over wat u moet aanpassen of toevoegen om hem veilig te houden.",
+"Dit is slechts de oppervlakte. <em>Onze review gaat veel dieper dan wat we hier noemen.</em>"
 ],
 "ar": [
 "الصفحة الرئيسية لـ CyberNet",
@@ -2737,7 +2744,8 @@ window.I18N={
 "رائد",
 "برنامج لاستخبارات التهديدات",
 "محللونا حاصلون على شهادات في",
-"<b>هل أنت مطوّر لا يملك الوقت للأمن؟</b> احصل على مراجعة لموقعك مقابل 500 دولار فقط، مع شرح مفصّل وإرشادات واضحة حول ما يجب تغييره أو إضافته للحفاظ على أمانه."
+"<b>هل أنت مطوّر لا يملك الوقت للأمن؟</b> احصل على مراجعة لموقعك مقابل 500 دولار فقط، مع شرح مفصّل وإرشادات واضحة حول ما يجب تغييره أو إضافته للحفاظ على أمانه.",
+"هذا مجرد السطح. <em>مراجعتنا تتعمّق أكثر بكثير مما نذكره هنا.</em>"
 ],
 "zh": [
 "CyberNet 首页",
@@ -3078,7 +3086,8 @@ window.I18N={
 "开创性",
 "威胁情报软件",
 "我们的分析师持有以下认证",
-"<b>您是没时间顾及安全的开发者吗？</b>只需 500 美元即可审查您的网站，并附上详细说明和清晰指导，告诉您需要修改或添加什么来保障安全。"
+"<b>您是没时间顾及安全的开发者吗？</b>只需 500 美元即可审查您的网站，并附上详细说明和清晰指导，告诉您需要修改或添加什么来保障安全。",
+"这只是表面。<em>我们的审查远比这里列出的更深入。</em>"
 ],
 "ja": [
 "CyberNet ホーム",
@@ -3419,6 +3428,7 @@ window.I18N={
 "画期的な",
 "脅威インテリジェンス・ソフトウェア",
 "当社アナリストの保有資格",
-"<b>セキュリティに時間を割けない開発者の方へ。</b>わずか500ドルでウェブサイトを診断し、安全を保つために何を変更・追加すべきかを詳しい説明とわかりやすいガイドでお伝えします。"
+"<b>セキュリティに時間を割けない開発者の方へ。</b>わずか500ドルでウェブサイトを診断し、安全を保つために何を変更・追加すべきかを詳しい説明とわかりやすいガイドでお伝えします。",
+"これはほんの表面にすぎません。<em>実際の診断はここに挙げた項目よりはるかに深く踏み込みます。</em>"
 ]
 };
