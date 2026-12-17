@@ -1128,7 +1128,7 @@ body:not(.pg-blog) #blog .am-stamp small{font-size:11.5px}
         <div class="step"><span>Map</span><div><h3>Attack surface discovery</h3><p>We document your external network: connected devices, how they communicate, the languages and frameworks in use, and the version and patch level of each.</p></div></div>
         <div class="step"><span>Watch</span><div><h3>Continuous monitoring</h3><p>Our analysts track newly disclosed vulnerabilities, dark web activity and threat intelligence feeds, supported by automated tooling that runs around the clock.</p></div></div>
         <div class="step human"><span>Verify</span><div><h3>Analyst verification</h3><p>An analyst reviews every finding against your environment and determines whether it is genuinely exploitable in your infrastructure. Nothing is reported without that judgement.</p></div></div>
-        <div class="step"><span>Report</span><div><h3>Reporting and guidance</h3><p>A monthly intelligence report of relevant threats and recommended improvements, with detailed remediation and architecture guidance on the Intelligence and Remediation plan.</p></div></div>
+        <div class="step"><span>Report</span><div><h3>Reporting and guidance</h3><p>A monthly intelligence report of relevant threats and recommended improvements, with detailed remediation and architecture guidance on the Intelligence and Guided Fixes plan.</p></div></div>
       </div>
     </div>
   </div>
@@ -1394,7 +1394,7 @@ app.get("/api/users/:id", async (req, res) =&gt; {
         <label for="plan">Interested in
           <select id="plan" name="plan">
             <option>Intelligence ($750/mo)</option>
-            <option>Intelligence and Remediation ($1,500/mo)</option>
+            <option>Intelligence and Guided Fixes ($1,500/mo)</option>
             <option>AI Application Review ($500)</option>
             <option>Not sure yet</option>
           </select>
@@ -1599,8 +1599,8 @@ const POSTS = [
   {const cs=document.getElementById('clients');if(cs){if(!CLIENTS.length)cs.remove();else document.getElementById('clist').innerHTML=CLIENTS.map(c=>`<a href="${c.url}" target="_blank" rel="noopener">${c.badge?`<img class="cbadge" src="badges/cybernet-badge-${c.badge}.svg" alt="${c.badge==='gold'?'Gold':'Silver'} Protected by CyberNet badge" title="${c.badge==='gold'?'Gold':'Silver'}: Protected by CyberNet" width="52" height="52">`:''}<em>${c.name}<span>${c.tld}</span></em></a>`).join('')}}
   const plans=[
     {n:'Intelligence',p:'$750',per:'per month',badge:'silver',items:['External attack surface mapping','Vulnerability alerts specific to your stack','Dark web monitoring','Threat feed analysis','Analyst verification of every finding','Your dedicated analyst, available 8 hours a day','Monthly report of threats and recommended improvements','Silver "Protected by CyberNet" badge for your website'],cta:'Choose Intelligence',v:'Intelligence'},
-    {n:'Intelligence and Remediation',p:'$1,500',per:'per month',best:1,badge:'gold',items:['Everything in Intelligence','24/7 guidance from your analyst team, day or night','Gold "Protected by CyberNet" badge for your website','Step-by-step remediation guidance','Architecture recommendations matched to your vulnerabilities','Upgrade paths for end-of-life runtimes and frameworks','Identification of incompatible languages or components in your stack'],cta:'Choose Intelligence and Remediation',v:'Intelligence and Remediation'},
-    {n:'AI Application Review',p:'$500',per:'one-time engagement',items:['Analyst review of a website or app built with AI tools','Exposed secrets, authentication gaps and input handling','Dependency and hosting configuration','Scalability and maintainability assessment','Written report with a remediation step for each issue'],cta:'Request a review',v:'AI Application Review'}
+    {n:'Intelligence and Guided Fixes',p:'$1,500',per:'per month',best:1,badge:'gold',items:['Everything in Intelligence','24/7 guidance from your analyst team, day or night','Gold "Protected by CyberNet" badge for your website','Step-by-step guidance to fix each issue','Architecture recommendations matched to your vulnerabilities','Upgrade paths for end-of-life runtimes and frameworks','Identification of incompatible languages or components in your stack'],cta:'Choose Intelligence and Guided Fixes',v:'Intelligence and Guided Fixes'},
+    {n:'AI Application Review',p:'$500',per:'one-time engagement',items:['Analyst review of a website or app built with AI tools','Exposed secrets, authentication gaps and input handling','Dependency and hosting configuration','Scalability and maintainability assessment','Written report with a clear fix for each issue'],cta:'Request a review',v:'AI Application Review'}
   ];
   document.getElementById('plans').innerHTML=plans.map(p=>`<div class="plan peek-me${p.best?' best':''}${p.badge?' has-badge':''}">${p.badge?`<img class="pbadge" src="badges/cybernet-badge-${p.badge}.svg" alt="${p.badge==='gold'?'Gold':'Silver'} Protected by CyberNet badge" width="92" height="92">`:''}${p.best?'<span class="badge">Most complete</span>':''}<h3>${p.n}</h3><div class="price">${p.p}</div><div class="per">${p.per}</div><ul>${p.items.map(i=>`<li>${i}</li>`).join('')}</ul><a class="btn ${p.best?'hot':'line'}" href="#/contact" data-plan="${p.v}">${p.cta}</a></div>`).join('');
 

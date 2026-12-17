@@ -49,7 +49,7 @@ The "Current clients" strip under the top banner comes from the `CLIENTS` list i
 The `badges` folder has the badges to send to clients for their websites:
 
 - `cybernet-badge-silver.svg` and `cybernet-badge-silver-512.png` / `-256.png` for the $750 Intelligence plan.
-- `cybernet-badge-gold.svg` and `cybernet-badge-gold-512.png` / `-256.png` for the $1,500 Intelligence and Remediation plan.
+- `cybernet-badge-gold.svg` and `cybernet-badge-gold-512.png` / `-256.png` for the $1,500 Intelligence and Guided Fixes plan.
 
 They read "Protected by CyberNet · Threat monitoring", not "certified". Upload the `badges` folder with `index.html`, because the pricing cards show the SVGs.
 
