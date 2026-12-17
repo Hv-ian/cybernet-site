@@ -321,7 +321,8 @@ window.I18N={
 "They watch your systems and write to you in plain words the moment something matters.",
 "We take care of our customers <em>uniquely</em>",
 "<i></i>Most providers send unclear alerts at once.",
-"<i></i>Your analyst reads it all. You get one message."
+"<i></i>Your analyst reads it all. You get one message.",
+"One clear message"
 ],
 "es": [
 "Inicio de CyberNet",
@@ -633,7 +634,8 @@ window.I18N={
 "Vigila sus sistemas y le escribe con palabras sencillas en cuanto algo importa.",
 "Cuidamos de nuestros clientes <em>de forma única</em>",
 "<i></i>La mayoría de los proveedores envían alertas confusas de golpe.",
-"<i></i>Su analista lo lee todo. Usted recibe un solo mensaje."
+"<i></i>Su analista lo lee todo. Usted recibe un solo mensaje.",
+"Un mensaje claro"
 ],
 "fr": [
 "Accueil CyberNet",
@@ -945,7 +947,8 @@ window.I18N={
 "Il surveille vos systèmes et vous écrit en termes simples dès que quelque chose compte.",
 "Nous prenons soin de nos clients <em>de façon unique</em>",
 "<i></i>La plupart des prestataires envoient des alertes confuses d'un coup.",
-"<i></i>Votre analyste lit tout. Vous recevez un seul message."
+"<i></i>Votre analyste lit tout. Vous recevez un seul message.",
+"Un message clair"
 ],
 "de": [
 "CyberNet Startseite",
@@ -1257,7 +1260,8 @@ window.I18N={
 "Er überwacht Ihre Systeme und schreibt Ihnen in klaren Worten, sobald etwas wichtig wird.",
 "Wir kümmern uns um unsere Kunden <em>wie kein anderer</em>",
 "<i></i>Die meisten Anbieter schicken unklare Warnungen auf einmal.",
-"<i></i>Ihr Analyst liest alles. Sie bekommen eine Nachricht."
+"<i></i>Ihr Analyst liest alles. Sie bekommen eine Nachricht.",
+"Eine klare Nachricht"
 ],
 "pt": [
 "Página inicial da CyberNet",
@@ -1569,7 +1573,8 @@ window.I18N={
 "Vigia os seus sistemas e escreve-lhe em palavras simples assim que algo importa.",
 "Cuidamos dos nossos clientes <em>de forma única</em>",
 "<i></i>A maioria dos fornecedores envia alertas confusos de uma vez.",
-"<i></i>O seu analista lê tudo. Você recebe uma só mensagem."
+"<i></i>O seu analista lê tudo. Você recebe uma só mensagem.",
+"Uma mensagem clara"
 ],
 "it": [
 "Home di CyberNet",
@@ -1881,7 +1886,8 @@ window.I18N={
 "Sorveglia i vostri sistemi e vi scrive con parole semplici appena qualcosa conta.",
 "Ci prendiamo cura dei nostri clienti <em>in modo unico</em>",
 "<i></i>La maggior parte dei fornitori invia avvisi poco chiari tutti insieme.",
-"<i></i>Il vostro analista legge tutto. Voi ricevete un solo messaggio."
+"<i></i>Il vostro analista legge tutto. Voi ricevete un solo messaggio.",
+"Un messaggio chiaro"
 ],
 "nl": [
 "CyberNet home",
@@ -2193,7 +2199,8 @@ window.I18N={
 "Hij bewaakt uw systemen en schrijft u in gewone taal zodra er iets belangrijk is.",
 "Wij zorgen voor onze klanten <em>als geen ander</em>",
 "<i></i>De meeste aanbieders sturen onduidelijke meldingen tegelijk.",
-"<i></i>Uw analist leest alles. U krijgt één bericht."
+"<i></i>Uw analist leest alles. U krijgt één bericht.",
+"Eén helder bericht"
 ],
 "ar": [
 "الصفحة الرئيسية لـ CyberNet",
@@ -2505,7 +2512,8 @@ window.I18N={
 "يراقب أنظمتك ويكتب إليك بكلمات بسيطة فور حدوث ما يستحق الاهتمام.",
 "نعتني بعملائنا <em>بطريقة فريدة</em>",
 "<i></i>معظم الشركات ترسل تنبيهات غير واضحة دفعة واحدة.",
-"<i></i>محلّلك يقرأ كل شيء. وأنت تتلقى رسالة واحدة."
+"<i></i>محلّلك يقرأ كل شيء. وأنت تتلقى رسالة واحدة.",
+"رسالة واحدة واضحة"
 ],
 "zh": [
 "CyberNet 首页",
@@ -2817,7 +2825,8 @@ window.I18N={
 "他持续监控您的系统，一旦有重要情况，就用通俗的语言写信告诉您。",
 "我们以<em>独一无二</em>的方式照顾每一位客户",
 "<i></i>大多数服务商一次性发来大量含糊不清的告警。",
-"<i></i>您的分析师读完所有内容，您只收到一条消息。"
+"<i></i>您的分析师读完所有内容，您只收到一条消息。",
+"一条清晰的消息"
 ],
 "ja": [
 "CyberNet ホーム",
@@ -3129,6 +3138,7 @@ window.I18N={
 "システムを見守り、重要なことがあればすぐに平易な言葉でご連絡します。",
 "お客様一社一社を<em>特別に</em>お守りします",
 "<i></i>多くの事業者は、わかりにくいアラートを一度に送ってきます。",
-"<i></i>アナリストがすべてに目を通し、お客様に届くのは一通のメッセージだけです。"
+"<i></i>アナリストがすべてに目を通し、お客様に届くのは一通のメッセージだけです。",
+"明快なメッセージを一通"
 ]
 };
