@@ -2083,7 +2083,7 @@ const POSTS = [
     const g=x.createRadialGradient(cx,cy,Math.max(0,R*.2),cx,cy,Math.max(1,R*1.6));g.addColorStop(0,'#a3434d1a');g.addColorStop(1,'#a3434d00');x.fillStyle=g;x.beginPath();x.arc(cx,cy,R*1.6,0,7);x.fill();
     x.strokeStyle='#d2b47e30';x.lineWidth=1;x.beginPath();x.arc(cx,cy,R,0,7);x.stroke();
     for(const p of pts){const [px,py,z]=proj(p,cx,cy,R);if(z<-.05)continue;x.fillStyle=`rgba(210,210,215,${.12+z*.6})`;x.fillRect(px,py,1.6,1.6)}
-    const [hx,hy,hz]=proj(home,cx,cy,R);const front=hz>-.1,SR=wide?34:26;HP={x:hx,y:hy,r:SR,ok:front};
+    const [hx,hy,hz]=proj(home,cx,cy,R);const front=hz>-.1,SR=wide?20:15;HP={x:hx,y:hy,r:SR,ok:front};
     for(const a of arcs){
       let head=a.t;
       if(front){/* stop the trail at the shield edge */let [px,py]=proj(slerp(a.a,home,head),cx,cy,R);let it=0;while(Math.hypot(px-hx,py-hy)<SR&&head>0&&it<40){head-=.01;[px,py]=proj(slerp(a.a,home,head),cx,cy,R);it++}if(it)a.hit=[px,py]}
@@ -2098,12 +2098,13 @@ const POSTS = [
     /* your network: a plain black circle the swallow keeps circling */
     {const dome=x.createRadialGradient(hx,hy,SR*.1,hx,hy,SR);dome.addColorStop(0,'rgba(0,0,0,.55)');dome.addColorStop(1,`rgba(0,0,0,${.75+shieldGlow*.2})`);x.fillStyle=dome;x.beginPath();x.arc(hx,hy,SR,0,7);x.fill();
      x.strokeStyle=`rgba(150,150,155,${.22+shieldGlow*.3})`;x.lineWidth=1;x.beginPath();x.arc(hx,hy,SR,0,7);x.stroke();
-     for(let i=0;i<28;i++){const a0=swA-i*.07;x.strokeStyle=`rgba(0,0,0,${.85*(1-i/28)})`;x.lineWidth=2.6*(1-i/28)+.4;x.beginPath();x.arc(hx,hy,SR,a0-.075,a0);x.stroke()}
-     for(const f of hits){const k=f.t,an=Math.atan2(f.y-hy,f.x-hx);x.strokeStyle=`rgba(190,190,195,${.6*(1-k)})`;x.lineWidth=2;x.beginPath();x.arc(hx,hy,SR,an-.3-k*.3,an+.3+k*.3);x.stroke()}}
+     for(let i=0;i<28;i++){const a0=swA-i*.07;x.strokeStyle=`rgba(0,0,0,${.85*(1-i/28)})`;x.lineWidth=2.6*(1-i/28)+.4;x.beginPath();x.arc(hx,hy,SR+(wide?14:10),a0-.075,a0);x.stroke()}
+     for(const f of hits){const k=f.t,an=Math.atan2(f.y-hy,f.x-hx);x.strokeStyle=`rgba(190,190,195,${.6*(1-k)})`;x.lineWidth=2;x.beginPath();x.arc(hx,hy,SR,an-.3-k*.3,an+.3+k*.3);x.stroke()}
+     x.fillStyle='#e3263a';x.beginPath();x.arc(hx,hy,wide?4:3.2,0,7);x.fill()}
     /* the swallow */
-    const bx=hx+Math.cos(swA)*SR,by=hy+Math.sin(swA)*SR,sz=wide?32:24,fl=1-.2*Math.abs(Math.sin(performance.now()/90));
+    const OR=SR+(wide?14:10),bx=hx+Math.cos(swA)*OR,by=hy+Math.sin(swA)*OR,sz=wide?32:24,fl=1-.2*Math.abs(Math.sin(performance.now()/90));
     x.save();x.translate(bx,by);x.rotate(swA+Math.PI);x.scale(sz/100*fl,sz/100);x.translate(-50,-52);x.shadowColor='#000';x.shadowBlur=22;x.fillStyle='#050505';x.fill(SW);x.shadowBlur=10;x.fill(SW);x.shadowBlur=0;x.lineWidth=100/sz*1.1;x.strokeStyle='rgba(205,208,214,.55)';x.stroke(SW);x.restore();
-    const l1=T('Your network');x.font='600 13px "Manrope",sans-serif';const lw=x.measureText(l1).width,off=SR+16,lx=hx+off+lw>w-12?hx-off-lw:hx+off;x.fillStyle=INK;x.fillText(l1,lx,hy+4);
+    const l1=T('Your network');x.font='600 13px "Manrope",sans-serif';const lw=x.measureText(l1).width,off=SR+(wide?34:26),lx=hx+off+lw>w-12?hx-off-lw:hx+off;x.fillStyle=INK;x.fillText(l1,lx,hy+4);
   }
   function stepGlobe(){
     rot=Math.sin(Date.now()/9000)*.5+mx*.4; // sway so your network stays in view
