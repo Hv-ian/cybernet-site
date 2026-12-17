@@ -341,7 +341,12 @@ window.I18N={
 "Corner shop",
 "Restaurant",
 "Corporation",
-"From the corner shop to the corporation, the same engine and the same care."
+"From the corner shop to the corporation, the same engine and the same care.",
+"Supplier portals and farm sensors",
+"Card terminal and online orders",
+"Bookings, delivery apps and guest Wi-Fi",
+"Cloud, offices and thousands of accounts",
+"One engine for all of them. <em>A different approach for each one</em>, tailored to how your business actually works."
 ],
 "es": [
 "Inicio de CyberNet",
@@ -673,7 +678,12 @@ window.I18N={
 "Tienda de barrio",
 "Restaurante",
 "Corporación",
-"De la tienda de barrio a la gran corporación, el mismo motor y el mismo cuidado."
+"De la tienda de barrio a la gran corporación, el mismo motor y el mismo cuidado.",
+"Portales de proveedores y sensores agrícolas",
+"Terminal de pago y pedidos en línea",
+"Reservas, apps de reparto y Wi-Fi para clientes",
+"Nube, oficinas y miles de cuentas",
+"Un mismo motor para todos. <em>Un enfoque distinto para cada uno</em>, adaptado a cómo funciona realmente su negocio."
 ],
 "fr": [
 "Accueil CyberNet",
@@ -1005,7 +1015,12 @@ window.I18N={
 "Commerce de quartier",
 "Restaurant",
 "Grande entreprise",
-"Du commerce de quartier à la grande entreprise, le même moteur et le même soin."
+"Du commerce de quartier à la grande entreprise, le même moteur et le même soin.",
+"Portails fournisseurs et capteurs agricoles",
+"Terminal de paiement et commandes en ligne",
+"Réservations, applis de livraison et Wi-Fi client",
+"Cloud, bureaux et des milliers de comptes",
+"Un seul moteur pour tous. <em>Une approche différente pour chacun</em>, adaptée au fonctionnement réel de votre entreprise."
 ],
 "de": [
 "CyberNet Startseite",
@@ -1337,7 +1352,12 @@ window.I18N={
 "Laden um die Ecke",
 "Restaurant",
 "Konzern",
-"Vom Laden um die Ecke bis zum Konzern: dieselbe Engine und dieselbe Sorgfalt."
+"Vom Laden um die Ecke bis zum Konzern: dieselbe Engine und dieselbe Sorgfalt.",
+"Lieferantenportale und Sensoren auf dem Hof",
+"Kartenterminal und Online-Bestellungen",
+"Reservierungen, Liefer-Apps und Gäste-WLAN",
+"Cloud, Büros und Tausende Konten",
+"Eine Engine für alle. <em>Ein eigener Ansatz für jedes Unternehmen</em>, zugeschnitten darauf, wie Ihr Betrieb wirklich arbeitet."
 ],
 "pt": [
 "Página inicial da CyberNet",
@@ -1669,7 +1689,12 @@ window.I18N={
 "Loja de bairro",
 "Restaurante",
 "Grande empresa",
-"Da loja de bairro à grande empresa, o mesmo motor e o mesmo cuidado."
+"Da loja de bairro à grande empresa, o mesmo motor e o mesmo cuidado.",
+"Portais de fornecedores e sensores agrícolas",
+"Terminal de pagamento e encomendas online",
+"Reservas, apps de entrega e Wi-Fi para clientes",
+"Nuvem, escritórios e milhares de contas",
+"Um só motor para todos. <em>Uma abordagem diferente para cada um</em>, adaptada à forma como o seu negócio realmente funciona."
 ],
 "it": [
 "Home di CyberNet",
@@ -2001,7 +2026,12 @@ window.I18N={
 "Negozio di quartiere",
 "Ristorante",
 "Grande azienda",
-"Dal negozio di quartiere alla grande azienda, lo stesso motore e la stessa cura."
+"Dal negozio di quartiere alla grande azienda, lo stesso motore e la stessa cura.",
+"Portali fornitori e sensori agricoli",
+"Terminale POS e ordini online",
+"Prenotazioni, app di consegna e Wi-Fi per i clienti",
+"Cloud, uffici e migliaia di account",
+"Un solo motore per tutti. <em>Un approccio diverso per ciascuno</em>, su misura per come funziona davvero la tua attività."
 ],
 "nl": [
 "CyberNet home",
@@ -2333,7 +2363,12 @@ window.I18N={
 "Buurtwinkel",
 "Restaurant",
 "Groot bedrijf",
-"Van de buurtwinkel tot het grote bedrijf: dezelfde engine en dezelfde zorg."
+"Van de buurtwinkel tot het grote bedrijf: dezelfde engine en dezelfde zorg.",
+"Leveranciersportalen en sensoren op de boerderij",
+"Pinautomaat en online bestellingen",
+"Reserveringen, bezorgapps en gasten-wifi",
+"Cloud, kantoren en duizenden accounts",
+"Eén engine voor allemaal. <em>Een eigen aanpak voor ieder bedrijf</em>, afgestemd op hoe uw bedrijf echt werkt."
 ],
 "ar": [
 "الصفحة الرئيسية لـ CyberNet",
@@ -2665,7 +2700,12 @@ window.I18N={
 "متجر الحي",
 "مطعم",
 "شركة كبرى",
-"من متجر الحي إلى الشركة الكبرى، المحرك نفسه والعناية نفسها."
+"من متجر الحي إلى الشركة الكبرى، المحرك نفسه والعناية نفسها.",
+"بوابات الموردين وأجهزة استشعار المزرعة",
+"جهاز الدفع بالبطاقة والطلبات عبر الإنترنت",
+"الحجوزات وتطبيقات التوصيل وشبكة Wi-Fi للضيوف",
+"السحابة والمكاتب وآلاف الحسابات",
+"محرك واحد للجميع. <em>ونهج مختلف لكل منهم</em>، مصمَّم وفق طريقة عمل نشاطك فعلًا."
 ],
 "zh": [
 "CyberNet 首页",
@@ -2997,7 +3037,12 @@ window.I18N={
 "街角小店",
 "餐厅",
 "大型企业",
-"从街角小店到大型企业，同一个引擎，同样的用心。"
+"从街角小店到大型企业，同一个引擎，同样的用心。",
+"供应商门户和农场传感器",
+"刷卡终端和线上订单",
+"预订、外卖应用和顾客 Wi-Fi",
+"云端、办公室和成千上万的账户",
+"同一个引擎服务所有企业。<em>每一家都有不同的方案</em>，根据您企业的实际运作量身定制。"
 ],
 "ja": [
 "CyberNet ホーム",
@@ -3329,6 +3374,11 @@ window.I18N={
 "街角の商店",
 "レストラン",
 "大企業",
-"街角の商店から大企業まで、同じエンジンと同じ心配りで。"
+"街角の商店から大企業まで、同じエンジンと同じ心配りで。",
+"取引先ポータルと農場のセンサー",
+"カード決済端末とオンライン注文",
+"予約、デリバリーアプリ、来客用Wi-Fi",
+"クラウド、オフィス、数千のアカウント",
+"エンジンはひとつ。<em>アプローチは一社ごとに</em>、実際の業務に合わせて最適化します。"
 ]
 };
