@@ -990,7 +990,7 @@ window.I18N={
 "Exemple de note d'un analyste CyberNet",
 "La plupart des prestataires envoient tout à la fois.",
 "Votre analyste lit tout. Vous recevez un seul message.",
-"Une personne, <em>affectée uniquement à votre entreprise!</em>",
+"Une personne, <em>affectée uniquement à votre entreprise !</em>",
 "En cas d'urgence",
 "Vous appelez une personne qui connaît déjà vos systèmes. Pas de ticket, pas de file d'attente.",
 "Quand vous voulez un conseil",
