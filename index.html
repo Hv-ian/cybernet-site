@@ -481,12 +481,12 @@ body.pg-contact #contact,body.pg-blog #blog{min-height:100svh;padding-top:clamp(
 .swallow p:not(.ck){color:var(--mute);font-size:clamp(16px,1.5vw,18.5px);line-height:1.65;margin:0 0 12px;max-width:60ch}
 .swallow i{color:var(--ink);font-style:italic}
 @media(max-width:640px){.swgrid{grid-template-columns:1fr}.swicon{width:84px}}
-.hud{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-top:0;padding-top:0}
+.hud{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-top:0;padding-top:0}
 .hud span{padding:18px 22px 4px 0;border-top:2px solid var(--rule);line-height:1.45}
 .hud span:first-child{border-top-color:var(--hot)}
 .hud span+span{padding-left:22px;border-left:1px solid var(--rule)}
 .hud b{font-weight:400;margin-bottom:6px}
-@media(max-width:820px){.hud{grid-template-columns:1fr;row-gap:6px}.hud span+span{padding-left:0;border-left:0}}
+@media(max-width:820px){.hud{grid-template-columns:1fr 1fr;row-gap:18px}.hud span:nth-child(3){padding-left:0;border-left:0}}
 
 .swallow p.swpunch{font:600 clamp(24px,3.2vw,38px)/1.2 "Manrope",sans-serif;color:var(--ink);letter-spacing:-.015em;margin:26px 0 0;padding:6px 0 6px 20px;border-left:4px solid var(--hot);max-width:none}
 .swallow p.swpunch em{font-style:normal;color:var(--hot);background:linear-gradient(transparent 62%,#b03a4533 62%);padding:0 2px}
@@ -1048,6 +1048,7 @@ body:not(.pg-blog) #posts .post .np-fig figcaption,body:not(.pg-blog) #posts .po
 @media(max-width:760px){.eg-top{grid-template-columns:minmax(0,1fr)}.eg-stat{border-left:0;border-top:1px solid #ecdcb433;padding:18px 0 0}.eg-row{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:26px;--n:2}.eg-net{display:none}}
 @media(prefers-reduced-motion:reduce){.eg-art{color:#d9c49a}.eg-ok{opacity:1;scale:1}.eg-beam{display:none}}
 .eg-b small{display:block;margin:5px auto 0;max-width:22ch;font-size:12.5px;line-height:1.4;color:#6f695f;transition:color .8s ease}.eg-b.lit small{color:#c9b48a}.engine .eg-foot{font-size:clamp(17px,1.6vw,20px);color:#cfc8bb;margin-top:30px}.engine .eg-foot em{font-style:normal;color:var(--gold2)}
+.hud b.r{white-space:nowrap;font-size:min(clamp(20px,min(2.6vw,4.4vh),40px),5.6vw)}
 </style>
 </head>
 <body>
@@ -1080,6 +1081,7 @@ body:not(.pg-blog) #posts .post .np-fig figcaption,body:not(.pg-blog) #posts .po
       <a class="hbadges" href="#pricing" aria-label="Silver and gold Protected by CyberNet badges, see plans"><img src="badges/cybernet-badge-silver.svg" alt="Silver Protected by CyberNet badge" width="50" height="50"><img src="badges/cybernet-badge-gold.svg" alt="Gold Protected by CyberNet badge" width="50" height="50"></a>
     </div>
     <div class="hud">
+      <span><b class="r">Groundbreaking</b>threat intelligence software</span>
       <span><b>24/7</b>monitoring of your attack surface</span>
       <span><b>3 fronts</b>vulnerabilities, dark web, threat feeds</span>
       <span><b>From $750</b>per month, badge included</span>
