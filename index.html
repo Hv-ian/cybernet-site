@@ -1111,8 +1111,8 @@ nav .logo:hover .net-roots .nr-l path{animation:nrgrow 1.2s cubic-bezier(.3,.6,.
 /* the golden circle spins and the star is born from it */
 /* bin + envelope (replaces the star) */
 #f2bin{opacity:0}
-#f2bin path,#f2bin rect{fill:#16130f;stroke:var(--gold);stroke-width:2;vector-effect:non-scaling-stroke;stroke-linejoin:round;stroke-linecap:round}
-#f2bin .rib{fill:none;stroke-width:1.2;opacity:.7}
+#f2bin path,#f2bin rect{fill:#1f262f;stroke:#7d8794;stroke-width:1.6;filter:none!important;vector-effect:non-scaling-stroke;stroke-linejoin:round;stroke-linecap:round}
+#f2bin .rib{fill:none;stroke:#59626e;stroke-width:1.2}
 .f2-one.f2-env{background:none!important;border:0!important;box-shadow:none!important;border-radius:0;padding:0!important;width:clamp(290px,30vw,420px);aspect-ratio:20/13;position:relative;display:block;justify-self:center;--flap:1;--rise:1}
 .ev-back{position:absolute;inset:0;background:#cbbd9f;border-radius:5px;box-shadow:0 30px 50px -22px #000c}
 .ev-letter{position:absolute;left:6%;right:6%;top:5%;height:90%;z-index:2;background:#f7f2e8;border-radius:3px;box-shadow:0 -8px 22px -12px #0007;display:flex;flex-direction:column;align-items:center;padding-top:8%;transform:translateY(calc(var(--rise)*-56%))}
@@ -2329,7 +2329,7 @@ requestAnimationFrame(loop)})();
       base[k]={x:Math.max(-bw*.15,Math.min(pw-bw*.85,cx-bw/2)),y:cy-bh/2,r:(rnd()-.5)*10,w:bw,h:bh}}});
     const sx=stage.offsetWidth,sy=stage.offsetHeight,P={x:pile.offsetLeft,y:pile.offsetTop,w:pw,h:ph},M={x:msg.offsetLeft,y:msg.offsetTop,w:msg.offsetWidth,h:msg.offsetHeight};
     svg.setAttribute('viewBox',`0 0 ${sx} ${sy}`);
-    L={mob,mw:M.w,bs:Math.min(150,M.w*.42)/75,sx:P.x+pw/2,sy:P.y+ph/2,ex:P.x+pw/2,ey:P.y+ph/2};pa.setAttribute('d','');
+    L={mob,mw:M.w,bs:Math.min(190,M.w*.55)/75,sx:P.x+pw/2,sy:P.y+ph/2,ex:P.x+pw/2,ey:P.y+ph/2};pa.setAttribute('d','');
     {const b0={x:M.x+M.w/2,y:M.y+M.h};pb.setAttribute('d',`M${b0.x} ${b0.y} L${sx/2} ${sy}`)}
     L.pa=pa.getTotalLength?pa.getTotalLength()||0:0;L.pb=pb.getTotalLength?pb.getTotalLength()||0:0;L.P=P;
     for(const p of [pa,pb]){const l=p.getTotalLength();p.style.strokeDasharray=l+' '+(l+1)}
@@ -2338,21 +2338,22 @@ requestAnimationFrame(loop)})();
   let tp=0,sp=0,tq=0,sq=0,raf=0;
   function draw(p,q){
     cnt.textContent=Math.round(N*cl(p/.12));
-    const tx=L.sx-L.P.x,ty=L.sy-L.P.y-20*L.bs;
-    B.forEach((b,i)=>{const o=base[i];if(!o)return;const e=ease(cl((p-.14-(B.length-1-i)*.007)/.16));
-      const x=o.x+(tx-o.w/2-o.x)*e,y=o.y+(ty-o.h/2-o.y)*e;b.style.transform=`translate(${x.toFixed(1)}px,${y.toFixed(1)}px) rotate(${(o.r*(1-e)).toFixed(2)}deg) scale(${(1-.85*e).toFixed(3)})`;b.style.opacity=(1-cl((e-.6)/.4)).toFixed(3)});
+    const tx=L.sx-L.P.x,ty=L.sy-L.P.y-27*L.bs;
+    B.forEach((b,i)=>{const o=base[i];if(!o)return;const e=cl((p-.12-(B.length-1-i)*.006)/.14),f=ease(cl(e/.72)),d=cl((e-.72)/.28),dd=d*d;
+      const sc=1-(1-Math.min(1,34*L.bs/o.w))*f,mx=tx-o.w/2,my=ty-o.h/2-(o.h*sc/2+14*L.bs);
+      const x=o.x+(mx-o.x)*f,y=o.y+(my-o.y)*f-Math.sin(f*Math.PI)*40+dd*(40*L.bs);b.style.transform=`translate(${x.toFixed(1)}px,${y.toFixed(1)}px) rotate(${(o.r*(1-f)+dd*8*(i%2?1:-1)).toFixed(2)}deg) scale(${sc.toFixed(3)})`;b.style.opacity=e>=1?0:1;b.style.zIndex=e>.72?0:i+1});
     document.querySelector('.f2-count').style.opacity=1-cl((p-.14)/.1);
     const a=ease(cl((p-.3)/.22));pa.style.strokeDashoffset=L.pa*(1-a);pa.style.opacity=L.mob?0:1;
-    const S=L.bs,grow=ease(cl((p-.1)/.1)),openL=ease(cl((p-.12)/.06))*(1-ease(cl((p-.5)/.04))),away=ease(cl((p-.55)/.06));
-    dot.style.opacity=0;bin.style.opacity=(grow*(1-away)).toFixed(3);
-    const wob=p>.5&&p<.56?Math.sin((p-.5)*260)*3*(1-(p-.5)/.06):0;
+    const S=L.bs,grow=ease(cl((p-.1)/.1)),openL=ease(cl((p-.1)/.05))*(1-ease(cl((p-.45)/.04))),away=ease(cl((p-.56)/.08));
+    dot.style.opacity=0;bin.style.opacity=(Math.min(1,grow*3)*(1-away)).toFixed(3);
+    const wob=p>.49&&p<.54?Math.sin((p-.49)*300)*3*(1-(p-.49)/.05):0;
     bin.setAttribute('transform',`translate(${L.sx} ${(L.sy+away*40).toFixed(1)}) scale(${(S*(.2+.8*grow)*(1-.3*away)).toFixed(3)}) rotate(${wob.toFixed(2)})`);
     lid.setAttribute('transform',`rotate(${(48*openL).toFixed(1)} 29 -31)`);
-    const env=ease(cl((p-.57)/.08)),flap=ease(cl((p-.65)/.07)),rise=ease(cl((p-.715)/.09));
+    const env=ease(cl((p-.63)/.08)),flap=ease(cl((p-.72)/.07)),rise=ease(cl((p-.79)/.09));
     msg.style.opacity=env;msg.style.transform=`translateY(${((1-env)*40).toFixed(1)}px) scale(${(.7+.3*env).toFixed(3)})`;
-    msg.style.setProperty('--flap',flap.toFixed(3));msg.style.setProperty('--rise',rise.toFixed(3));msg.classList.toggle('shut',flap<.5);msg.classList.toggle('on',p>.6);
+    msg.style.setProperty('--flap',flap.toFixed(3));msg.style.setProperty('--rise',rise.toFixed(3));msg.classList.toggle('shut',flap<.5);msg.classList.toggle('on',p>.7);
     c1.classList.toggle('on',p<.42);c2.classList.toggle('on',p>=.42);
-    const bb=ease(cl((p-.74)/.24));pb.style.strokeDashoffset=L.pb*(1-bb);
+    const bb=ease(cl((p-.87)/.12));pb.style.strokeDashoffset=L.pb*(1-bb);
     fill.parentNode.style.setProperty('--q',q.toFixed(4));
   }
   function measure(){
