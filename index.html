@@ -915,6 +915,23 @@ h1 em,h2 em{color:var(--gold2)}
  .f2-intro{text-align:left;padding-left:50px}.f2-intro:before{display:none}
  .f2-end{padding-left:0}
 }
+/* one-focus heading: bigger, glowing, with clear status captions */
+.f2-head{position:relative}
+.f2-head:before{content:"";position:absolute;left:-6%;top:-30%;width:70%;height:170%;background:radial-gradient(closest-side,#d2b47e1f,transparent);pointer-events:none;z-index:-1}
+.f2-head .ck{display:inline-block;padding:6px 14px;border:1px solid #d2b47e55;border-radius:999px;background:#d2b47e12;letter-spacing:.08em;margin-bottom:18px}
+.f2-head h2{font-size:clamp(40px,6vw,84px);line-height:1.02;letter-spacing:-.03em;max-width:16ch}
+.f2-head h2 em{background:linear-gradient(100deg,#b8925a 0%,#f6e7c1 30%,#d2b47e 50%,#f6e7c1 70%,#b8925a 100%);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sheen 6s linear infinite}
+@keyframes sheen{to{background-position:-220% 0}}
+.f2-caps{font:500 clamp(16px,1.5vw,19px)/1.4 "Manrope",sans-serif;height:2.6em;margin-top:6px}
+.f2-cap{display:inline-flex;align-items:center;gap:12px;padding:10px 18px;border-radius:999px;background:#ffffff08;border:1px solid #ffffff1a;color:#d4d9df;white-space:nowrap}
+.f2-cap i{flex:none;width:9px;height:9px;border-radius:50%;background:#c9878c;box-shadow:0 0 0 0 #c9878c99;animation:cping 1.6s infinite}
+@keyframes cping{70%{box-shadow:0 0 0 9px #c9878c00}100%{box-shadow:0 0 0 0 #c9878c00}}
+#f2c2{color:var(--gold2);border-color:#d2b47e55;background:#d2b47e14}
+#f2c2 i{background:var(--gold);animation:none;box-shadow:0 0 10px #d2b47e}
+@media(max-width:820px){.f2-head h2{font-size:clamp(32px,9vw,44px)}.f2-cap{white-space:normal;padding:8px 14px;font-size:14.5px}.f2-caps{height:3.6em}.f2-head .ck{margin-bottom:12px}}
+@media(prefers-reduced-motion:reduce){.f2-head h2 em{animation:none}}
+.f2-caps{margin-bottom:clamp(14px,3vh,30px)}.f2-pile{height:min(40svh,380px)}.f2-stage{padding-top:clamp(76px,10vh,104px)}
+@media(max-width:820px){.f2-pile{height:min(40svh,320px)}}
 /* smoother word-by-word lighting in the "why it matters" line: longer, overlapping fades */
 @supports (animation-timeline: view()){@media(prefers-reduced-motion:no-preference){
   .urgent .w{opacity:.14;animation:lit2 ease-in-out both;animation-timeline:--u;animation-range:cover calc(8% + var(--i)*1.9%) cover calc(30% + var(--i)*1.9%);will-change:opacity}
@@ -1007,8 +1024,8 @@ h1 em,h2 em{color:var(--gold2)}
       <svg class="f2-svg" id="f2svg" aria-hidden="true"><path id="f2a"/><path id="f2b"/><circle id="f2dot" r="4.5"/></svg>
       <div class="f2-head">
         <p class="ck">Our one focus</p>
-        <h2 id="focus-h">We tell you <em>before the attackers do</em></h2>
-        <div class="f2-caps"><p class="f2-cap on" id="f2c1">Most providers send everything at once.</p><p class="f2-cap" id="f2c2">Your analyst reads it all. You get one message.</p></div>
+        <h2 id="focus-h">We take care of our customers <em>uniquely</em></h2>
+        <div class="f2-caps"><p class="f2-cap on" id="f2c1"><i></i>Most providers send unclear alerts at once.</p><p class="f2-cap" id="f2c2"><i></i>Your analyst reads it all. You get one message.</p></div>
       </div>
       <div class="f2-pile" id="f2pile">
         <p class="f2-count"><b><i id="ncount">0</i> alerts this week</b></p>

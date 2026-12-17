@@ -318,7 +318,10 @@ window.I18N={
 "When you want advice",
 "A new vendor, a strange email, a change to your setup. Ask the person who watches it every day.",
 "Every day",
-"They watch your systems and write to you in plain words the moment something matters."
+"They watch your systems and write to you in plain words the moment something matters.",
+"We take care of our customers <em>uniquely</em>",
+"<i></i>Most providers send unclear alerts at once.",
+"<i></i>Your analyst reads it all. You get one message."
 ],
 "es": [
 "Inicio de CyberNet",
@@ -627,7 +630,10 @@ window.I18N={
 "Cuando quiere consejo",
 "Un proveedor nuevo, un correo extraño, un cambio en su configuración. Pregunte a quien la vigila cada día.",
 "Cada día",
-"Vigila sus sistemas y le escribe con palabras sencillas en cuanto algo importa."
+"Vigila sus sistemas y le escribe con palabras sencillas en cuanto algo importa.",
+"Cuidamos de nuestros clientes <em>de forma única</em>",
+"<i></i>La mayoría de los proveedores envían alertas confusas de golpe.",
+"<i></i>Su analista lo lee todo. Usted recibe un solo mensaje."
 ],
 "fr": [
 "Accueil CyberNet",
@@ -936,7 +942,10 @@ window.I18N={
 "Quand vous voulez un conseil",
 "Un nouveau fournisseur, un e-mail étrange, un changement dans votre environnement. Demandez à celui qui le surveille chaque jour.",
 "Chaque jour",
-"Il surveille vos systèmes et vous écrit en termes simples dès que quelque chose compte."
+"Il surveille vos systèmes et vous écrit en termes simples dès que quelque chose compte.",
+"Nous prenons soin de nos clients <em>de façon unique</em>",
+"<i></i>La plupart des prestataires envoient des alertes confuses d'un coup.",
+"<i></i>Votre analyste lit tout. Vous recevez un seul message."
 ],
 "de": [
 "CyberNet Startseite",
@@ -1245,7 +1254,10 @@ window.I18N={
 "Wenn Sie Rat brauchen",
 "Ein neuer Dienstleister, eine seltsame E-Mail, eine Änderung an Ihrer Umgebung. Fragen Sie die Person, die sie täglich beobachtet.",
 "Jeden Tag",
-"Er überwacht Ihre Systeme und schreibt Ihnen in klaren Worten, sobald etwas wichtig wird."
+"Er überwacht Ihre Systeme und schreibt Ihnen in klaren Worten, sobald etwas wichtig wird.",
+"Wir kümmern uns um unsere Kunden <em>wie kein anderer</em>",
+"<i></i>Die meisten Anbieter schicken unklare Warnungen auf einmal.",
+"<i></i>Ihr Analyst liest alles. Sie bekommen eine Nachricht."
 ],
 "pt": [
 "Página inicial da CyberNet",
@@ -1554,7 +1566,10 @@ window.I18N={
 "Quando quer um conselho",
 "Um novo fornecedor, um e-mail estranho, uma mudança no seu ambiente. Pergunte a quem o vigia todos os dias.",
 "Todos os dias",
-"Vigia os seus sistemas e escreve-lhe em palavras simples assim que algo importa."
+"Vigia os seus sistemas e escreve-lhe em palavras simples assim que algo importa.",
+"Cuidamos dos nossos clientes <em>de forma única</em>",
+"<i></i>A maioria dos fornecedores envia alertas confusos de uma vez.",
+"<i></i>O seu analista lê tudo. Você recebe uma só mensagem."
 ],
 "it": [
 "Home di CyberNet",
@@ -1863,7 +1878,10 @@ window.I18N={
 "Quando vi serve un consiglio",
 "Un nuovo fornitore, un'email strana, una modifica al vostro ambiente. Chiedete a chi lo sorveglia ogni giorno.",
 "Ogni giorno",
-"Sorveglia i vostri sistemi e vi scrive con parole semplici appena qualcosa conta."
+"Sorveglia i vostri sistemi e vi scrive con parole semplici appena qualcosa conta.",
+"Ci prendiamo cura dei nostri clienti <em>in modo unico</em>",
+"<i></i>La maggior parte dei fornitori invia avvisi poco chiari tutti insieme.",
+"<i></i>Il vostro analista legge tutto. Voi ricevete un solo messaggio."
 ],
 "nl": [
 "CyberNet home",
@@ -2172,7 +2190,10 @@ window.I18N={
 "Als u advies wilt",
 "Een nieuwe leverancier, een vreemde e-mail, een wijziging in uw omgeving. Vraag het aan wie er elke dag op let.",
 "Elke dag",
-"Hij bewaakt uw systemen en schrijft u in gewone taal zodra er iets belangrijk is."
+"Hij bewaakt uw systemen en schrijft u in gewone taal zodra er iets belangrijk is.",
+"Wij zorgen voor onze klanten <em>als geen ander</em>",
+"<i></i>De meeste aanbieders sturen onduidelijke meldingen tegelijk.",
+"<i></i>Uw analist leest alles. U krijgt één bericht."
 ],
 "ar": [
 "الصفحة الرئيسية لـ CyberNet",
@@ -2481,7 +2502,10 @@ window.I18N={
 "عندما تحتاج إلى مشورة",
 "مورّد جديد، أو بريد إلكتروني غريب، أو تغيير في بيئتك. اسأل من يراقبها كل يوم.",
 "كل يوم",
-"يراقب أنظمتك ويكتب إليك بكلمات بسيطة فور حدوث ما يستحق الاهتمام."
+"يراقب أنظمتك ويكتب إليك بكلمات بسيطة فور حدوث ما يستحق الاهتمام.",
+"نعتني بعملائنا <em>بطريقة فريدة</em>",
+"<i></i>معظم الشركات ترسل تنبيهات غير واضحة دفعة واحدة.",
+"<i></i>محلّلك يقرأ كل شيء. وأنت تتلقى رسالة واحدة."
 ],
 "zh": [
 "CyberNet 首页",
@@ -2790,7 +2814,10 @@ window.I18N={
 "需要建议时",
 "新供应商、可疑邮件、系统配置变更，直接问每天守护它的那个人。",
 "每一天",
-"他持续监控您的系统，一旦有重要情况，就用通俗的语言写信告诉您。"
+"他持续监控您的系统，一旦有重要情况，就用通俗的语言写信告诉您。",
+"我们以<em>独一无二</em>的方式照顾每一位客户",
+"<i></i>大多数服务商一次性发来大量含糊不清的告警。",
+"<i></i>您的分析师读完所有内容，您只收到一条消息。"
 ],
 "ja": [
 "CyberNet ホーム",
@@ -3099,6 +3126,9 @@ window.I18N={
 "相談したいときは",
 "新しい取引先、不審なメール、構成の変更。毎日見守っている担当者に聞いてください。",
 "毎日",
-"システムを見守り、重要なことがあればすぐに平易な言葉でご連絡します。"
+"システムを見守り、重要なことがあればすぐに平易な言葉でご連絡します。",
+"お客様一社一社を<em>特別に</em>お守りします",
+"<i></i>多くの事業者は、わかりにくいアラートを一度に送ってきます。",
+"<i></i>アナリストがすべてに目を通し、お客様に届くのは一通のメッセージだけです。"
 ]
 };
