@@ -1010,6 +1010,15 @@ body:not(.pg-blog) #posts .post .np-fig figcaption,body:not(.pg-blog) #posts .po
   .urgent .w{opacity:.14;animation:lit2 ease-in-out both;animation-timeline:--u;animation-range:cover calc(8% + var(--i)*1.9%) cover calc(30% + var(--i)*1.9%);will-change:opacity}
   @keyframes lit2{from{opacity:.14}to{opacity:1}}
 }}
+
+/* climax: internet globe, desktop and laptop only */
+.cl-globe{display:none}
+@media(min-width:1100px) and (hover:hover){
+.climax .cl-globe{display:block;position:absolute;right:0;top:50%;width:min(38vw,540px);aspect-ratio:1;translate:0 -50%;opacity:0;scale:.9;transition:opacity 1.2s ease .3s,scale 1.6s cubic-bezier(.2,.9,.3,1) .3s;pointer-events:none;z-index:-1}
+.climax.on .cl-globe{opacity:1;scale:1}
+.climax .cl{max-width:min(54vw,680px)}.climax .c3{max-width:44ch}
+.climax h2{font-size:clamp(40px,5.4vw,84px);max-width:12ch}
+}
 </style>
 </head>
 <body>
@@ -1267,6 +1276,7 @@ app.get("/api/users/:id", async (req, res) =&gt; {
       <p class="spotsub" id="spotsub">Our analysts find these across your whole network, every month.</p>
     </div>
     <div class="ch climax" data-i="9">
+      <canvas class="cl-globe" id="netglobe" aria-hidden="true"></canvas>
       <p class="cl c1">All of this came from one web page and a few minutes of scrolling.</p>
       <h2 class="cl c2">Now imagine what you've left <em>everywhere else</em> on the internet.</h2>
       <p class="cl c3 sp">Attackers piece together exactly this kind of information about your company, every day. Get secured before they do.</p>
@@ -1522,8 +1532,8 @@ const POSTS = [
   const CLIENTS=[{name:'moveeldef',tld:'.com',url:'https://moveeldef.com',badge:'silver'},{name:'relopartner',tld:'.org',url:'https://relopartner.org',badge:'gold'}];
   {const cs=document.getElementById('clients');if(cs){if(!CLIENTS.length)cs.remove();else document.getElementById('clist').innerHTML=CLIENTS.map(c=>`<a href="${c.url}" target="_blank" rel="noopener">${c.badge?`<img class="cbadge" src="badges/cybernet-badge-${c.badge}.svg" alt="${c.badge==='gold'?'Gold':'Silver'} Protected by CyberNet badge" title="${c.badge==='gold'?'Gold':'Silver'}: Protected by CyberNet" width="52" height="52">`:''}<em>${c.name}<span>${c.tld}</span></em></a>`).join('')}}
   const plans=[
-    {n:'Intelligence',p:'$750',per:'per month',badge:'silver',items:['External attack surface mapping','Vulnerability alerts specific to your stack','Dark web monitoring','Threat feed analysis','Analyst verification of every finding','Monthly report of threats and recommended improvements','Silver "Protected by CyberNet" badge for your website'],cta:'Choose Intelligence',v:'Intelligence'},
-    {n:'Intelligence and Remediation',p:'$1,500',per:'per month',best:1,badge:'gold',items:['Everything in Intelligence','Gold "Protected by CyberNet" badge for your website','Step-by-step remediation guidance','Architecture recommendations matched to your vulnerabilities','Upgrade paths for end-of-life runtimes and frameworks','Identification of incompatible languages or components in your stack'],cta:'Choose Intelligence and Remediation',v:'Intelligence and Remediation'},
+    {n:'Intelligence',p:'$750',per:'per month',badge:'silver',items:['External attack surface mapping','Vulnerability alerts specific to your stack','Dark web monitoring','Threat feed analysis','Analyst verification of every finding','Your dedicated analyst, available 8 hours a day','Monthly report of threats and recommended improvements','Silver "Protected by CyberNet" badge for your website'],cta:'Choose Intelligence',v:'Intelligence'},
+    {n:'Intelligence and Remediation',p:'$1,500',per:'per month',best:1,badge:'gold',items:['Everything in Intelligence','24/7 guidance from your analyst team, day or night','Gold "Protected by CyberNet" badge for your website','Step-by-step remediation guidance','Architecture recommendations matched to your vulnerabilities','Upgrade paths for end-of-life runtimes and frameworks','Identification of incompatible languages or components in your stack'],cta:'Choose Intelligence and Remediation',v:'Intelligence and Remediation'},
     {n:'AI Application Review',p:'$500',per:'one-time engagement',items:['Analyst review of a website or app built with AI tools','Exposed secrets, authentication gaps and input handling','Dependency and hosting configuration','Scalability and maintainability assessment','Written report with a remediation step for each issue'],cta:'Request a review',v:'AI Application Review'}
   ];
   document.getElementById('plans').innerHTML=plans.map(p=>`<div class="plan peek-me${p.best?' best':''}${p.badge?' has-badge':''}">${p.badge?`<img class="pbadge" src="badges/cybernet-badge-${p.badge}.svg" alt="${p.badge==='gold'?'Gold':'Silver'} Protected by CyberNet badge" width="92" height="92">`:''}${p.best?'<span class="badge">Most complete</span>':''}<h3>${p.n}</h3><div class="price">${p.p}</div><div class="per">${p.per}</div><ul>${p.items.map(i=>`<li>${i}</li>`).join('')}</ul><a class="btn ${p.best?'hot':'line'}" href="#/contact" data-plan="${p.v}">${p.cta}</a></div>`).join('');
@@ -2250,6 +2260,29 @@ requestAnimationFrame(loop)})();
   const on=()=>{measure();if(!raf)raf=requestAnimationFrame(tick)};
   measure();cur=tgt;draw();addEventListener('scroll',on,{passive:true});addEventListener('resize',on);
 })();
+</script>
+<script>
+/* climax globe: a slowly turning dotted Earth with links lighting up between places */
+(()=>{const c=document.getElementById('netglobe');if(!c)return;const box=c.closest('.climax');const mq=matchMedia('(min-width:1100px) and (hover:hover)');
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;const x=c.getContext('2d');let W=0,dpr=1,raf=0,t0=0,rot=0;
+const N=900,P=[];for(let i=0;i<N;i++){const y=1-(i+.5)/N*2,r=Math.sqrt(1-y*y),a=i*2.39996;P.push([Math.cos(a)*r,y,Math.sin(a)*r])}
+const pick=()=>P[(Math.random()*N)|0];let L=[];const add=()=>{L.push({a:pick(),b:pick(),t:0,d:2600+Math.random()*2000,c:Math.random()<.7?'210,180,126':'201,135,140'})};
+const size=()=>{dpr=Math.min(2,devicePixelRatio||1);W=c.clientWidth;c.width=W*dpr;c.height=W*dpr};
+const tilt=.38,ct=Math.cos(tilt),st=Math.sin(tilt);
+const pr=(p,R)=>{const cr=Math.cos(rot),sr=Math.sin(rot);let X=p[0]*cr+p[2]*sr,Z=-p[0]*sr+p[2]*cr,Y=p[1];const Y2=Y*ct-Z*st,Z2=Y*st+Z*ct;return[W/2+X*R,W/2-Y2*R,Z2]};
+const slerp=(a,b,u)=>{const d=Math.acos(Math.max(-1,Math.min(1,a[0]*b[0]+a[1]*b[1]+a[2]*b[2])))||1e-4,s1=Math.sin((1-u)*d)/Math.sin(d),s2=Math.sin(u*d)/Math.sin(d),h=1+.22*Math.sin(Math.PI*u)*Math.min(1,d);return[(a[0]*s1+b[0]*s2)*h,(a[1]*s1+b[1]*s2)*h,(a[2]*s1+b[2]*s2)*h]};
+const draw=dt=>{x.setTransform(dpr,0,0,dpr,0,0);x.clearRect(0,0,W,W);const R=W*.36;rot+=dt*.00009;
+const g=x.createRadialGradient(W*.42,W*.4,R*.1,W/2,W/2,R*1.15);g.addColorStop(0,'rgba(210,180,126,.07)');g.addColorStop(1,'rgba(210,180,126,0)');x.fillStyle=g;x.beginPath();x.arc(W/2,W/2,R*1.15,0,7);x.fill();
+x.strokeStyle='rgba(236,220,180,.22)';x.lineWidth=1;x.beginPath();x.arc(W/2,W/2,R,0,7);x.stroke();x.lineWidth=.8;for(let m=0;m<12;m++){const lo=m*Math.PI/6;x.beginPath();let f=1;for(let k=0;k<=40;k++){const la=-Math.PI/2+k*Math.PI/40,q=pr([Math.cos(la)*Math.cos(lo),Math.sin(la),Math.cos(la)*Math.sin(lo)],R);if(q[2]<0){f=1;continue}f?x.moveTo(q[0],q[1]):x.lineTo(q[0],q[1]);f=0}x.strokeStyle='rgba(236,220,180,.09)';x.stroke()}for(let j=1;j<6;j++){const la=-Math.PI/2+j*Math.PI/6;x.beginPath();let f=1;for(let k=0;k<=60;k++){const lo=k*Math.PI/30,q=pr([Math.cos(la)*Math.cos(lo),Math.sin(la),Math.cos(la)*Math.sin(lo)],R);if(q[2]<0){f=1;continue}f?x.moveTo(q[0],q[1]):x.lineTo(q[0],q[1]);f=0}x.stroke()}
+for(const p of P){const q=pr(p,R);if(q[2]<-.05)continue;const a=.1+.55*q[2];x.fillStyle=`rgba(236,220,180,${a})`;x.fillRect(q[0]-.8,q[1]-.8,1.6,1.6)}
+if(L.length<7&&Math.random()<.03)add();
+L=L.filter(l=>{l.t+=dt;const u=l.t/l.d;if(u>1.35)return false;const h=Math.min(1,u),tail=Math.max(0,u-.35);x.beginPath();let first=1,vis=0;
+for(let k=0;k<=24;k++){const v=tail+(h-tail)*k/24,q=pr(slerp(l.a,l.b,v),R);if(q[2]<-.1){first=1;continue}vis=1;first?x.moveTo(q[0],q[1]):x.lineTo(q[0],q[1]);first=0}
+if(vis){x.strokeStyle=`rgba(${l.c},.85)`;x.lineWidth=1.5;x.stroke()}
+for(const e of[l.a,l.b]){const q=pr(e,R);if(q[2]>0&&u<1.2){x.fillStyle=`rgba(${l.c},.9)`;x.beginPath();x.arc(q[0],q[1],2.2,0,7);x.fill()}}return true})};
+const loop=t=>{const dt=Math.min(50,t-(t0||t));t0=t;draw(dt);raf=requestAnimationFrame(loop)};
+const sync=()=>{const run=mq.matches&&box.classList.contains('on');if(run&&!raf){size();if(RM){draw(0);for(let i=0;i<5;i++){add();L[L.length-1].t=L[L.length-1].d*.9}draw(0)}else{t0=0;raf=requestAnimationFrame(loop)}}else if(!run&&raf){cancelAnimationFrame(raf);raf=0}};
+new MutationObserver(sync).observe(box,{attributes:true,attributeFilter:['class']});mq.addEventListener('change',sync);addEventListener('resize',()=>{if(raf)size()});sync()})();
 </script>
 </body>
 </html>
