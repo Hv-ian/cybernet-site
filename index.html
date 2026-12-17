@@ -1091,7 +1091,7 @@ nav .logo:hover .net-roots .nr-l path{animation:nrgrow 1.2s cubic-bezier(.3,.6,.
 @keyframes nrpulse{0%,100%{opacity:.9}50%{opacity:.35}}
 @media(max-width:520px){.net-roots{display:none}}
 
-.eg-ok{opacity:.28!important;scale:.85;stroke:#8c8578!important}.eg-b.lit .eg-ok{opacity:1!important;scale:1;stroke:var(--gold)!important}
+.eg-ok{opacity:.28!important;scale:.85;stroke:#8c8578!important}.eg-b.lit .eg-ok{opacity:1!important;scale:1;stroke:var(--gold)!important}.eg-art::after{content:'';position:absolute;top:2%;right:12%;width:26px;height:26px;border-radius:50%;border:1px solid var(--gold);opacity:0;scale:.6;pointer-events:none}.eg-b.lit .eg-art::after{animation:egtap .7s ease-out}@keyframes egtap{0%{opacity:.8;scale:.6}100%{opacity:0;scale:1.9}}
 .eg-trail{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none;z-index:2;transition:opacity .3s}
 .eg-trail path{fill:none;stroke-linecap:round;stroke-linejoin:round}
 .eg-tr-bg{stroke:#ecdcb41c;stroke-width:1;stroke-dasharray:2 5}
@@ -2376,7 +2376,7 @@ new MutationObserver(sync).observe(box,{attributes:true,attributeFilter:['class'
 if(matchMedia('(prefers-reduced-motion: reduce)').matches){bs.forEach(b=>b.classList.add('lit'));sv.style.display='none';return}
 let L=1,taps=[],order=[];
 const build=()=>{const r=sc.getBoundingClientRect();sv.setAttribute('viewBox',`0 0 ${r.width} ${r.height}`);
-let P=bs.map((b,i)=>{const q=b.querySelector('.eg-ok').getBoundingClientRect();return{i,x:q.left-r.left+q.width/2,y:q.top-r.top+q.height*.15}});const rows=[];P.forEach(p=>{let rw=rows.find(w=>Math.abs(w[0].y-p.y)<20);rw?rw.push(p):rows.push([p])});rows.forEach((w,k)=>w.sort((a,b)=>k%2?b.x-a.x:a.x-b.x));P=rows.flat();order=P.map(p=>p.i);
+let P=bs.map((b,i)=>{const o=b.querySelector('.eg-ok');o.style.scale='1';o.style.transition='none';const q=o.getBoundingClientRect();o.style.scale='';requestAnimationFrame(()=>o.style.transition='');return{i,x:q.left-r.left+q.width/2,y:q.top-r.top+q.height*.06}});const rows=[];P.forEach(p=>{let rw=rows.find(w=>Math.abs(w[0].y-p.y)<20);rw?rw.push(p):rows.push([p])});rows.forEach((w,k)=>w.sort((a,b)=>k%2?b.x-a.x:a.x-b.x));P=rows.flat();order=P.map(p=>p.i);
 const lift=r.width<500?20:Math.max(26,r.height*.09);let d=`M0 ${P[0].y-lift}`;let prev={x:0,y:P[0].y-lift};
 const seg=(A,B)=>{if(Math.abs(B.x-A.x)<40){const o=Math.min(36,r.width-A.x-4);return` C${A.x+o} ${A.y+(B.y-A.y)*.25} ${B.x+o} ${A.y+(B.y-A.y)*.75} ${B.x} ${B.y}`}const top=Math.min(A.y,B.y)-lift;return` C${A.x+(B.x-A.x)*.35} ${top} ${A.x+(B.x-A.x)*.65} ${top} ${B.x} ${B.y}`};
 d+=` C${P[0].x*.6} ${P[0].y-lift} ${P[0].x*.9} ${P[0].y-lift*.6} ${P[0].x} ${P[0].y}`;
