@@ -932,6 +932,13 @@ h1 em,h2 em{color:var(--gold2)}
 @media(prefers-reduced-motion:reduce){.f2-head h2 em{animation:none}}
 .f2-caps{margin-bottom:clamp(14px,3vh,30px)}.f2-pile{height:min(40svh,380px)}.f2-stage{padding-top:clamp(76px,10vh,104px)}
 @media(max-width:820px){.f2-pile{height:min(40svh,320px)}}
+/* captions: plain editorial lines, no pills or dots */
+.f2-head .ck{display:block;padding:0;border:0;border-radius:0;background:none;letter-spacing:.04em}
+.f2-cap{display:flex;align-items:center;gap:16px;padding:0;border:0;border-radius:0;background:none;font:400 clamp(18px,1.7vw,22px)/1.4 "Manrope",sans-serif;color:#c3cad2;letter-spacing:-.005em}
+.f2-cap i{width:44px;height:1px;border-radius:0;background:#ffffff55;box-shadow:none!important;animation:none!important}
+#f2c2{background:none;border:0;color:var(--gold2)}
+#f2c2 i{background:var(--gold);box-shadow:none}
+@media(max-width:820px){.f2-cap{padding:0;font-size:16px;gap:12px}.f2-cap i{width:24px}}
 /* smoother word-by-word lighting in the "why it matters" line: longer, overlapping fades */
 @supports (animation-timeline: view()){@media(prefers-reduced-motion:no-preference){
   .urgent .w{opacity:.14;animation:lit2 ease-in-out both;animation-timeline:--u;animation-range:cover calc(8% + var(--i)*1.9%) cover calc(30% + var(--i)*1.9%);will-change:opacity}
