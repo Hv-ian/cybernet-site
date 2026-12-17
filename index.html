@@ -978,6 +978,33 @@ h1 em,h2 em{color:var(--gold2)}
 .f2-badges img+img{margin-left:-16px}
 .f2-close em{display:block}
 .f2-vl i{box-shadow:none}.f2-node.on:before{box-shadow:none}
+/* home page blog: small, a fanned hand of newspaper covers */
+body:not(.pg-blog) .blog-only,body.pg-blog .home-only{display:none!important}
+body:not(.pg-blog) #blog{padding-block:clamp(56px,7vw,96px)}
+body:not(.pg-blog) #blog .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,4vw,64px);align-items:center}
+body:not(.pg-blog) #blog .bhead{display:block}
+body:not(.pg-blog) #blog .bhead h2{margin-bottom:14px}
+body:not(.pg-blog) #blog .nav2,body:not(.pg-blog) #blog .dots,body:not(.pg-blog) #blog .airmail{display:none}
+.bl-lede{margin:0 0 18px!important}
+.bl-more{display:block;margin:0 0 14px}
+.bl-ig{display:inline-flex;align-items:center;gap:10px;color:var(--mute);text-decoration:none;font-size:15px}
+.bl-ig svg{width:20px;height:20px;color:var(--gold)}
+.bl-ig:hover{color:var(--ink)}
+body:not(.pg-blog) #posts{display:flex;justify-content:center;align-items:flex-start;gap:0;margin:0;padding:30px 0 10px;overflow:visible;scroll-snap-type:none;cursor:default;min-height:380px}
+body:not(.pg-blog) #posts .post{flex:0 0 250px;width:250px;padding:12px 14px 14px;gap:6px;animation:none!important;transform-origin:50% 120%;transition:translate .45s cubic-bezier(.2,.9,.3,1.2),rotate .45s cubic-bezier(.2,.9,.3,1.2),box-shadow .3s;box-shadow:inset 0 0 0 1px #00000014,inset 0 0 60px #8a6a3a40,0 20px 40px -14px #000d}
+body:not(.pg-blog) #posts .post+.post{margin-left:-150px}
+body:not(.pg-blog) #posts .post:nth-child(1){rotate:-9deg;translate:0 22px;z-index:1}
+body:not(.pg-blog) #posts .post:nth-child(2){rotate:-3deg;translate:0 4px;z-index:2}
+body:not(.pg-blog) #posts .post:nth-child(3){rotate:3deg;translate:0 4px;z-index:3}
+body:not(.pg-blog) #posts .post:nth-child(4){rotate:9deg;translate:0 22px;z-index:4}
+body:not(.pg-blog) #posts .post:hover,body:not(.pg-blog) #posts .post:focus-visible{rotate:0deg;translate:0 -18px;z-index:9;box-shadow:inset 0 0 0 1px #00000014,inset 0 0 60px #8a6a3a40,0 34px 60px -18px #000,0 0 0 2px var(--gold)}
+body:not(.pg-blog) #posts .post .np-cols,body:not(.pg-blog) #posts .post .np-inside,body:not(.pg-blog) #posts .post .np-more,body:not(.pg-blog) #posts .post .np-line>span:last-child{display:none}
+body:not(.pg-blog) #posts .post h3{font-size:19px;line-height:1.08}
+body:not(.pg-blog) #posts .post .np-mast{font-size:19px}
+body:not(.pg-blog) #posts .post .np-fig{margin:4px 0 0}
+body:not(.pg-blog) #posts .post .np-fig figcaption,body:not(.pg-blog) #posts .post .np-fig small{display:none}
+@media(max-width:860px){body:not(.pg-blog) #blog .wrap{grid-template-columns:minmax(0,1fr)}body:not(.pg-blog) #posts{min-height:330px}body:not(.pg-blog) #posts{justify-content:center;padding-left:0}body:not(.pg-blog) #posts .post{flex-basis:160px;width:160px}body:not(.pg-blog) #posts .post+.post{margin-left:-116px}body:not(.pg-blog) #posts .post{transform-origin:50% 100%}body:not(.pg-blog) #posts .post:nth-child(1){rotate:-6deg}body:not(.pg-blog) #posts .post:nth-child(2){rotate:-2deg}body:not(.pg-blog) #posts .post:nth-child(3){rotate:2deg}body:not(.pg-blog) #posts .post:nth-child(4){rotate:6deg}body:not(.pg-blog) #posts .post h3{font-size:16px}body:not(.pg-blog) #posts .post .np-mast{font-size:15px}}
+@media(prefers-reduced-motion:reduce){body:not(.pg-blog) #posts .post{transition:none}}
 /* smoother word-by-word lighting in the "why it matters" line: longer, overlapping fades */
 @supports (animation-timeline: view()){@media(prefers-reduced-motion:no-preference){
   .urgent .w{opacity:.14;animation:lit2 ease-in-out both;animation-timeline:--u;animation-range:cover calc(8% + var(--i)*1.9%) cover calc(30% + var(--i)*1.9%);will-change:opacity}
@@ -1153,13 +1180,15 @@ app.get("/api/users/:id", async (req, res) =&gt; {
     <div class="bhead">
       <div>
         <h2>Our blog</h2>
-        <p class="lede" style="margin:0">How major breaches actually happened, and what they mean for organisations like yours. Swipe to read more.</p>
+        <p class="lede blog-only" style="margin:0">How major breaches actually happened, and what they mean for organisations like yours. Swipe to read more.</p>
+        <p class="lede home-only bl-lede">How major breaches actually happened, and what they mean for organisations like yours.</p>
+        <a class="morelink home-only bl-more" href="#/blog">Read the full Dispatch &#8594;</a>
+        <a class="bl-ig home-only" href="https://www.instagram.com/cybernetdispatch/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/></svg>A new insight every day on Instagram</a>
       </div>
       <div class="nav2"><button type="button" id="prev" aria-label="Previous post">&#8592;</button><button type="button" id="next" aria-label="Next post">&#8594;</button></div>
     </div>
     <div class="posts" id="posts" tabindex="0" aria-label="Blog posts"></div>
     <div class="dots" id="dots" aria-hidden="true"></div>
-    <a class="morelink home-only" href="#/blog">Read the full Dispatch &#8594;</a>
 
     <aside class="airmail" aria-labelledby="am-h">
       <svg class="am-fly" viewBox="0 8 100 90" aria-hidden="true"><path d="M50 14 C53.5 14 55.5 17 55.5 22 L56 30 C70 28 86 34 97 54 C86 45 70 43 58 48 L57 60 L68 92 C62 82 56 74 50 71 C44 74 38 82 32 92 L43 60 L42 48 C30 43 14 45 3 54 C14 34 30 28 44 30 L44.5 22 C44.5 17 46.5 14 50 14 Z"/></svg>

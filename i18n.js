@@ -328,7 +328,9 @@ window.I18N={
 "Subscribe now and get your own analyst.",
 "Subscribe now",
 "The best thing about us? <em>You don't need to know anything about security.</em>",
-"We take care of all of it and keep it simple for you."
+"We take care of all of it and keep it simple for you.",
+"How major breaches actually happened, and what they mean for organisations like yours.",
+"A new insight every day on Instagram"
 ],
 "es": [
 "Inicio de CyberNet",
@@ -647,7 +649,9 @@ window.I18N={
 "Suscríbase ahora y tenga su propio analista.",
 "Suscribirse ahora",
 "¿Lo mejor de nosotros? <em>No necesita saber nada de seguridad.</em>",
-"Nos ocupamos de todo y se lo ponemos fácil."
+"Nos ocupamos de todo y se lo ponemos fácil.",
+"Cómo ocurrieron realmente las grandes brechas y qué significan para organizaciones como la suya.",
+"Una idea nueva cada día en Instagram"
 ],
 "fr": [
 "Accueil CyberNet",
@@ -966,7 +970,9 @@ window.I18N={
 "Abonnez-vous maintenant et obtenez votre propre analyste.",
 "S'abonner maintenant",
 "Le meilleur chez nous ? <em>Vous n'avez rien à savoir sur la sécurité.</em>",
-"Nous nous occupons de tout et restons simples pour vous."
+"Nous nous occupons de tout et restons simples pour vous.",
+"Comment les grandes brèches se sont réellement produites, et ce qu'elles signifient pour des organisations comme la vôtre.",
+"Un nouvel éclairage chaque jour sur Instagram"
 ],
 "de": [
 "CyberNet Startseite",
@@ -1285,7 +1291,9 @@ window.I18N={
 "Jetzt abonnieren und Ihren eigenen Analysten erhalten.",
 "Jetzt abonnieren",
 "Das Beste an uns? <em>Sie müssen nichts über Sicherheit wissen.</em>",
-"Wir kümmern uns um alles und halten es für Sie einfach."
+"Wir kümmern uns um alles und halten es für Sie einfach.",
+"Wie große Sicherheitsvorfälle wirklich passiert sind und was sie für Organisationen wie Ihre bedeuten.",
+"Jeden Tag ein neuer Einblick auf Instagram"
 ],
 "pt": [
 "Página inicial da CyberNet",
@@ -1604,7 +1612,9 @@ window.I18N={
 "Subscreva agora e tenha o seu próprio analista.",
 "Subscrever agora",
 "O melhor de nós? <em>Não precisa de saber nada de segurança.</em>",
-"Tratamos de tudo e tornamos tudo simples para si."
+"Tratamos de tudo e tornamos tudo simples para si.",
+"Como as grandes violações aconteceram realmente e o que significam para organizações como a sua.",
+"Uma nova análise todos os dias no Instagram"
 ],
 "it": [
 "Home di CyberNet",
@@ -1923,7 +1933,9 @@ window.I18N={
 "Abbonatevi ora e avrete il vostro analista dedicato.",
 "Abbonati ora",
 "Il meglio di noi? <em>Non dovete sapere nulla di sicurezza.</em>",
-"Ci occupiamo di tutto e lo rendiamo semplice per voi."
+"Ci occupiamo di tutto e lo rendiamo semplice per voi.",
+"Come sono andate davvero le grandi violazioni e cosa significano per organizzazioni come la tua.",
+"Un nuovo approfondimento ogni giorno su Instagram"
 ],
 "nl": [
 "CyberNet home",
@@ -2242,7 +2254,9 @@ window.I18N={
 "Abonneer nu en krijg uw eigen analist.",
 "Nu abonneren",
 "Het beste aan ons? <em>U hoeft niets van beveiliging te weten.</em>",
-"Wij regelen alles en houden het eenvoudig voor u."
+"Wij regelen alles en houden het eenvoudig voor u.",
+"Hoe grote datalekken echt gebeurden en wat ze betekenen voor organisaties zoals de uwe.",
+"Elke dag een nieuw inzicht op Instagram"
 ],
 "ar": [
 "الصفحة الرئيسية لـ CyberNet",
@@ -2561,7 +2575,9 @@ window.I18N={
 "اشترك الآن واحصل على محلّلك الخاص.",
 "اشترك الآن",
 "أفضل ما فينا؟ <em>لا تحتاج إلى معرفة أي شيء عن الأمن.</em>",
-"نتولى كل شيء ونبقيه بسيطًا لك."
+"نتولى كل شيء ونبقيه بسيطًا لك.",
+"كيف وقعت الاختراقات الكبرى فعلًا، وماذا تعني لمؤسسات مثل مؤسستك.",
+"رؤية جديدة كل يوم على إنستغرام"
 ],
 "zh": [
 "CyberNet 首页",
@@ -2880,7 +2896,9 @@ window.I18N={
 "立即订阅，拥有您的专属分析师。",
 "立即订阅",
 "我们最大的优点？<em>您完全不需要懂安全。</em>",
-"一切交给我们，我们让它对您保持简单。"
+"一切交给我们，我们让它对您保持简单。",
+"重大数据泄露事件究竟是如何发生的，以及它们对像你这样的组织意味着什么。",
+"每天在 Instagram 上发布一条新洞察"
 ],
 "ja": [
 "CyberNet ホーム",
@@ -3199,6 +3217,8 @@ window.I18N={
 "今すぐご契約で、専任アナリストがつきます。",
 "今すぐ申し込む",
 "私たちのいちばんの強みは？<em>セキュリティの知識は一切不要です。</em>",
-"すべてお任せください。わかりやすさを大切にします。"
+"すべてお任せください。わかりやすさを大切にします。",
+"大規模な侵害が実際にどう起きたのか、そして貴社のような組織にとって何を意味するのか。",
+"Instagram で毎日新しい情報を発信中"
 ]
 };
