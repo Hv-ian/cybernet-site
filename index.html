@@ -2064,7 +2064,7 @@ const POSTS = [
   const gc=document.getElementById('globe');let G=fit(gc);
   const N=1100,pts=[];
   for(let i=0;i<N;i++){const y=1-2*(i+.5)/N,r=Math.sqrt(1-y*y),a=i*2.39996;pts.push([Math.cos(a)*r,y,Math.sin(a)*r])}
-  const home=[.35,.25,.9];{const l=Math.hypot(...home);for(let i=0;i<3;i++)home[i]/=l}
+  const home=[.5,-.35,.8];{const l=Math.hypot(...home);for(let i=0;i<3;i++)home[i]/=l}
   let rot=0,mx=0,my=0;const tilt=-.25;
   const arcs=[],flashes=[];
   function rndPt(){const u=Math.random()*2-1,a=Math.random()*6.283,r=Math.sqrt(1-u*u);return [Math.cos(a)*r,u,Math.sin(a)*r]}
@@ -2113,7 +2113,7 @@ const POSTS = [
     const l1=T('Your network');x.font='600 13px "Manrope",sans-serif';const lw=x.measureText(l1).width,off=SR+(wide?34:26),lx=hx+off+lw>w-12?hx-off-lw:hx+off;x.fillStyle=INK;x.fillText(l1,lx,hy+4);
   }
   function stepGlobe(){
-    rot=Math.sin(Date.now()/9000)*.5+mx*.4; // sway so your network stays in view
+    rot=Math.sin(Date.now()/9000)*.35+mx*.25; // sway so your network stays in view
     swA+=.05;
     for(const a of arcs){a.t+=a.sp*(a.f??1);if(a.t>=1)reset(a)}
     for(const f of hits)f.t+=.03;while(hits.length&&hits[0].t>=1)hits.shift();
