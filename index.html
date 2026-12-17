@@ -2106,7 +2106,7 @@ const POSTS = [
     x.fillStyle=GOLD;x.beginPath();x.arc(hx,hy,6,0,7);x.fill();
     /* the swallow */
     const bx=hx+Math.cos(swA)*SR,by=hy+Math.sin(swA)*SR,sz=wide?32:24,fl=1-.2*Math.abs(Math.sin(performance.now()/90));
-    x.save();x.translate(bx,by);x.rotate(swA+Math.PI);x.scale(sz/100*fl,sz/100);x.translate(-50,-52);x.shadowColor='#d2b47e';x.shadowBlur=18;x.fillStyle='#050505';x.fill(SW);x.shadowBlur=8;x.fill(SW);x.shadowBlur=0;x.lineWidth=100/sz*1.1;x.strokeStyle='rgba(236,220,180,.8)';x.stroke(SW);x.restore();
+    x.save();x.translate(bx,by);x.rotate(swA+Math.PI);x.scale(sz/100*fl,sz/100);x.translate(-50,-52);x.shadowColor='#000';x.shadowBlur=22;x.fillStyle='#050505';x.fill(SW);x.shadowBlur=10;x.fill(SW);x.shadowBlur=0;x.lineWidth=100/sz*1.1;x.strokeStyle='rgba(205,208,214,.55)';x.stroke(SW);x.restore();
     const l1=T('Your network');x.font='600 13px "Manrope",sans-serif';const lw=x.measureText(l1).width,off=SR+16,lx=hx+off+lw>w-12?hx-off-lw:hx+off;x.fillStyle=INK;x.fillText(l1,lx,hy+4);
   }
   function stepGlobe(){
