@@ -971,6 +971,13 @@ h1 em,h2 em{color:var(--gold2)}
 .f2-one p{color:#1d1916;font-weight:500}
 .f2-svg path{filter:none}
 #f2dot{fill:#e9dcc0;filter:none}
+/* closing offer: matte panel, no glowing borders, plan badges */
+.f2-who{background:#161d25;border:0;border-radius:8px;box-shadow:0 30px 60px -30px #000}
+.f2-badges{display:inline-flex;align-items:center}
+.f2-badges img{width:84px;height:84px;filter:drop-shadow(0 6px 12px #0008)}
+.f2-badges img+img{margin-left:-16px}
+.f2-close em{display:block}
+.f2-vl i{box-shadow:none}.f2-node.on:before{box-shadow:none}
 /* smoother word-by-word lighting in the "why it matters" line: longer, overlapping fades */
 @supports (animation-timeline: view()){@media(prefers-reduced-motion:no-preference){
   .urgent .w{opacity:.14;animation:lit2 ease-in-out both;animation-timeline:--u;animation-range:cover calc(8% + var(--i)*1.9%) cover calc(30% + var(--i)*1.9%);will-change:opacity}
@@ -1101,9 +1108,9 @@ h1 em,h2 em{color:var(--gold2)}
     </div>
     <div class="f2-end">
       <div class="f2-who">
-        <span class="f2-av"><svg viewBox="0 8 100 90" aria-hidden="true"><path d="M50 14 C53.5 14 55.5 17 55.5 22 L56 30 C70 28 86 34 97 54 C86 45 70 43 58 48 L57 60 L68 92 C62 82 56 74 50 71 C44 74 38 82 32 92 L43 60 L42 48 C30 43 14 45 3 54 C14 34 30 28 44 30 L44.5 22 C44.5 17 46.5 14 50 14 Z"/></svg></span>
-        <p class="f2-close">All of this keeps your company <em>ahead of the game</em>.</p>
-        <p class="f2-sub">Subscribe now and get your own analyst.</p>
+        <span class="f2-badges"><img src="badges/cybernet-badge-silver.svg" alt="Silver Protected by CyberNet badge" width="84" height="84"><img src="badges/cybernet-badge-gold.svg" alt="Gold Protected by CyberNet badge" width="84" height="84"></span>
+        <p class="f2-close">The best thing about us? <em>You don't need to know anything about security.</em></p>
+        <p class="f2-sub">We take care of all of it and keep it simple for you.</p>
         <a class="btn hot" href="#pricing">Subscribe now</a>
       </div>
     </div>

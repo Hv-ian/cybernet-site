@@ -326,7 +326,9 @@ window.I18N={
 "Planning a change to your architecture? On the Silver and Gold plans, consulting is free. Ask the person who watches your systems every day.",
 "All of this keeps your company <em>ahead of the game</em>.",
 "Subscribe now and get your own analyst.",
-"Subscribe now"
+"Subscribe now",
+"The best thing about us? <em>You don't need to know anything about security.</em>",
+"We take care of all of it and keep it simple for you."
 ],
 "es": [
 "Inicio de CyberNet",
@@ -643,7 +645,9 @@ window.I18N={
 "¿Planea un cambio en su arquitectura? En los planes Silver y Gold, la consultoría es gratuita. Pregunte a quien vigila sus sistemas cada día.",
 "Todo esto mantiene a su empresa <em>un paso por delante</em>.",
 "Suscríbase ahora y tenga su propio analista.",
-"Suscribirse ahora"
+"Suscribirse ahora",
+"¿Lo mejor de nosotros? <em>No necesita saber nada de seguridad.</em>",
+"Nos ocupamos de todo y se lo ponemos fácil."
 ],
 "fr": [
 "Accueil CyberNet",
@@ -960,7 +964,9 @@ window.I18N={
 "Vous prévoyez de modifier votre architecture ? Avec les formules Silver et Gold, le conseil est gratuit. Demandez à celui qui surveille vos systèmes chaque jour.",
 "Tout cela garde votre entreprise <em>une longueur d'avance</em>.",
 "Abonnez-vous maintenant et obtenez votre propre analyste.",
-"S'abonner maintenant"
+"S'abonner maintenant",
+"Le meilleur chez nous ? <em>Vous n'avez rien à savoir sur la sécurité.</em>",
+"Nous nous occupons de tout et restons simples pour vous."
 ],
 "de": [
 "CyberNet Startseite",
@@ -1277,7 +1283,9 @@ window.I18N={
 "Sie planen eine Änderung an Ihrer Architektur? In den Tarifen Silver und Gold ist die Beratung kostenlos. Fragen Sie die Person, die Ihre Systeme täglich überwacht.",
 "All das hält Ihr Unternehmen <em>einen Schritt voraus</em>.",
 "Jetzt abonnieren und Ihren eigenen Analysten erhalten.",
-"Jetzt abonnieren"
+"Jetzt abonnieren",
+"Das Beste an uns? <em>Sie müssen nichts über Sicherheit wissen.</em>",
+"Wir kümmern uns um alles und halten es für Sie einfach."
 ],
 "pt": [
 "Página inicial da CyberNet",
@@ -1594,7 +1602,9 @@ window.I18N={
 "Está a planear uma mudança na sua arquitetura? Nos planos Silver e Gold, a consultoria é gratuita. Pergunte a quem vigia os seus sistemas todos os dias.",
 "Tudo isto mantém a sua empresa <em>um passo à frente</em>.",
 "Subscreva agora e tenha o seu próprio analista.",
-"Subscrever agora"
+"Subscrever agora",
+"O melhor de nós? <em>Não precisa de saber nada de segurança.</em>",
+"Tratamos de tudo e tornamos tudo simples para si."
 ],
 "it": [
 "Home di CyberNet",
@@ -1911,7 +1921,9 @@ window.I18N={
 "State pianificando una modifica alla vostra architettura? Con i piani Silver e Gold la consulenza è gratuita. Chiedete a chi sorveglia i vostri sistemi ogni giorno.",
 "Tutto questo mantiene la vostra azienda <em>un passo avanti</em>.",
 "Abbonatevi ora e avrete il vostro analista dedicato.",
-"Abbonati ora"
+"Abbonati ora",
+"Il meglio di noi? <em>Non dovete sapere nulla di sicurezza.</em>",
+"Ci occupiamo di tutto e lo rendiamo semplice per voi."
 ],
 "nl": [
 "CyberNet home",
@@ -2228,7 +2240,9 @@ window.I18N={
 "Plant u een wijziging in uw architectuur? Bij de Silver- en Gold-abonnementen is advies gratis. Vraag het aan wie uw systemen elke dag bewaakt.",
 "Zo blijft uw bedrijf <em>een stap voor</em>.",
 "Abonneer nu en krijg uw eigen analist.",
-"Nu abonneren"
+"Nu abonneren",
+"Het beste aan ons? <em>U hoeft niets van beveiliging te weten.</em>",
+"Wij regelen alles en houden het eenvoudig voor u."
 ],
 "ar": [
 "الصفحة الرئيسية لـ CyberNet",
@@ -2545,7 +2559,9 @@ window.I18N={
 "هل تخطط لتغيير في بنيتك التقنية؟ في الباقتين الفضية والذهبية، الاستشارة مجانية. اسأل من يراقب أنظمتك كل يوم.",
 "كل هذا يُبقي شركتك <em>متقدّمة بخطوة</em>.",
 "اشترك الآن واحصل على محلّلك الخاص.",
-"اشترك الآن"
+"اشترك الآن",
+"أفضل ما فينا؟ <em>لا تحتاج إلى معرفة أي شيء عن الأمن.</em>",
+"نتولى كل شيء ونبقيه بسيطًا لك."
 ],
 "zh": [
 "CyberNet 首页",
@@ -2862,7 +2878,9 @@ window.I18N={
 "计划调整您的系统架构？银卡和金卡套餐均提供免费咨询。直接问每天守护您系统的那个人。",
 "这一切，让贵公司<em>始终领先一步</em>。",
 "立即订阅，拥有您的专属分析师。",
-"立即订阅"
+"立即订阅",
+"我们最大的优点？<em>您完全不需要懂安全。</em>",
+"一切交给我们，我们让它对您保持简单。"
 ],
 "ja": [
 "CyberNet ホーム",
@@ -3179,6 +3197,8 @@ window.I18N={
 "システム構成の変更をお考えですか？シルバー・ゴールドプランならご相談は無料です。毎日システムを見守る担当者にお尋ねください。",
 "これらすべてが、御社を<em>常に一歩先へ</em>導きます。",
 "今すぐご契約で、専任アナリストがつきます。",
-"今すぐ申し込む"
+"今すぐ申し込む",
+"私たちのいちばんの強みは？<em>セキュリティの知識は一切不要です。</em>",
+"すべてお任せください。わかりやすさを大切にします。"
 ]
 };
