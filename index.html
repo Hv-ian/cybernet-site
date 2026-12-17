@@ -2070,7 +2070,7 @@ const POSTS = [
   function rndPt(){const u=Math.random()*2-1,a=Math.random()*6.283,r=Math.sqrt(1-u*u);return [Math.cos(a)*r,u,Math.sin(a)*r]}
   function slerp(a,b,t){const d=Math.max(-1,Math.min(1,a[0]*b[0]+a[1]*b[1]+a[2]*b[2])),o=Math.acos(d)||1e-4,s=Math.sin(o)||1e-4,k1=Math.sin((1-t)*o)/s,k2=Math.sin(t*o)/s,lift=1+Math.sin(Math.PI*t)*.22*o;return [(a[0]*k1+b[0]*k2)*lift,(a[1]*k1+b[1]*k2)*lift,(a[2]*k1+b[2]*k2)*lift]}
   function reset(a){a.a=rndPt();a.t=0;a.bad=Math.random()<.18;a.sp=.004+Math.random()*.006}
-  for(let i=0;i<6;i++){const a={};reset(a);a.t=Math.random();arcs.push(a)}
+  for(let i=0;i<3;i++){const a={};reset(a);a.t=Math.random();arcs.push(a)}
   addEventListener('pointermove',e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5},{passive:true});
   // rotate so 'home' stays on the visible face: rotation applied to the whole globe, home rotates too
   function proj(p,cx,cy,R){let [x,y,z]=p;const c=Math.cos(rot),s=Math.sin(rot);[x,z]=[x*c+z*s,-x*s+z*c];const tl=tilt+my*.3,ct=Math.cos(tl),st=Math.sin(tl);[y,z]=[y*ct-z*st,y*st+z*ct];return [cx+x*R,cy-y*R,z]}
