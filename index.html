@@ -857,8 +857,8 @@ h1 em,h2 em{color:var(--gold2)}
 .orbit .far circle{fill:#a3434d;opacity:.45}
 .orbit .nodes circle{fill:#1b1718;stroke:#ffffff55;stroke-width:1.2}
 .orbit .nodes text{fill:#a8a8ad;font:500 12.5px "Manrope",sans-serif;text-anchor:middle}
-.orbit .nodes g{animation:lit 12s linear infinite;animation-delay:calc(var(--d)*2s - .3s)}
-@keyframes lit{0%,14%,100%{opacity:.55}4%{opacity:1}}
+.orbit .nodes g{animation:nodelit 12s linear infinite;animation-delay:calc(var(--d)*2s - .3s)}
+@keyframes nodelit{0%,14%,100%{opacity:.55}4%{opacity:1}}
 .orbit .nodes g circle{animation:litc 12s linear infinite;animation-delay:inherit}
 @keyframes litc{0%,14%,100%{fill:#1b1718;stroke:#ffffff55}4%{fill:#d2b47e;stroke:#ecdcb4}}
 .orbit text.core{fill:#ecdcb4;font:italic 400 15px "Playfair Display",Georgia,serif;text-anchor:middle}
@@ -890,6 +890,11 @@ h1 em,h2 em{color:var(--gold2)}
 }
 @media(max-width:560px){.perks li{grid-template-columns:minmax(0,1fr)}.pile span{font-size:11px;padding:6px 8px}}
 @media(prefers-reduced-motion:reduce){.pile span,.paper .ln{opacity:1!important;translate:none!important}.orbit .sat{rotate:40deg}}
+/* smoother word-by-word lighting in the "why it matters" line: longer, overlapping fades */
+@supports (animation-timeline: view()){@media(prefers-reduced-motion:no-preference){
+  .urgent .w{opacity:.14;animation:lit2 ease-in-out both;animation-timeline:--u;animation-range:cover calc(8% + var(--i)*1.9%) cover calc(30% + var(--i)*1.9%);will-change:opacity}
+  @keyframes lit2{from{opacity:.14}to{opacity:1}}
+}}
 </style>
 </head>
 <body>
