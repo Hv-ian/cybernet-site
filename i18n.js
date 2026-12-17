@@ -322,7 +322,8 @@ window.I18N={
 "We take care of our customers <em>uniquely</em>",
 "<i></i>Most providers send unclear alerts at once.",
 "<i></i>Your analyst reads it all. You get one message.",
-"One clear message"
+"One clear message",
+"Planning a change to your architecture? On the Silver and Gold plans, consulting is free. Ask the person who watches your systems every day."
 ],
 "es": [
 "Inicio de CyberNet",
@@ -635,7 +636,8 @@ window.I18N={
 "Cuidamos de nuestros clientes <em>de forma única</em>",
 "<i></i>La mayoría de los proveedores envían alertas confusas de golpe.",
 "<i></i>Su analista lo lee todo. Usted recibe un solo mensaje.",
-"Un mensaje claro"
+"Un mensaje claro",
+"¿Planea un cambio en su arquitectura? En los planes Silver y Gold, la consultoría es gratuita. Pregunte a quien vigila sus sistemas cada día."
 ],
 "fr": [
 "Accueil CyberNet",
@@ -948,7 +950,8 @@ window.I18N={
 "Nous prenons soin de nos clients <em>de façon unique</em>",
 "<i></i>La plupart des prestataires envoient des alertes confuses d'un coup.",
 "<i></i>Votre analyste lit tout. Vous recevez un seul message.",
-"Un message clair"
+"Un message clair",
+"Vous prévoyez de modifier votre architecture ? Avec les formules Silver et Gold, le conseil est gratuit. Demandez à celui qui surveille vos systèmes chaque jour."
 ],
 "de": [
 "CyberNet Startseite",
@@ -1261,7 +1264,8 @@ window.I18N={
 "Wir kümmern uns um unsere Kunden <em>wie kein anderer</em>",
 "<i></i>Die meisten Anbieter schicken unklare Warnungen auf einmal.",
 "<i></i>Ihr Analyst liest alles. Sie bekommen eine Nachricht.",
-"Eine klare Nachricht"
+"Eine klare Nachricht",
+"Sie planen eine Änderung an Ihrer Architektur? In den Tarifen Silver und Gold ist die Beratung kostenlos. Fragen Sie die Person, die Ihre Systeme täglich überwacht."
 ],
 "pt": [
 "Página inicial da CyberNet",
@@ -1574,7 +1578,8 @@ window.I18N={
 "Cuidamos dos nossos clientes <em>de forma única</em>",
 "<i></i>A maioria dos fornecedores envia alertas confusos de uma vez.",
 "<i></i>O seu analista lê tudo. Você recebe uma só mensagem.",
-"Uma mensagem clara"
+"Uma mensagem clara",
+"Está a planear uma mudança na sua arquitetura? Nos planos Silver e Gold, a consultoria é gratuita. Pergunte a quem vigia os seus sistemas todos os dias."
 ],
 "it": [
 "Home di CyberNet",
@@ -1887,7 +1892,8 @@ window.I18N={
 "Ci prendiamo cura dei nostri clienti <em>in modo unico</em>",
 "<i></i>La maggior parte dei fornitori invia avvisi poco chiari tutti insieme.",
 "<i></i>Il vostro analista legge tutto. Voi ricevete un solo messaggio.",
-"Un messaggio chiaro"
+"Un messaggio chiaro",
+"State pianificando una modifica alla vostra architettura? Con i piani Silver e Gold la consulenza è gratuita. Chiedete a chi sorveglia i vostri sistemi ogni giorno."
 ],
 "nl": [
 "CyberNet home",
@@ -2200,7 +2206,8 @@ window.I18N={
 "Wij zorgen voor onze klanten <em>als geen ander</em>",
 "<i></i>De meeste aanbieders sturen onduidelijke meldingen tegelijk.",
 "<i></i>Uw analist leest alles. U krijgt één bericht.",
-"Eén helder bericht"
+"Eén helder bericht",
+"Plant u een wijziging in uw architectuur? Bij de Silver- en Gold-abonnementen is advies gratis. Vraag het aan wie uw systemen elke dag bewaakt."
 ],
 "ar": [
 "الصفحة الرئيسية لـ CyberNet",
@@ -2513,7 +2520,8 @@ window.I18N={
 "نعتني بعملائنا <em>بطريقة فريدة</em>",
 "<i></i>معظم الشركات ترسل تنبيهات غير واضحة دفعة واحدة.",
 "<i></i>محلّلك يقرأ كل شيء. وأنت تتلقى رسالة واحدة.",
-"رسالة واحدة واضحة"
+"رسالة واحدة واضحة",
+"هل تخطط لتغيير في بنيتك التقنية؟ في الباقتين الفضية والذهبية، الاستشارة مجانية. اسأل من يراقب أنظمتك كل يوم."
 ],
 "zh": [
 "CyberNet 首页",
@@ -2826,7 +2834,8 @@ window.I18N={
 "我们以<em>独一无二</em>的方式照顾每一位客户",
 "<i></i>大多数服务商一次性发来大量含糊不清的告警。",
 "<i></i>您的分析师读完所有内容，您只收到一条消息。",
-"一条清晰的消息"
+"一条清晰的消息",
+"计划调整您的系统架构？银卡和金卡套餐均提供免费咨询。直接问每天守护您系统的那个人。"
 ],
 "ja": [
 "CyberNet ホーム",
@@ -3139,6 +3148,7 @@ window.I18N={
 "お客様一社一社を<em>特別に</em>お守りします",
 "<i></i>多くの事業者は、わかりにくいアラートを一度に送ってきます。",
 "<i></i>アナリストがすべてに目を通し、お客様に届くのは一通のメッセージだけです。",
-"明快なメッセージを一通"
+"明快なメッセージを一通",
+"システム構成の変更をお考えですか？シルバー・ゴールドプランならご相談は無料です。毎日システムを見守る担当者にお尋ねください。"
 ]
 };
