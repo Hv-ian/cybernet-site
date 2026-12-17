@@ -2095,15 +2095,10 @@ const POSTS = [
       x.fillStyle=a.bad?ROSE:INK;x.beginPath();x.arc(ex,ey,a.bad?2.6:1.8,0,7);x.fill();
     }
     if(!front)return;
-    /* shield: faint dome plus the ring the swallow keeps drawing */
-    const dome=x.createRadialGradient(hx,hy,SR*.2,hx,hy,SR);dome.addColorStop(0,'rgba(210,180,126,0)');dome.addColorStop(1,`rgba(210,180,126,${.08+shieldGlow*.22})`);x.fillStyle=dome;x.beginPath();x.arc(hx,hy,SR,0,7);x.fill();
-    x.strokeStyle=`rgba(236,220,180,${.16+shieldGlow*.35})`;x.lineWidth=1.2;x.beginPath();x.arc(hx,hy,SR,0,7);x.stroke();
-    for(let i=0;i<28;i++){const a0=swA-i*.07;x.strokeStyle=`rgba(236,220,180,${.75*(1-i/28)})`;x.lineWidth=2.4*(1-i/28)+.4;x.beginPath();x.arc(hx,hy,SR,a0-.075,a0);x.stroke()}
-    /* impacts on the shield */
-    for(const f of hits){const k=f.t,an=Math.atan2(f.y-hy,f.x-hx);x.strokeStyle=`rgba(236,220,180,${.9*(1-k)})`;x.lineWidth=2.5;x.beginPath();x.arc(hx,hy,SR,an-.35-k*.3,an+.35+k*.3);x.stroke();
-      x.strokeStyle=`rgba(210,180,126,${1-k})`;x.lineWidth=1.4;for(let i=0;i<6;i++){const d=an+(i-2.5)*.35,r0=SR+2+k*4,r1=SR+6+k*16;x.beginPath();x.moveTo(hx+Math.cos(d)*r0,hy+Math.sin(d)*r0);x.lineTo(hx+Math.cos(d)*r1,hy+Math.sin(d)*r1);x.stroke()}}
-    /* the dot */
-    x.fillStyle=GOLD;x.beginPath();x.arc(hx,hy,6,0,7);x.fill();
+    /* your network: a small, plain cluster of linked machines; the swallow circles it */
+    {const r=SR*.55,N=[[0,0],[-r,-r*.55],[r*.95,-r*.7],[r*.8,r*.75],[-r*.85,r*.6]];x.strokeStyle='rgba(205,200,190,.35)';x.lineWidth=1;x.beginPath();
+     for(let i=1;i<N.length;i++){x.moveTo(hx,hy);x.lineTo(hx+N[i][0],hy+N[i][1])}x.moveTo(hx+N[1][0],hy+N[1][1]);x.lineTo(hx+N[2][0],hy+N[2][1]);x.moveTo(hx+N[3][0],hy+N[3][1]);x.lineTo(hx+N[4][0],hy+N[4][1]);x.stroke();
+     for(let i=0;i<N.length;i++){x.fillStyle=i?'rgba(225,220,210,.85)':'#ece6da';x.fillRect(hx+N[i][0]-(i?2:3),hy+N[i][1]-(i?2:3),i?4:6,i?4:6)}}
     /* the swallow */
     const bx=hx+Math.cos(swA)*SR,by=hy+Math.sin(swA)*SR,sz=wide?32:24,fl=1-.2*Math.abs(Math.sin(performance.now()/90));
     x.save();x.translate(bx,by);x.rotate(swA+Math.PI);x.scale(sz/100*fl,sz/100);x.translate(-50,-52);x.shadowColor='#000';x.shadowBlur=22;x.fillStyle='#050505';x.fill(SW);x.shadowBlur=10;x.fill(SW);x.shadowBlur=0;x.lineWidth=100/sz*1.1;x.strokeStyle='rgba(205,208,214,.55)';x.stroke(SW);x.restore();
