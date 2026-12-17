@@ -323,7 +323,10 @@ window.I18N={
 "<i></i>Most providers send unclear alerts at once.",
 "<i></i>Your analyst reads it all. You get one message.",
 "One clear message",
-"Planning a change to your architecture? On the Silver and Gold plans, consulting is free. Ask the person who watches your systems every day."
+"Planning a change to your architecture? On the Silver and Gold plans, consulting is free. Ask the person who watches your systems every day.",
+"All of this keeps your company <em>ahead of the game</em>.",
+"Subscribe now and get your own analyst.",
+"Subscribe now"
 ],
 "es": [
 "Inicio de CyberNet",
@@ -637,7 +640,10 @@ window.I18N={
 "<i></i>La mayoría de los proveedores envían alertas confusas de golpe.",
 "<i></i>Su analista lo lee todo. Usted recibe un solo mensaje.",
 "Un mensaje claro",
-"¿Planea un cambio en su arquitectura? En los planes Silver y Gold, la consultoría es gratuita. Pregunte a quien vigila sus sistemas cada día."
+"¿Planea un cambio en su arquitectura? En los planes Silver y Gold, la consultoría es gratuita. Pregunte a quien vigila sus sistemas cada día.",
+"Todo esto mantiene a su empresa <em>un paso por delante</em>.",
+"Suscríbase ahora y tenga su propio analista.",
+"Suscribirse ahora"
 ],
 "fr": [
 "Accueil CyberNet",
@@ -951,7 +957,10 @@ window.I18N={
 "<i></i>La plupart des prestataires envoient des alertes confuses d'un coup.",
 "<i></i>Votre analyste lit tout. Vous recevez un seul message.",
 "Un message clair",
-"Vous prévoyez de modifier votre architecture ? Avec les formules Silver et Gold, le conseil est gratuit. Demandez à celui qui surveille vos systèmes chaque jour."
+"Vous prévoyez de modifier votre architecture ? Avec les formules Silver et Gold, le conseil est gratuit. Demandez à celui qui surveille vos systèmes chaque jour.",
+"Tout cela garde votre entreprise <em>une longueur d'avance</em>.",
+"Abonnez-vous maintenant et obtenez votre propre analyste.",
+"S'abonner maintenant"
 ],
 "de": [
 "CyberNet Startseite",
@@ -1265,7 +1274,10 @@ window.I18N={
 "<i></i>Die meisten Anbieter schicken unklare Warnungen auf einmal.",
 "<i></i>Ihr Analyst liest alles. Sie bekommen eine Nachricht.",
 "Eine klare Nachricht",
-"Sie planen eine Änderung an Ihrer Architektur? In den Tarifen Silver und Gold ist die Beratung kostenlos. Fragen Sie die Person, die Ihre Systeme täglich überwacht."
+"Sie planen eine Änderung an Ihrer Architektur? In den Tarifen Silver und Gold ist die Beratung kostenlos. Fragen Sie die Person, die Ihre Systeme täglich überwacht.",
+"All das hält Ihr Unternehmen <em>einen Schritt voraus</em>.",
+"Jetzt abonnieren und Ihren eigenen Analysten erhalten.",
+"Jetzt abonnieren"
 ],
 "pt": [
 "Página inicial da CyberNet",
@@ -1579,7 +1591,10 @@ window.I18N={
 "<i></i>A maioria dos fornecedores envia alertas confusos de uma vez.",
 "<i></i>O seu analista lê tudo. Você recebe uma só mensagem.",
 "Uma mensagem clara",
-"Está a planear uma mudança na sua arquitetura? Nos planos Silver e Gold, a consultoria é gratuita. Pergunte a quem vigia os seus sistemas todos os dias."
+"Está a planear uma mudança na sua arquitetura? Nos planos Silver e Gold, a consultoria é gratuita. Pergunte a quem vigia os seus sistemas todos os dias.",
+"Tudo isto mantém a sua empresa <em>um passo à frente</em>.",
+"Subscreva agora e tenha o seu próprio analista.",
+"Subscrever agora"
 ],
 "it": [
 "Home di CyberNet",
@@ -1893,7 +1908,10 @@ window.I18N={
 "<i></i>La maggior parte dei fornitori invia avvisi poco chiari tutti insieme.",
 "<i></i>Il vostro analista legge tutto. Voi ricevete un solo messaggio.",
 "Un messaggio chiaro",
-"State pianificando una modifica alla vostra architettura? Con i piani Silver e Gold la consulenza è gratuita. Chiedete a chi sorveglia i vostri sistemi ogni giorno."
+"State pianificando una modifica alla vostra architettura? Con i piani Silver e Gold la consulenza è gratuita. Chiedete a chi sorveglia i vostri sistemi ogni giorno.",
+"Tutto questo mantiene la vostra azienda <em>un passo avanti</em>.",
+"Abbonatevi ora e avrete il vostro analista dedicato.",
+"Abbonati ora"
 ],
 "nl": [
 "CyberNet home",
@@ -2207,7 +2225,10 @@ window.I18N={
 "<i></i>De meeste aanbieders sturen onduidelijke meldingen tegelijk.",
 "<i></i>Uw analist leest alles. U krijgt één bericht.",
 "Eén helder bericht",
-"Plant u een wijziging in uw architectuur? Bij de Silver- en Gold-abonnementen is advies gratis. Vraag het aan wie uw systemen elke dag bewaakt."
+"Plant u een wijziging in uw architectuur? Bij de Silver- en Gold-abonnementen is advies gratis. Vraag het aan wie uw systemen elke dag bewaakt.",
+"Zo blijft uw bedrijf <em>een stap voor</em>.",
+"Abonneer nu en krijg uw eigen analist.",
+"Nu abonneren"
 ],
 "ar": [
 "الصفحة الرئيسية لـ CyberNet",
@@ -2521,7 +2542,10 @@ window.I18N={
 "<i></i>معظم الشركات ترسل تنبيهات غير واضحة دفعة واحدة.",
 "<i></i>محلّلك يقرأ كل شيء. وأنت تتلقى رسالة واحدة.",
 "رسالة واحدة واضحة",
-"هل تخطط لتغيير في بنيتك التقنية؟ في الباقتين الفضية والذهبية، الاستشارة مجانية. اسأل من يراقب أنظمتك كل يوم."
+"هل تخطط لتغيير في بنيتك التقنية؟ في الباقتين الفضية والذهبية، الاستشارة مجانية. اسأل من يراقب أنظمتك كل يوم.",
+"كل هذا يُبقي شركتك <em>متقدّمة بخطوة</em>.",
+"اشترك الآن واحصل على محلّلك الخاص.",
+"اشترك الآن"
 ],
 "zh": [
 "CyberNet 首页",
@@ -2835,7 +2859,10 @@ window.I18N={
 "<i></i>大多数服务商一次性发来大量含糊不清的告警。",
 "<i></i>您的分析师读完所有内容，您只收到一条消息。",
 "一条清晰的消息",
-"计划调整您的系统架构？银卡和金卡套餐均提供免费咨询。直接问每天守护您系统的那个人。"
+"计划调整您的系统架构？银卡和金卡套餐均提供免费咨询。直接问每天守护您系统的那个人。",
+"这一切，让贵公司<em>始终领先一步</em>。",
+"立即订阅，拥有您的专属分析师。",
+"立即订阅"
 ],
 "ja": [
 "CyberNet ホーム",
@@ -3149,6 +3176,9 @@ window.I18N={
 "<i></i>多くの事業者は、わかりにくいアラートを一度に送ってきます。",
 "<i></i>アナリストがすべてに目を通し、お客様に届くのは一通のメッセージだけです。",
 "明快なメッセージを一通",
-"システム構成の変更をお考えですか？シルバー・ゴールドプランならご相談は無料です。毎日システムを見守る担当者にお尋ねください。"
+"システム構成の変更をお考えですか？シルバー・ゴールドプランならご相談は無料です。毎日システムを見守る担当者にお尋ねください。",
+"これらすべてが、御社を<em>常に一歩先へ</em>導きます。",
+"今すぐご契約で、専任アナリストがつきます。",
+"今すぐ申し込む"
 ]
 };
