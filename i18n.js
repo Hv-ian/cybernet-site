@@ -118,7 +118,7 @@ window.I18N={
 "Scalability and maintainability assessment",
 "Written report with a remediation step for each issue",
 "Request a review",
-"Built with AI? <em>Verify it is secure</em>",
+"Built with AI? <em>Verify its security</em>",
 "AI coding tools accelerate delivery, but they frequently introduce exposed API keys, missing authorisation checks and outdated dependencies. Our one-time review assesses your AI-built application for security weaknesses and long-term maintainability, for a fixed fee of $500.",
 "Exposed secrets",
 "Authentication",
