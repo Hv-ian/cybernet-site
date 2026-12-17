@@ -984,7 +984,7 @@ body:not(.pg-blog) #blog{padding-block:clamp(56px,7vw,96px)}
 body:not(.pg-blog) #blog .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,4vw,64px);align-items:center}
 body:not(.pg-blog) #blog .bhead{display:block}
 body:not(.pg-blog) #blog .bhead h2{margin-bottom:14px}
-body:not(.pg-blog) #blog .nav2,body:not(.pg-blog) #blog .dots,body:not(.pg-blog) #blog .airmail{display:none}
+body:not(.pg-blog) #blog .nav2,body:not(.pg-blog) #blog .dots,body:not(.pg-blog) #blog .bl-ig{display:none}
 .bl-lede{margin:0 0 18px!important}
 .bl-more{display:block;margin:0 0 14px}
 .bl-ig{display:inline-flex;align-items:center;gap:10px;color:var(--mute);text-decoration:none;font-size:15px}
@@ -1061,6 +1061,20 @@ body:not(.pg-blog) #posts .post .np-fig figcaption,body:not(.pg-blog) #posts .po
 /* focus captions arrive after the heading, never before it */
 @supports (animation-timeline:view()){@media (prefers-reduced-motion:no-preference){.f2-head h2.rv{animation-range:entry 0% cover 16%}.f2-caps{animation:capin linear both;animation-timeline:view();animation-range:cover 8% cover 18%}}}
 @keyframes capin{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+
+/* home page blog: the airmail as a thin strip under the fan */
+body:not(.pg-blog) #blog .airmail{grid-column:1/-1;margin-top:clamp(18px,3vw,34px);padding:6px;border-radius:10px;display:block}
+body:not(.pg-blog) #blog .airmail::before{inset:6px;border-radius:6px}
+body:not(.pg-blog) #blog .am-post,body:not(.pg-blog) #blog .am-fly,body:not(.pg-blog) #blog .am-txt{display:none}
+body:not(.pg-blog) #blog .am-body{display:flex;align-items:center;flex-wrap:wrap;gap:10px 22px;padding:12px 14px 12px 22px}
+body:not(.pg-blog) #blog .am-kick{margin:0;font-size:11px}
+body:not(.pg-blog) #blog .airmail h3{margin:0;font-size:clamp(20px,1.9vw,26px);flex:1 1 auto}
+body:not(.pg-blog) #blog .am-links{gap:10px}
+body:not(.pg-blog) #blog .am-stamp{padding:6px 12px 6px 10px;border-width:3px;gap:8px}
+body:not(.pg-blog) #blog .am-stamp svg{width:20px;height:20px}
+body:not(.pg-blog) #blog .am-stamp b{font-size:13.5px}
+body:not(.pg-blog) #blog .am-stamp small{font-size:11.5px}
+@media(max-width:700px){body:not(.pg-blog) #blog .am-body{padding:14px 16px;gap:8px 12px}body:not(.pg-blog) #blog .airmail h3{flex-basis:100%;font-size:21px}body:not(.pg-blog) #blog .am-links{display:flex!important;flex-direction:row!important;flex-wrap:nowrap!important;padding-bottom:0!important}body:not(.pg-blog) #blog .am-links .am-stamp{width:auto!important;flex:0 1 auto}body:not(.pg-blog) #blog .am-stamp small{display:none}}
 </style>
 </head>
 <body>
