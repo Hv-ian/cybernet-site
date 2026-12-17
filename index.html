@@ -1366,7 +1366,7 @@ html.day .thm .sun{display:none}
 html:not(.day) .thm .moon{display:none}
 .thm{display:grid;place-items:center;width:40px;height:40px;border-radius:999px;border:1px solid var(--rule);background:#ffffff0d;color:var(--ink);cursor:pointer;padding:0;transition:background .2s}
 .thm:hover{background:#ffffff1a}html.day .thm{background:#1a17140d}html.day .thm:hover{background:#1a17141a}
-@media(max-width:860px){.thm{order:1;width:32px;height:32px}.thm svg{width:16px;height:16px}}@media(max-width:520px){nav .wrap{gap:8px}.lang select{padding:0 9px}}
+@media(max-width:860px){.thm{order:3;width:32px;height:32px}.thm svg{width:16px;height:16px}}@media(max-width:520px){nav .wrap{gap:8px}.lang select{padding:0 9px}}
 html.themefade,html.themefade *{transition:background-color .5s,color .5s,border-color .5s!important}
 </style>
 </head>
@@ -1384,8 +1384,8 @@ html.themefade,html.themefade *{transition:background-color .5s,color .5s,border
       <li><a href="#/about">About us</a></li>
     </ul>
     <label class="lang"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M2 12h20M12 2c3 3.2 3 16.8 0 20M12 2c-3 3.2-3 16.8 0 20" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><select id="lang" aria-label="Language"></select></label>
-    <button type="button" class="thm" id="thm" aria-label="Switch day or night theme" title="Day / night"><svg class="sun" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg><svg class="moon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button>
     <a class="btn hot sm" href="#/contact">Speak to an analyst</a>
+    <button type="button" class="thm" id="thm" aria-label="Switch day or night theme" title="Day / night"><svg class="sun" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg><svg class="moon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button>
     <button type="button" class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="navlinks"><span></span><span></span><span></span></button>
   </div>
 <div id="prog" aria-hidden="true"></div>
