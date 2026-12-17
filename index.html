@@ -2069,7 +2069,7 @@ const POSTS = [
   const arcs=[],flashes=[];
   function rndPt(){const u=Math.random()*2-1,a=Math.random()*6.283,r=Math.sqrt(1-u*u);return [Math.cos(a)*r,u,Math.sin(a)*r]}
   function slerp(a,b,t){const d=Math.max(-1,Math.min(1,a[0]*b[0]+a[1]*b[1]+a[2]*b[2])),o=Math.acos(d)||1e-4,s=Math.sin(o)||1e-4,k1=Math.sin((1-t)*o)/s,k2=Math.sin(t*o)/s,lift=1+Math.sin(Math.PI*t)*.22*o;return [(a[0]*k1+b[0]*k2)*lift,(a[1]*k1+b[1]*k2)*lift,(a[2]*k1+b[2]*k2)*lift]}
-  function reset(a){a.q=0;a.f=1;a.pos=null;a.a=rndPt();a.t=0;a.bad=Math.random()<.18;a.sp=.0018+Math.random()*.0024}
+  function reset(a){a.q=0;a.ch=0;a.f=1;a.pos=null;a.a=rndPt();a.t=0;a.bad=Math.random()<.18;a.sp=.0018+Math.random()*.0024}
   for(let i=0;i<3;i++){const a={};reset(a);a.t=Math.random();arcs.push(a)}
   addEventListener('pointermove',e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5},{passive:true});
   // rotate so 'home' stays on the visible face: rotation applied to the whole globe, home rotates too
@@ -2105,9 +2105,9 @@ const POSTS = [
     const OR=SR+(wide?14:10),ox=hx+Math.cos(swA)*OR,oy=hy+Math.sin(swA)*OR,sz=wide?32:24,fl=1-.2*Math.abs(Math.sin(performance.now()/90));
     if(BD.x===null){BD.x=ox;BD.y=oy}
     if(!BD.tgt||!BD.tgt.q){const w=arcs.filter(a=>a.q&&a.pos).sort((p,q)=>p.q-q.q);BD.tgt=w[0]||null}
-    const tx=BD.tgt?BD.tgt.pos[0]:ox,ty=BD.tgt?BD.tgt.pos[1]:oy,k=BD.tgt?.12:.14,vx=(tx-BD.x)*k,vy=(ty-BD.y)*k;BD.x+=vx;BD.y+=vy;
+    const tx=BD.tgt?BD.tgt.pos[0]:ox,ty=BD.tgt?BD.tgt.pos[1]:oy,dd=Math.hypot(tx-BD.x,ty-BD.y)||1,stp=BD.tgt?Math.min(dd,Math.max(dd*.14,wide?8:6)):dd*.14,vx=(tx-BD.x)/dd*stp,vy=(ty-BD.y)/dd*stp;BD.x+=vx;BD.y+=vy;if(BD.tgt)BD.tgt.ch=(BD.tgt.ch||0)+1;
     const want=Math.hypot(vx,vy)>.6?Math.atan2(vy,vx)+Math.PI/2:swA+Math.PI;let da=want-BD.ang;da=Math.atan2(Math.sin(da),Math.cos(da));BD.ang+=da*.3;
-    if(BD.tgt&&Math.hypot(tx-BD.x,ty-BD.y)<9){hits.push({x:tx,y:ty,t:0,s:Math.random()*6});reset(BD.tgt);BD.tgt=null}
+    if(BD.tgt&&(Math.hypot(tx-BD.x,ty-BD.y)<12||BD.tgt.ch>120)){hits.push({x:tx,y:ty,t:0,s:Math.random()*6});reset(BD.tgt);BD.tgt=null}
     const bx=BD.x,by=BD.y;
     x.save();x.translate(bx,by);x.rotate(BD.ang);x.scale(sz/100*fl,sz/100);x.translate(-50,-52);x.shadowColor='#000';x.shadowBlur=22;x.fillStyle='#050505';x.fill(SW);x.shadowBlur=10;x.fill(SW);x.shadowBlur=0;x.lineWidth=100/sz*1.1;x.strokeStyle='rgba(205,208,214,.55)';x.stroke(SW);x.restore();
     const l1=T('Your network');x.font='600 13px "Manrope",sans-serif';const lw=x.measureText(l1).width,off=SR+(wide?34:26),lx=hx+off+lw>w-12?hx-off-lw:hx+off;x.fillStyle=INK;x.fillText(l1,lx,hy+4);
