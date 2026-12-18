@@ -1415,6 +1415,8 @@ html.day .f2-boxes span.w1>u{background:#f3eee4;color:#2f6aa3;border-left-color:
 @media(max-width:700px){.f2-path.f2on .f2-node.on:nth-of-type(n) .f2-card{translate:0 0}
  .f2-card{width:calc(100% - 46px);max-width:calc(100vw - 2*max(5vw,16px) - 46px);padding:16px 16px 18px}
  .f2-card h4{font-size:17px;margin:10px 0 4px}.f2-card p{font-size:14.5px;line-height:1.5}.f2-ico{width:32px;height:32px}}
+.ap-part{margin-top:clamp(64px,9vw,120px)}.ap-part>.wrap{padding-top:clamp(40px,5vw,64px);border-top:1px solid var(--rule)}
+.ap-part h2{font-size:clamp(30px,3.8vw,50px)}
 html.day .thm .sun{display:none}
 .lg-day{display:none!important}html.day .lg-night{display:none!important}html.day .lg-day{display:block!important}@media(max-width:520px){html.day .lg-full.lg-day{display:none!important}}@media(min-width:521px){html.day .lg-icon.lg-day{display:none!important}}
 html:not(.day) .thm .moon{display:none}
@@ -1505,24 +1507,25 @@ html.themefade,html.themefade *{transition:background-color .5s,color .5s,border
       </li>
     </ol>
   </div>
-</section>
-
-<section class="band" id="approach">
-  <div class="guide" id="guide" aria-hidden="true"><svg viewBox="0 8 100 90"><path d="M50 14 C53.5 14 55.5 17 55.5 22 L56 30 C70 28 86 34 97 54 C86 45 70 43 58 48 L57 60 L68 92 C62 82 56 74 50 71 C44 74 38 82 32 92 L43 60 L42 48 C30 43 14 45 3 54 C14 34 30 28 44 30 L44.5 22 C44.5 17 46.5 14 50 14 Z"/></svg></div>
-  <div class="wrap">
-    <div class="ap-head">
-      <h2>Context <em>before</em> intelligence</h2>
-      <p class="lede">Generic threat feeds generate volumes of alerts that do not apply to you. We begin with a detailed inventory of your environment, so every finding is assessed against the systems you actually run.</p>
+  <div class="ap-part" id="approach">
+    <div class="guide" id="guide" aria-hidden="true"><svg viewBox="0 8 100 90"><path d="M50 14 C53.5 14 55.5 17 55.5 22 L56 30 C70 28 86 34 97 54 C86 45 70 43 58 48 L57 60 L68 92 C62 82 56 74 50 71 C44 74 38 82 32 92 L43 60 L42 48 C30 43 14 45 3 54 C14 34 30 28 44 30 L44.5 22 C44.5 17 46.5 14 50 14 Z"/></svg></div>
+    <div class="wrap">
+      <div class="ap-head">
+        <h2>Context <em>before</em> intelligence</h2>
+        <p class="lede">Generic threat feeds generate volumes of alerts that do not apply to you. We begin with a detailed inventory of your environment, so every finding is assessed against the systems you actually run.</p>
+      </div>
+        <div class="steps ap-steps" id="apsteps">
+        <div class="step"><span>Map</span><div><h3>Attack surface discovery</h3><p>We document your external network: connected devices, how they communicate, the languages and frameworks in use, and the version and patch level of each.</p></div></div>
+        <div class="step"><span>Watch</span><div><h3>Continuous monitoring</h3><p>Our analysts track newly disclosed vulnerabilities, dark web activity and threat intelligence feeds, supported by automated tooling that runs around the clock.</p></div></div>
+        <div class="step human"><span>Verify</span><div><h3>Analyst verification</h3><p>An analyst reviews every finding against your environment and determines whether it is genuinely exploitable in your infrastructure. Nothing is reported without that judgement.</p></div></div>
+        <div class="step"><span>Report</span><div><h3>Reporting and guidance</h3><p>A monthly intelligence report of relevant threats and recommended improvements, with detailed remediation and architecture guidance on the Intelligence and Guided Fixes plan.</p></div></div>
+      </div>
+  
     </div>
-      <div class="steps ap-steps" id="apsteps">
-      <div class="step"><span>Map</span><div><h3>Attack surface discovery</h3><p>We document your external network: connected devices, how they communicate, the languages and frameworks in use, and the version and patch level of each.</p></div></div>
-      <div class="step"><span>Watch</span><div><h3>Continuous monitoring</h3><p>Our analysts track newly disclosed vulnerabilities, dark web activity and threat intelligence feeds, supported by automated tooling that runs around the clock.</p></div></div>
-      <div class="step human"><span>Verify</span><div><h3>Analyst verification</h3><p>An analyst reviews every finding against your environment and determines whether it is genuinely exploitable in your infrastructure. Nothing is reported without that judgement.</p></div></div>
-      <div class="step"><span>Report</span><div><h3>Reporting and guidance</h3><p>A monthly intelligence report of relevant threats and recommended improvements, with detailed remediation and architecture guidance on the Intelligence and Guided Fixes plan.</p></div></div>
-    </div>
-
   </div>
 </section>
+
+
 
 <section class="band fronts" id="fronts">
   <div class="wrap">
