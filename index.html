@@ -2341,14 +2341,19 @@ const POSTS = [
   function drawGlobe(){
     const {x,w,h}=G;const dy=INK!=='#f5f5f5',RC=(r,gg,bb)=>dy?'45,110,175':r+','+gg+','+bb;x.clearRect(0,0,w,h);
     const wide=w>860,band=!wide&&h<w*1.1,R=wide?Math.min(h*.4,w*.3):band?Math.min(w*.36,h*.43):Math.min(w*.55,h*.26),cx=wide?w*.7:band?w*.44:w*.55,cy=wide?h*.46:band?h*.5:h*.27;
-    const g=x.createRadialGradient(cx,cy,Math.max(0,R*.2),cx,cy,Math.max(1,R*1.6));g.addColorStop(0,dy?'#5aa0d714':'#a3434d1a');g.addColorStop(1,dy?'#5aa0d700':'#a3434d00');x.fillStyle=g;x.beginPath();x.arc(cx,cy,R*1.6,0,7);x.fill();
-    x.strokeStyle='rgba('+RC(227,52,68)+',.15)';x.lineWidth=1;x.beginPath();x.arc(cx,cy,R,0,7);x.stroke();
-    /* sketched Earth: faint pencil grid, then coastlines drawn twice with a slight wobble */
+    /* pen sketch: a loose hand-drawn outline, hatched shadow, ink coastlines */
+    const ink=al=>'rgba('+RC(235,60,75)+','+al+')';x.lineCap='round';x.lineJoin='round';
+    for(let p=0;p<3;p++){x.strokeStyle=ink(p?.14:.34);x.lineWidth=p?.8:1.4;x.beginPath();const st=p*2.1+.4;
+      for(let i=0;i<=130;i++){const t=st+(6.2832+.22)*i/130,rr=R*(1+JIT[(p*500+i*3)&4095]*.016+(p-1)*.007),X=cx+Math.cos(t)*rr+p*.7,Y=cy+Math.sin(t)*rr-p*.5;i?x.lineTo(X,Y):x.moveTo(X,Y)}x.stroke()}
+    const hatch=(ox,oy,al,ang,gap,k0)=>{x.save();x.beginPath();x.arc(cx,cy,R*.985,0,7);x.arc(cx+ox,cy+oy,R*1.02,0,7,true);x.clip('evenodd');
+      x.strokeStyle=ink(al);x.lineWidth=.8;const c=Math.cos(ang),s2=Math.sin(ang);x.beginPath();
+      for(let d=-R*1.1,k=k0;d<=R*1.1;d+=gap,k++){const j=JIT[k&4095]*gap*.5,px=cx-s2*(d+j),py=cy+c*(d+j),L=R*1.1,w2=JIT[(k*7)&4095]*.06;
+        x.moveTo(px-c*L,py-s2*L);x.lineTo(px+c*L+w2*R,py+s2*L)}x.stroke();x.restore()};
+    hatch(-R*.26,-R*.3,.24,-.8,R/34,11);hatch(-R*.52,-R*.56,.2,.75,R/30,900);
     const line=(pl,j,amp)=>{let on=false,k=j;x.beginPath();for(const q of pl){const [px,py,z]=proj(q,cx,cy,R);k=(k+1)&4095;if(z<0){on=false;continue}const ox=JIT[k]*amp,oy=JIT[(k+97)&4095]*amp;on?x.lineTo(px+ox,py+oy):x.moveTo(px+ox,py+oy);on=true}x.stroke()};
-    x.lineCap='round';x.lineJoin='round';
-    x.strokeStyle='rgba('+RC(227,52,68)+',.06)';x.lineWidth=1;GRAT.forEach((g,i)=>line(g,i*31,.6));
-    x.strokeStyle='rgba('+RC(235,60,75)+',.32)';x.lineWidth=1.1;COAST.forEach((c,i)=>line(c,i*53,.8));
-    x.strokeStyle='rgba('+RC(235,60,75)+',.12)';x.lineWidth=.8;COAST.forEach((c,i)=>line(c,i*53+1500,2.2));
+    x.setLineDash([5,6]);x.strokeStyle=ink(.09);x.lineWidth=.8;GRAT.forEach((g,i)=>line(g,i*31,.5));x.setLineDash([]);
+    x.strokeStyle=ink(.42);x.lineWidth=1.25;COAST.forEach((c,i)=>line(c,i*53,.6));
+    x.strokeStyle=ink(.17);x.lineWidth=.7;COAST.forEach((c,i)=>line(c,i*53+1500,1.9));
     const [hx,hy,hz]=proj(home,cx,cy,R);const front=hz>-.1,SR=wide?20:15;HP={x:hx,y:hy,r:SR,ok:front};
     for(const a of arcs){
       let head=a.t;
