@@ -1370,7 +1370,7 @@ html.day .why-link .net,html.day .why-li .net{background-image:linear-gradient(1
 .why-link:hover{color:var(--ink);opacity:.85}
 @media(min-width:861px){.why-li{display:none!important}}
 nav.open ul#navlinks li:nth-child(7){transition-delay:.54s}
-#why-cybernet{scroll-margin-top:64px}
+#why-cybernet{scroll-margin-top:64px;position:relative;overflow-x:clip}
 /* approach: four steps across the full width, revealed one after another */
 .ap-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,80px);align-items:end}
 .ap-head .lede{margin:0 0 .6em}
@@ -1415,7 +1415,9 @@ html.day .f2-boxes span.w1>u{background:#f3eee4;color:#2f6aa3;border-left-color:
 @media(max-width:700px){.f2-path.f2on .f2-node.on:nth-of-type(n) .f2-card{translate:0 0}
  .f2-card{width:calc(100% - 46px);max-width:calc(100vw - 2*max(5vw,16px) - 46px);padding:16px 16px 18px}
  .f2-card h4{font-size:17px;margin:10px 0 4px}.f2-card p{font-size:14.5px;line-height:1.5}.f2-ico{width:32px;height:32px}}
-.ap-part{margin-top:clamp(64px,9vw,120px)}.ap-part>.wrap{padding-top:clamp(40px,5vw,64px);border-top:1px solid var(--rule)}
+.ap-part{margin-top:clamp(44px,6vw,72px)}.ap-part>.wrap{padding:0;border:0}
+.ap-sub{align-items:baseline}.ap-k{font:600 22px/1.25 "Manrope",sans-serif;margin:0}.ap-k em{font-style:normal;color:var(--gold)}.ap-lede{margin:0;color:var(--mute);font-size:15.5px;max-width:60ch}
+.ap-part .ap-steps{margin-top:22px}
 .ap-part h2{font-size:clamp(30px,3.8vw,50px)}
 html.day .thm .sun{display:none}
 .lg-day{display:none!important}html.day .lg-night{display:none!important}html.day .lg-day{display:block!important}@media(max-width:520px){html.day .lg-full.lg-day{display:none!important}}@media(min-width:521px){html.day .lg-icon.lg-day{display:none!important}}
@@ -1469,6 +1471,7 @@ html.themefade,html.themefade *{transition:background-color .5s,color .5s,border
 <div class="marq cmarq" id="creds" aria-label="Certifications"></div>
 
 <section class="band" id="why-cybernet" aria-labelledby="why-h">
+  <div class="guide" id="guide" aria-hidden="true"><svg viewBox="0 8 100 90"><path d="M50 14 C53.5 14 55.5 17 55.5 22 L56 30 C70 28 86 34 97 54 C86 45 70 43 58 48 L57 60 L68 92 C62 82 56 74 50 71 C44 74 38 82 32 92 L43 60 L42 48 C30 43 14 45 3 54 C14 34 30 28 44 30 L44.5 22 C44.5 17 46.5 14 50 14 Z"/></svg></div>
   <div class="wrap">
     <div class="wy-head">
       <h2 id="why-h">Why <em>CyberNet?</em></h2>
@@ -1508,11 +1511,10 @@ html.themefade,html.themefade *{transition:background-color .5s,color .5s,border
     </ol>
   </div>
   <div class="ap-part" id="approach">
-    <div class="guide" id="guide" aria-hidden="true"><svg viewBox="0 8 100 90"><path d="M50 14 C53.5 14 55.5 17 55.5 22 L56 30 C70 28 86 34 97 54 C86 45 70 43 58 48 L57 60 L68 92 C62 82 56 74 50 71 C44 74 38 82 32 92 L43 60 L42 48 C30 43 14 45 3 54 C14 34 30 28 44 30 L44.5 22 C44.5 17 46.5 14 50 14 Z"/></svg></div>
     <div class="wrap">
-      <div class="ap-head">
-        <h2>Context <em>before</em> intelligence</h2>
-        <p class="lede">Generic threat feeds generate volumes of alerts that do not apply to you. We begin with a detailed inventory of your environment, so every finding is assessed against the systems you actually run.</p>
+      <div class="ap-head ap-sub">
+        <h3 class="ap-k">Context <em>before</em> intelligence</h3>
+        <p class="ap-lede">Generic threat feeds generate volumes of alerts that do not apply to you. We begin with a detailed inventory of your environment, so every finding is assessed against the systems you actually run.</p>
       </div>
         <div class="steps ap-steps" id="apsteps">
         <div class="step"><span>Map</span><div><h3>Attack surface discovery</h3><p>We document your external network: connected devices, how they communicate, the languages and frameworks in use, and the version and patch level of each.</p></div></div>
@@ -2648,7 +2650,7 @@ new IntersectionObserver((es,o)=>{es.forEach(e=>{if(e.isIntersecting){place();a.
 <script>
 /* guide swallow: one slow glide across the whole "Context before intelligence" section.
    Enters at the left as the section arrives, drifts right while you read, exits right as you leave; reverses on scroll up. */
-(()=>{const sec=document.getElementById('approach'),bird=document.getElementById('guide');if(!sec||!bird)return;
+(()=>{const sec=document.getElementById('why-cybernet'),bird=document.getElementById('guide');if(!sec||!bird)return;
 if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
 let x=null,y=null,rot=90,vis=false,idle=0,pt=0;
 function loop(now){const dt=pt?Math.min(50,now-pt):16;pt=now;const R=sec.getBoundingClientRect(),vh=innerHeight,W=sec.clientWidth;
