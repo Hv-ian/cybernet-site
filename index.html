@@ -2690,19 +2690,20 @@ requestAnimationFrame(loop)})();
     c1.classList.toggle('on',p<.42);c2.classList.toggle('on',p>=.42);
     const bb=ease(cl((p-.87)/.12));pb.style.strokeDashoffset=L.pb*(1-bb);
     fill.parentNode.style.setProperty('--q',q.toFixed(4));
+    const en=path.querySelector('.f2-end');en.classList.toggle('on',q>.97);
   }
   function measure(){
     const r=f2.getBoundingClientRect();tp=cl(-r.top/(r.height-innerHeight));
     const pr=path.getBoundingClientRect(),vl=fill.parentNode.getBoundingClientRect();tq=cl((innerHeight*.62-vl.top)/vl.height);
     const lineY=vl.top+vl.height*tq;
     path.querySelectorAll('.f2-node').forEach(n=>{const nr=n.getBoundingClientRect();n.classList.toggle('on',lineY>nr.top+nr.height/2-4)});
-    const end=path.querySelector('.f2-end');end.classList.toggle('on',tq>.985||end.getBoundingClientRect().top<innerHeight*.7);
   }
-  function tick(){sp+=(tp-sp)*.14;sq+=(tq-sq)*.16;draw(sp,sq);if(Math.abs(tp-sp)>.0005||Math.abs(tq-sq)>.0005)raf=requestAnimationFrame(tick);else{sp=tp;sq=tq;draw(sp,sq);raf=0}}
+  function tick(){sp+=(tp-sp)*.14;sq+=(tq-sq)*.1;draw(sp,sq);if(Math.abs(tp-sp)>.0005||Math.abs(tq-sq)>.0005)raf=requestAnimationFrame(tick);else{sp=tp;sq=tq;draw(sp,sq);raf=0}}
   function onScroll(){measure();if(!raf)raf=requestAnimationFrame(tick)}
   if(still||!('getTotalLength' in pa)){f2.classList.remove('f2on');cnt.textContent=N;const st=()=>{layout();B.forEach((b,i)=>{const o=base[i];if(o)b.style.transform=`translate(${o.x}px,${o.y}px) rotate(${o.r}deg)`})};st();addEventListener('resize',st);return}
   f2.classList.add('f2on');path.classList.add('f2on');
-  const boot=()=>{layout();measure();sp=tp;sq=tq;draw(sp,sq)};
+  const fitLine=()=>{const en=path.querySelector('.f2-end');fill.parentNode.style.bottom=Math.max(0,path.offsetHeight-en.offsetTop-24)+'px'};addEventListener('resize',fitLine);
+  const boot=()=>{fitLine();layout();measure();sp=tp;sq=tq;draw(sp,sq)};
   boot();(document.fonts&&document.fonts.ready||Promise.resolve()).then(boot);
   addEventListener('scroll',onScroll,{passive:true});
   let rt;addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(()=>{layout();onScroll()},120)});
