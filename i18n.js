@@ -353,7 +353,10 @@ window.I18N={
 "<b>Are you a developer with no time for security?</b> Get your website reviewed for just $500, with a detailed explanation and clear guidance on what to change or add to keep it secure.",
 "This is only the surface. <em>Our review goes much deeper than what we list here.</em>",
 "We close the gap of unclear communication, so security is easy to understand for everyone.",
-"CyberNet began as a startup built on our founder’s thesis at Vrije Universiteit Amsterdam. It asked whether open, community sources could stand in for EPSS, the closed industry standard for predicting which vulnerabilities attackers will exploit. By reading what Telegram, Reddit, Hacker News, Exploit DB and security news said about nearly 10,000 vulnerabilities, the model matched EPSS’s risk rating 90% of the time, without any of its proprietary data. That research still powers how we watch over you."
+"CyberNet began as a startup built on our founder’s thesis at Vrije Universiteit Amsterdam. It asked whether open, community sources could stand in for EPSS, the closed industry standard for predicting which vulnerabilities attackers will exploit. By reading what Telegram, Reddit, Hacker News, Exploit DB and security news said about nearly 10,000 vulnerabilities, the model matched EPSS’s risk rating 90% of the time, without any of its proprietary data. That research still powers how we watch over you.",
+"Why CyberNet?",
+"Why <em>CyberNet?</em>",
+"More on why businesses choose CyberNet is coming here soon."
 ],
 "es": [
 "Inicio de CyberNet",
@@ -697,7 +700,10 @@ window.I18N={
 "<b>¿Es desarrollador y no tiene tiempo para la seguridad?</b> Haga revisar su sitio web por solo $500, con una explicación detallada y una guía clara de qué cambiar o añadir para mantenerlo seguro.",
 "Esto es solo la superficie. <em>Nuestra revisión va mucho más allá de lo que mostramos aquí.</em>",
 "Cerramos la brecha de la comunicación confusa para que la seguridad sea fácil de entender para todos.",
-"CyberNet nació como una startup basada en la tesis de nuestro fundador en la Vrije Universiteit Amsterdam. La pregunta era si fuentes abiertas y comunitarias podían sustituir a EPSS, el estándar cerrado del sector para predecir qué vulnerabilidades explotarán los atacantes. Analizando lo que Telegram, Reddit, Hacker News, Exploit DB y la prensa de seguridad decían sobre casi 10.000 vulnerabilidades, el modelo coincidió con la calificación de riesgo de EPSS el 90% de las veces, sin ninguno de sus datos propietarios. Esa investigación sigue impulsando cómo velamos por usted."
+"CyberNet nació como una startup basada en la tesis de nuestro fundador en la Vrije Universiteit Amsterdam. La pregunta era si fuentes abiertas y comunitarias podían sustituir a EPSS, el estándar cerrado del sector para predecir qué vulnerabilidades explotarán los atacantes. Analizando lo que Telegram, Reddit, Hacker News, Exploit DB y la prensa de seguridad decían sobre casi 10.000 vulnerabilidades, el modelo coincidió con la calificación de riesgo de EPSS el 90% de las veces, sin ninguno de sus datos propietarios. Esa investigación sigue impulsando cómo velamos por usted.",
+"¿Por qué CyberNet?",
+"¿Por qué <em>CyberNet?</em>",
+"Pronto encontrarás aquí más sobre por qué las empresas eligen CyberNet."
 ],
 "fr": [
 "Accueil CyberNet",
@@ -1041,7 +1047,10 @@ window.I18N={
 "<b>Développeur sans temps pour la sécurité ?</b> Faites examiner votre site web pour seulement 500 $, avec une explication détaillée et des conseils clairs sur ce qu’il faut modifier ou ajouter pour le sécuriser.",
 "Ce n’est que la surface. <em>Notre revue va bien plus loin que ce que nous listons ici.</em>",
 "Nous comblons le fossé de la communication floue, pour que la sécurité soit facile à comprendre pour tous.",
-"CyberNet est née comme une startup fondée sur la thèse de notre fondateur à la Vrije Universiteit Amsterdam. La question : des sources ouvertes et communautaires peuvent-elles remplacer EPSS, la norme fermée du secteur pour prédire quelles vulnérabilités les attaquants exploiteront ? En analysant ce que Telegram, Reddit, Hacker News, Exploit DB et la presse spécialisée disaient de près de 10 000 vulnérabilités, le modèle a retrouvé le niveau de risque d’EPSS dans 90 % des cas, sans aucune de ses données propriétaires. Cette recherche guide toujours la façon dont nous veillons sur vous."
+"CyberNet est née comme une startup fondée sur la thèse de notre fondateur à la Vrije Universiteit Amsterdam. La question : des sources ouvertes et communautaires peuvent-elles remplacer EPSS, la norme fermée du secteur pour prédire quelles vulnérabilités les attaquants exploiteront ? En analysant ce que Telegram, Reddit, Hacker News, Exploit DB et la presse spécialisée disaient de près de 10 000 vulnérabilités, le modèle a retrouvé le niveau de risque d’EPSS dans 90 % des cas, sans aucune de ses données propriétaires. Cette recherche guide toujours la façon dont nous veillons sur vous.",
+"Pourquoi CyberNet ?",
+"Pourquoi <em>CyberNet ?</em>",
+"Vous trouverez bientôt ici pourquoi les entreprises choisissent CyberNet."
 ],
 "de": [
 "CyberNet Startseite",
@@ -1385,7 +1394,10 @@ window.I18N={
 "<b>Sie sind Entwickler und haben keine Zeit für Sicherheit?</b> Lassen Sie Ihre Website für nur $500 prüfen, mit einer ausführlichen Erklärung und klaren Hinweisen, was Sie ändern oder ergänzen sollten, um sie sicher zu halten.",
 "Das ist nur die Oberfläche. <em>Unsere Prüfung geht viel tiefer als das, was wir hier aufführen.</em>",
 "Wir schließen die Lücke unklarer Kommunikation, damit Sicherheit für alle leicht verständlich ist.",
-"CyberNet begann als Startup auf Grundlage der Abschlussarbeit unseres Gründers an der Vrije Universiteit Amsterdam. Die Frage war, ob offene Community-Quellen EPSS ersetzen können, den geschlossenen Branchenstandard zur Vorhersage, welche Schwachstellen Angreifer ausnutzen. Anhand dessen, was Telegram, Reddit, Hacker News, Exploit DB und Sicherheitsnachrichten über fast 10.000 Schwachstellen schrieben, traf das Modell die Risikoeinstufung von EPSS in 90 % der Fälle, ohne dessen proprietäre Daten. Diese Forschung bestimmt bis heute, wie wir über Sie wachen."
+"CyberNet begann als Startup auf Grundlage der Abschlussarbeit unseres Gründers an der Vrije Universiteit Amsterdam. Die Frage war, ob offene Community-Quellen EPSS ersetzen können, den geschlossenen Branchenstandard zur Vorhersage, welche Schwachstellen Angreifer ausnutzen. Anhand dessen, was Telegram, Reddit, Hacker News, Exploit DB und Sicherheitsnachrichten über fast 10.000 Schwachstellen schrieben, traf das Modell die Risikoeinstufung von EPSS in 90 % der Fälle, ohne dessen proprietäre Daten. Diese Forschung bestimmt bis heute, wie wir über Sie wachen.",
+"Warum CyberNet?",
+"Warum <em>CyberNet?</em>",
+"Warum Unternehmen sich für CyberNet entscheiden, erfahren Sie hier bald."
 ],
 "pt": [
 "Página inicial da CyberNet",
@@ -1729,7 +1741,10 @@ window.I18N={
 "<b>É programador e não tem tempo para a segurança?</b> Mande rever o seu site por apenas $500, com uma explicação detalhada e orientação clara sobre o que mudar ou acrescentar para o manter seguro.",
 "Isto é apenas a superfície. <em>A nossa revisão vai muito além do que listamos aqui.</em>",
 "Fechamos a lacuna da comunicação pouco clara, para que a segurança seja fácil de entender para todos.",
-"A CyberNet começou como uma startup baseada na tese do nosso fundador na Vrije Universiteit Amsterdam. A pergunta era se fontes abertas e comunitárias podiam substituir o EPSS, o padrão fechado do setor para prever que vulnerabilidades os atacantes vão explorar. Ao analisar o que o Telegram, o Reddit, o Hacker News, o Exploit DB e as notícias de segurança diziam sobre quase 10 000 vulnerabilidades, o modelo coincidiu com a classificação de risco do EPSS em 90% dos casos, sem nenhum dos seus dados proprietários. Essa investigação continua a orientar a forma como cuidamos de si."
+"A CyberNet começou como uma startup baseada na tese do nosso fundador na Vrije Universiteit Amsterdam. A pergunta era se fontes abertas e comunitárias podiam substituir o EPSS, o padrão fechado do setor para prever que vulnerabilidades os atacantes vão explorar. Ao analisar o que o Telegram, o Reddit, o Hacker News, o Exploit DB e as notícias de segurança diziam sobre quase 10 000 vulnerabilidades, o modelo coincidiu com a classificação de risco do EPSS em 90% dos casos, sem nenhum dos seus dados proprietários. Essa investigação continua a orientar a forma como cuidamos de si.",
+"Porquê a CyberNet?",
+"Porquê a <em>CyberNet?</em>",
+"Em breve, mais aqui sobre porque as empresas escolhem a CyberNet."
 ],
 "it": [
 "Home di CyberNet",
@@ -2073,7 +2088,10 @@ window.I18N={
 "<b>Sei uno sviluppatore senza tempo per la sicurezza?</b> Fai revisionare il tuo sito web per soli $500, con una spiegazione dettagliata e indicazioni chiare su cosa cambiare o aggiungere per mantenerlo sicuro.",
 "Questa è solo la superficie. <em>La nostra revisione va molto più a fondo di quanto elenchiamo qui.</em>",
 "Colmiamo il divario della comunicazione poco chiara, perché la sicurezza sia facile da capire per tutti.",
-"CyberNet è nata come startup basata sulla tesi del nostro fondatore alla Vrije Universiteit Amsterdam. La domanda era se fonti aperte e comunitarie potessero sostituire EPSS, lo standard chiuso del settore per prevedere quali vulnerabilità sfrutteranno gli attaccanti. Analizzando ciò che Telegram, Reddit, Hacker News, Exploit DB e le notizie di sicurezza dicevano su quasi 10.000 vulnerabilità, il modello ha coinciso con la valutazione del rischio di EPSS nel 90% dei casi, senza nessuno dei suoi dati proprietari. Quella ricerca guida ancora il modo in cui vegliamo su di voi."
+"CyberNet è nata come startup basata sulla tesi del nostro fondatore alla Vrije Universiteit Amsterdam. La domanda era se fonti aperte e comunitarie potessero sostituire EPSS, lo standard chiuso del settore per prevedere quali vulnerabilità sfrutteranno gli attaccanti. Analizzando ciò che Telegram, Reddit, Hacker News, Exploit DB e le notizie di sicurezza dicevano su quasi 10.000 vulnerabilità, il modello ha coinciso con la valutazione del rischio di EPSS nel 90% dei casi, senza nessuno dei suoi dati proprietari. Quella ricerca guida ancora il modo in cui vegliamo su di voi.",
+"Perché CyberNet?",
+"Perché <em>CyberNet?</em>",
+"Presto qui troverai perché le aziende scelgono CyberNet."
 ],
 "nl": [
 "CyberNet home",
@@ -2417,7 +2435,10 @@ window.I18N={
 "<b>Bent u ontwikkelaar zonder tijd voor beveiliging?</b> Laat uw website reviewen voor slechts $500, met een uitgebreide uitleg en duidelijke aanwijzingen over wat u moet aanpassen of toevoegen om hem veilig te houden.",
 "Dit is slechts de oppervlakte. <em>Onze review gaat veel dieper dan wat we hier noemen.</em>",
 "Wij dichten de kloof van onduidelijke communicatie, zodat beveiliging voor iedereen makkelijk te begrijpen is.",
-"CyberNet begon als startup op basis van de scriptie van onze oprichter aan de Vrije Universiteit Amsterdam. De vraag was of open, door de community gedreven bronnen EPSS konden vervangen, de gesloten standaard in de sector om te voorspellen welke kwetsbaarheden aanvallers zullen misbruiken. Door te lezen wat Telegram, Reddit, Hacker News, Exploit DB en beveiligingsnieuws over bijna 10.000 kwetsbaarheden zeiden, kwam het model in 90% van de gevallen overeen met de risicobeoordeling van EPSS, zonder enige van diens eigen data. Dat onderzoek bepaalt nog steeds hoe wij over u waken."
+"CyberNet begon als startup op basis van de scriptie van onze oprichter aan de Vrije Universiteit Amsterdam. De vraag was of open, door de community gedreven bronnen EPSS konden vervangen, de gesloten standaard in de sector om te voorspellen welke kwetsbaarheden aanvallers zullen misbruiken. Door te lezen wat Telegram, Reddit, Hacker News, Exploit DB en beveiligingsnieuws over bijna 10.000 kwetsbaarheden zeiden, kwam het model in 90% van de gevallen overeen met de risicobeoordeling van EPSS, zonder enige van diens eigen data. Dat onderzoek bepaalt nog steeds hoe wij over u waken.",
+"Waarom CyberNet?",
+"Waarom <em>CyberNet?</em>",
+"Binnenkort lees je hier meer over waarom bedrijven voor CyberNet kiezen."
 ],
 "ar": [
 "الصفحة الرئيسية لـ CyberNet",
@@ -2761,7 +2782,10 @@ window.I18N={
 "<b>هل أنت مطوّر لا يملك الوقت للأمن؟</b> احصل على مراجعة لموقعك مقابل 500 دولار فقط، مع شرح مفصّل وإرشادات واضحة حول ما يجب تغييره أو إضافته للحفاظ على أمانه.",
 "هذا مجرد السطح. <em>مراجعتنا تتعمّق أكثر بكثير مما نذكره هنا.</em>",
 "نسدّ فجوة التواصل غير الواضح، لتصبح الحماية سهلة الفهم للجميع.",
-"بدأت CyberNet كشركة ناشئة قائمة على أطروحة مؤسسنا في جامعة فريجي أمستردام. كان السؤال: هل يمكن لمصادر مفتوحة يقودها المجتمع أن تحلّ محل EPSS، المعيار المغلق في المجال للتنبؤ بالثغرات التي سيستغلها المهاجمون؟ ومن خلال قراءة ما قالته Telegram وReddit وHacker News وExploit DB والأخبار الأمنية عن نحو 10,000 ثغرة، طابق النموذج تصنيف المخاطر في EPSS بنسبة 90% من الحالات، دون أي من بياناته الخاصة. ولا يزال هذا البحث يوجّه طريقة حمايتنا لك."
+"بدأت CyberNet كشركة ناشئة قائمة على أطروحة مؤسسنا في جامعة فريجي أمستردام. كان السؤال: هل يمكن لمصادر مفتوحة يقودها المجتمع أن تحلّ محل EPSS، المعيار المغلق في المجال للتنبؤ بالثغرات التي سيستغلها المهاجمون؟ ومن خلال قراءة ما قالته Telegram وReddit وHacker News وExploit DB والأخبار الأمنية عن نحو 10,000 ثغرة، طابق النموذج تصنيف المخاطر في EPSS بنسبة 90% من الحالات، دون أي من بياناته الخاصة. ولا يزال هذا البحث يوجّه طريقة حمايتنا لك.",
+"لماذا CyberNet؟",
+"لماذا <em>CyberNet؟</em>",
+"قريبًا ستجد هنا المزيد عن سبب اختيار الشركات لـ CyberNet."
 ],
 "zh": [
 "CyberNet 首页",
@@ -3105,7 +3129,10 @@ window.I18N={
 "<b>您是没时间顾及安全的开发者吗？</b>只需 500 美元即可审查您的网站，并附上详细说明和清晰指导，告诉您需要修改或添加什么来保障安全。",
 "这只是表面。<em>我们的审查远比这里列出的更深入。</em>",
 "我们弥合沟通不清的鸿沟，让每个人都能轻松理解安全。",
-"CyberNet 起步于一家初创公司，源自我们创始人在阿姆斯特丹自由大学的毕业论文。论文探讨开放的社区来源能否替代 EPSS——业界用于预测攻击者会利用哪些漏洞的封闭标准。通过分析 Telegram、Reddit、Hacker News、Exploit DB 和安全新闻对近 10,000 个漏洞的讨论，该模型在 90% 的情况下与 EPSS 的风险评级一致，且未使用其任何专有数据。这项研究至今仍是我们守护您的基础。"
+"CyberNet 起步于一家初创公司，源自我们创始人在阿姆斯特丹自由大学的毕业论文。论文探讨开放的社区来源能否替代 EPSS——业界用于预测攻击者会利用哪些漏洞的封闭标准。通过分析 Telegram、Reddit、Hacker News、Exploit DB 和安全新闻对近 10,000 个漏洞的讨论，该模型在 90% 的情况下与 EPSS 的风险评级一致，且未使用其任何专有数据。这项研究至今仍是我们守护您的基础。",
+"为什么选择 CyberNet？",
+"为什么选择 <em>CyberNet？</em>",
+"关于企业为何选择 CyberNet 的更多内容即将在这里发布。"
 ],
 "ja": [
 "CyberNet ホーム",
@@ -3449,6 +3476,9 @@ window.I18N={
 "<b>セキュリティに時間を割けない開発者の方へ。</b>わずか500ドルでウェブサイトを診断し、安全を保つために何を変更・追加すべきかを詳しい説明とわかりやすいガイドでお伝えします。",
 "これはほんの表面にすぎません。<em>実際の診断はここに挙げた項目よりはるかに深く踏み込みます。</em>",
 "わかりにくいコミュニケーションの溝を埋め、誰にとってもセキュリティをわかりやすくします。",
-"CyberNetは、創業者がアムステルダム自由大学で書いた論文から生まれたスタートアップです。論文の問いは、オープンなコミュニティ情報源が、攻撃者に悪用される脆弱性を予測する業界の非公開標準EPSSの代わりになるかどうかでした。Telegram、Reddit、Hacker News、Exploit DB、セキュリティニュースが約1万件の脆弱性について語った内容を読み解き、モデルはEPSSのリスク評価と90%の割合で一致しました。しかもEPSSの独自データは一切使っていません。この研究は今も、私たちがお客様を見守る方法の土台です。"
+"CyberNetは、創業者がアムステルダム自由大学で書いた論文から生まれたスタートアップです。論文の問いは、オープンなコミュニティ情報源が、攻撃者に悪用される脆弱性を予測する業界の非公開標準EPSSの代わりになるかどうかでした。Telegram、Reddit、Hacker News、Exploit DB、セキュリティニュースが約1万件の脆弱性について語った内容を読み解き、モデルはEPSSのリスク評価と90%の割合で一致しました。しかもEPSSの独自データは一切使っていません。この研究は今も、私たちがお客様を見守る方法の土台です。",
+"CyberNetを選ぶ理由",
+"<em>CyberNet</em>を選ぶ理由",
+"企業がCyberNetを選ぶ理由を、まもなくここでご紹介します。"
 ]
 };

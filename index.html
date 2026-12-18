@@ -6,9 +6,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CyberNet</title>
-<link rel="icon" type="image/svg+xml" href="logo/cybernet-app-icon.svg">
-<link rel="icon" type="image/png" sizes="32x32" href="logo/cybernet-app-icon-32.png">
-<link rel="apple-touch-icon" href="logo/cybernet-app-icon-180.png">
+<link rel="icon" type="image/svg+xml" href="logo/cybernet-favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="logo/cybernet-favicon-32.png">
+<link rel="apple-touch-icon" href="logo/cybernet-favicon-180.png">
 <meta name="theme-color" content="#0a0a0b">
 <meta name="claude:search" content="Marketing website for CyberNet, an analyst-led threat intelligence service for mid-size tech companies. Visitors watch an animated globe of attack lines converging on a company network, see a radar sweep flag outdated software, meet the dedicated analyst assigned to each client, see a pile of security jargon turned into one plain-language briefing, compare three priced plans, read blog posts on real breaches, scroll through a consent-gated story of what their own browser reveals, and send an enquiry. Dark, wine and champagne-gold, premium and calm security service landing page.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -727,7 +727,8 @@ body.pg-contact #contact,body.pg-blog #blog{min-height:100svh;padding-top:clamp(
 }
 /* phone header: logo opens the menu, language switch sits in the header */
 @media(max-width:860px){
- .burger{display:none!important}
+ .burger{display:inline-flex!important;order:0!important;margin:0 auto 0 0!important;width:38px!important;height:38px!important;padding:0 10px!important}
+ .why-link{display:none}
  nav .lang{display:flex!important;order:1;margin-left:auto}
  nav .lang select{font-size:14px;min-height:38px;padding:0 10px;max-width:130px;text-overflow:ellipsis}
  nav .btn.sm{order:2;margin-left:0}
@@ -1361,6 +1362,11 @@ html.day .btn.hot:hover{box-shadow:0 10px 36px -8px #5a9fd788}
 html.day .eg-b.lit .eg-ok{stroke:#2f9a5a!important;fill:#2f9a5a26!important}
 html.day .f2-cap{background:none!important;border:0!important}
 html.day .hero h1,html.day .hero .lede{text-shadow:none}
+.why-link{margin-right:auto;font:600 16px "Manrope",sans-serif;letter-spacing:-.01em;color:var(--ink);text-decoration:none;padding:10px 4px;white-space:nowrap}
+.why-link:hover{color:var(--rose)}
+@media(min-width:861px){.why-li{display:none!important}}
+nav.open ul#navlinks li:nth-child(7){transition-delay:.54s}
+#why-cybernet{scroll-margin-top:64px}
 html.day .thm .sun{display:none}
 .lg-day{display:none!important}html.day .lg-night{display:none!important}html.day .lg-day{display:block!important}@media(max-width:520px){html.day .lg-full.lg-day{display:none!important}}@media(min-width:521px){html.day .lg-icon.lg-day{display:none!important}}
 html:not(.day) .thm .moon{display:none}
@@ -1374,8 +1380,9 @@ html.themefade,html.themefade *{transition:background-color .5s,color .5s,border
 
 <nav id="topnav">
   <div class="wrap">
-    <a class="logo" href="#top" aria-label="CyberNet home"><img class="lg-full lg-night" src="logo/cybernet-logo-horizontal-dark.svg" alt="CyberNet" width="138" height="38"><img class="lg-full lg-day" src="logo/cybernet-logo-horizontal-light.svg" alt="CyberNet" width="138" height="38"><img class="lg-icon lg-night" src="logo/cybernet-icon-dark.svg" alt="CyberNet" width="34" height="34"><img class="lg-icon lg-day" src="logo/cybernet-icon-light.svg" alt="CyberNet" width="34" height="34"></a>
+    <a class="why-link" href="#why-cybernet">Why CyberNet?</a>
     <ul id="navlinks">
+      <li class="why-li"><a href="#why-cybernet">Why CyberNet?</a></li>
       <li><a href="#approach">Our approach</a></li>
       <li><a href="#fronts">Coverage</a></li>
       <li><a href="#pricing">Pricing</a></li>
@@ -1410,6 +1417,13 @@ html.themefade,html.themefade *{transition:background-color .5s,color .5s,border
 </header>
 
 <div class="marq cmarq" id="creds" aria-label="Certifications"></div>
+
+<section class="band" id="why-cybernet" aria-labelledby="why-h">
+  <div class="wrap">
+    <h2 id="why-h">Why <em>CyberNet?</em></h2>
+    <p class="lede">More on why businesses choose CyberNet is coming here soon.</p>
+  </div>
+</section>
 
 <section class="band" id="approach">
   <div class="guide" id="guide" aria-hidden="true"><svg viewBox="0 8 100 90"><path d="M50 14 C53.5 14 55.5 17 55.5 22 L56 30 C70 28 86 34 97 54 C86 45 70 43 58 48 L57 60 L68 92 C62 82 56 74 50 71 C44 74 38 82 32 92 L43 60 L42 48 C30 43 14 45 3 54 C14 34 30 28 44 30 L44.5 22 C44.5 17 46.5 14 50 14 Z"/></svg></div>
