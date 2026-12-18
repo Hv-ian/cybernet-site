@@ -2624,9 +2624,13 @@ function loop(now){const dt=pt?Math.min(50,now-pt):16;pt=now;const R=sec.getBoun
  if(R.bottom<-100||R.top>vh+100){if(vis){bird.style.opacity=0;vis=false}x=null;requestAnimationFrame(loop);return}
  /* p: 0 when the section top is at 85% of the screen, 1 when its bottom is at 15% */
  const a=R.top-vh*.85,b=R.bottom-vh*.15,p=Math.max(0,Math.min(1,a/(a-b)));
- const e=p*p*(3-2*p)*.5+p*.5;
- const tx=-70+(W+140)*e;
- const ty=Math.max(40,Math.min(R.height-40,vh*.5-R.top))+Math.sin(p*Math.PI*3)*(innerWidth<=700?18:36);
+ /* path: across the heading, up above the section, straight down the right edge, out on the right */
+ const hd=document.getElementById('why-h'),hr=hd.getBoundingClientRect(),hy=hr.top-R.top+hr.height*.5,gx=W-(innerWidth<=700?14:Math.max(40,(W-1240)/4+20)),hx=Math.min(gx-40,hr.right-R.left+60),top=18,bot=R.height-40;
+ const sm=t=>t*t*(3-2*t),seg=(a,b,t)=>Math.max(0,Math.min(1,(t-a)/(b-a)));let tx,ty;
+ if(p<.3){const t=sm(seg(0,.3,p));tx=-70+(hx+70)*t;ty=hy+Math.sin(t*Math.PI*2)*(innerWidth<=700?8:14)}
+ else if(p<.45){const t=sm(seg(.3,.45,p));tx=hx+(gx-hx)*t;ty=hy+(top-hy)*Math.sin(t*Math.PI/2)}
+ else if(p<.9){const t=sm(seg(.45,.9,p));tx=gx;ty=top+(bot-top)*t}
+ else{const t=sm(seg(.9,1,p));tx=gx+(W+90-gx)*t;ty=bot}
  const k=1-Math.pow(1-.045,dt/16);
  if(x==null){x=tx;y=ty}else{x+=(tx-x)*k;y+=(ty-y)*k}
  const on=p>0&&p<1||(x>-60&&x<W+60&&p>0&&p<1);
