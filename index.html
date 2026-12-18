@@ -2342,7 +2342,7 @@ const POSTS = [
     const {x,w,h}=G;const dy=INK!=='#f5f5f5',RC=(r,gg,bb)=>dy?'45,110,175':r+','+gg+','+bb;x.clearRect(0,0,w,h);
     const wide=w>860,band=!wide&&h<w*1.1,R=wide?Math.min(h*.4,w*.3):band?Math.min(w*.36,h*.43):Math.min(w*.55,h*.26),cx=wide?w*.7:band?w*.44:w*.55,cy=wide?h*.46:band?h*.5:h*.27;
     /* pen sketch: a loose hand-drawn outline, hatched shadow, ink coastlines */
-    const ink=al=>'rgba('+RC(235,60,75)+','+al+')';x.lineCap='round';x.lineJoin='round';
+    const ink=al=>'rgba('+(dy?'105,90,68':'168,148,114')+','+al+')';x.lineCap='round';x.lineJoin='round';
     for(let p=0;p<3;p++){x.strokeStyle=ink(p?.14:.34);x.lineWidth=p?.8:1.4;x.beginPath();const st=p*2.1+.4;
       for(let i=0;i<=130;i++){const t=st+(6.2832+.22)*i/130,rr=R*(1+JIT[(p*500+i*3)&4095]*.016+(p-1)*.007),X=cx+Math.cos(t)*rr+p*.7,Y=cy+Math.sin(t)*rr-p*.5;i?x.lineTo(X,Y):x.moveTo(X,Y)}x.stroke()}
     const hatch=(ox,oy,al,ang,gap,k0)=>{x.save();x.beginPath();x.arc(cx,cy,R*.985,0,7);x.arc(cx+ox,cy+oy,R*1.02,0,7,true);x.clip('evenodd');
