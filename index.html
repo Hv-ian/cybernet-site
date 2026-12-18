@@ -1371,6 +1371,39 @@ html.day .why-link .net,html.day .why-li .net{background-image:linear-gradient(1
 @media(min-width:861px){.why-li{display:none!important}}
 nav.open ul#navlinks li:nth-child(7){transition-delay:.54s}
 #why-cybernet{scroll-margin-top:64px}
+/* approach: four steps across the full width, revealed one after another */
+.ap-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,80px);align-items:end}
+.ap-head .lede{margin:0 0 .6em}
+.ap-steps{grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin:clamp(36px,5vw,64px) 0 0;padding:0;position:relative;border:0;border-top:1px solid var(--rule);background:none!important;break-inside:auto}
+.ap-steps::before{content:"";position:absolute;left:0;top:-1px;height:1px;width:100%;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform 2.2s cubic-bezier(.4,0,.2,1)}
+.ap-steps.on::before{transform:scaleX(1)}
+.ap-steps .step{display:block;border-top:0;padding:22px clamp(14px,2vw,28px) 0 0;opacity:0;translate:0 14px;transition:opacity .6s,translate .6s}
+.ap-steps .step+.step{padding-left:clamp(14px,2vw,28px);border-left:1px solid var(--rule)}
+.ap-steps .step span{display:block;margin-bottom:10px}
+.ap-steps.on .step{opacity:1;translate:0 0}
+.ap-steps.on .step:nth-child(2){transition-delay:.55s}.ap-steps.on .step:nth-child(3){transition-delay:1.1s}.ap-steps.on .step:nth-child(4){transition-delay:1.65s}
+.ap-steps .step.rv{animation:none!important}
+@media(max-width:900px){.ap-head{grid-template-columns:minmax(0,1fr)}.ap-steps{grid-template-columns:repeat(2,minmax(0,1fr))}.ap-steps .step:nth-child(3){padding-left:0;border-left:0}.ap-steps .step{padding-bottom:22px}}
+@media(max-width:520px){.ap-steps{grid-template-columns:minmax(0,1fr)}.ap-steps .step,.ap-steps .step+.step{padding:20px 0;border-left:0;border-bottom:1px solid var(--rule)}}
+@media(prefers-reduced-motion:reduce){.ap-steps .step{opacity:1;translate:none}}
+/* why CyberNet: a plain, printed-page list */
+.wy-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,80px);align-items:end}
+.wy-head .lede{margin:0 0 .6em}
+.wy-list{list-style:none;margin:clamp(36px,5vw,64px) 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--ink)}
+.wy-item{padding:26px clamp(16px,2.4vw,36px) 8px 0;display:flex;flex-direction:column}
+.wy-item+.wy-item{padding-left:clamp(16px,2.4vw,36px);border-left:1px solid var(--rule)}
+.wy-n{font:400 clamp(44px,5vw,64px)/1 "Playfair Display",Georgia,serif;font-style:italic;color:var(--gold);margin-bottom:14px}
+.wy-item h3{font-size:22px;margin-bottom:8px}
+.wy-item>p{color:var(--mute);font-size:15.5px;margin-bottom:22px}
+.wy-eg{margin-top:auto;padding-top:16px;border-top:1px dashed var(--rule)}
+.wy-eg small{display:block;font:600 11px/1.4 "Manrope",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);margin-bottom:6px}
+.wy-eg p{margin:0 0 14px;font-size:15px}
+.wy-jargon{font-family:ui-monospace,Menlo,monospace!important;font-size:13px!important;color:var(--mute);text-decoration:line-through;text-decoration-color:var(--rose)}
+.wy-plain{color:var(--ink);font-weight:500}
+.wy-card p{margin:0 0 6px;color:var(--ink)}
+.wy-stat b{display:block;font:300 clamp(48px,5vw,68px)/1 "Manrope",sans-serif;letter-spacing:-.04em;color:var(--ink)}
+.wy-stat small{margin-top:6px}
+@media(max-width:900px){.wy-head{grid-template-columns:minmax(0,1fr)}.wy-list{grid-template-columns:minmax(0,1fr)}.wy-item,.wy-item+.wy-item{padding:24px 0;border-left:0;border-bottom:1px solid var(--rule)}}
 html.day .thm .sun{display:none}
 .lg-day{display:none!important}html.day .lg-night{display:none!important}html.day .lg-day{display:block!important}@media(max-width:520px){html.day .lg-full.lg-day{display:none!important}}@media(min-width:521px){html.day .lg-icon.lg-day{display:none!important}}
 html:not(.day) .thm .moon{display:none}
@@ -1424,25 +1457,59 @@ html.themefade,html.themefade *{transition:background-color .5s,color .5s,border
 
 <section class="band" id="why-cybernet" aria-labelledby="why-h">
   <div class="wrap">
-    <h2 id="why-h">Why <em>CyberNet?</em></h2>
-    <p class="lede">More on why businesses choose CyberNet is coming here soon.</p>
+    <div class="wy-head">
+      <h2 id="why-h">Why <em>CyberNet?</em></h2>
+      <p class="lede">Three things set us apart, and none of them is a buzzword.</p>
+    </div>
+    <ol class="wy-list">
+      <li class="wy-item">
+        <span class="wy-n">1</span>
+        <h3>Plain words, not junk</h3>
+        <p>Other services hand you a pile of alerts and leave you to work it out. We do the work, then tell you in plain words what is wrong and how to fix it.</p>
+        <div class="wy-eg">
+          <small>What others send</small>
+          <p class="wy-jargon">CVE-2024-3400 · CVSS 10.0 · OS command injection in GlobalProtect gateway</p>
+          <small>What we send</small>
+          <p class="wy-plain">Your firewall has a hole attackers are using right now. Install the update tonight. Here is how.</p>
+        </div>
+      </li>
+      <li class="wy-item">
+        <span class="wy-n">2</span>
+        <h3>One analyst per organisation</h3>
+        <p>One dedicated analyst learns your systems and stays with you, so nothing gets lost between people and nothing is misunderstood.</p>
+        <div class="wy-eg wy-card">
+          <small>Your analyst</small>
+          <p>Same person, every time</p>
+          <p>No tickets, no handovers</p>
+        </div>
+      </li>
+      <li class="wy-item">
+        <span class="wy-n">3</span>
+        <h3>Groundbreaking software</h3>
+        <p>Our engine reads open sources to spot threats before they reach you. In research at Vrije Universiteit Amsterdam it matched EPSS, the global benchmark for predicting exploits, 90% of the time.</p>
+        <div class="wy-eg wy-stat">
+          <b>90%</b>
+          <small>match with the global benchmark</small>
+        </div>
+      </li>
+    </ol>
   </div>
 </section>
 
 <section class="band" id="approach">
   <div class="guide" id="guide" aria-hidden="true"><svg viewBox="0 8 100 90"><path d="M50 14 C53.5 14 55.5 17 55.5 22 L56 30 C70 28 86 34 97 54 C86 45 70 43 58 48 L57 60 L68 92 C62 82 56 74 50 71 C44 74 38 82 32 92 L43 60 L42 48 C30 43 14 45 3 54 C14 34 30 28 44 30 L44.5 22 C44.5 17 46.5 14 50 14 Z"/></svg></div>
-  <div class="wrap rgrid">
-    <canvas id="radar" role="img" aria-label="Radar sweeping a mapped company network. Firewall, web app, mail gateway, storage and CI runner show as fine; an outdated PHP billing portal and a forgotten staging server are flagged for an analyst."></canvas>
-    <div>
+  <div class="wrap">
+    <div class="ap-head">
       <h2>Context <em>before</em> intelligence</h2>
       <p class="lede">Generic threat feeds generate volumes of alerts that do not apply to you. We begin with a detailed inventory of your environment, so every finding is assessed against the systems you actually run.</p>
-      <div class="steps">
-        <div class="step"><span>Map</span><div><h3>Attack surface discovery</h3><p>We document your external network: connected devices, how they communicate, the languages and frameworks in use, and the version and patch level of each.</p></div></div>
-        <div class="step"><span>Watch</span><div><h3>Continuous monitoring</h3><p>Our analysts track newly disclosed vulnerabilities, dark web activity and threat intelligence feeds, supported by automated tooling that runs around the clock.</p></div></div>
-        <div class="step human"><span>Verify</span><div><h3>Analyst verification</h3><p>An analyst reviews every finding against your environment and determines whether it is genuinely exploitable in your infrastructure. Nothing is reported without that judgement.</p></div></div>
-        <div class="step"><span>Report</span><div><h3>Reporting and guidance</h3><p>A monthly intelligence report of relevant threats and recommended improvements, with detailed remediation and architecture guidance on the Intelligence and Guided Fixes plan.</p></div></div>
-      </div>
     </div>
+      <div class="steps ap-steps" id="apsteps">
+      <div class="step"><span>Map</span><div><h3>Attack surface discovery</h3><p>We document your external network: connected devices, how they communicate, the languages and frameworks in use, and the version and patch level of each.</p></div></div>
+      <div class="step"><span>Watch</span><div><h3>Continuous monitoring</h3><p>Our analysts track newly disclosed vulnerabilities, dark web activity and threat intelligence feeds, supported by automated tooling that runs around the clock.</p></div></div>
+      <div class="step human"><span>Verify</span><div><h3>Analyst verification</h3><p>An analyst reviews every finding against your environment and determines whether it is genuinely exploitable in your infrastructure. Nothing is reported without that judgement.</p></div></div>
+      <div class="step"><span>Report</span><div><h3>Reporting and guidance</h3><p>A monthly intelligence report of relevant threats and recommended improvements, with detailed remediation and architecture guidance on the Intelligence and Guided Fixes plan.</p></div></div>
+    </div>
+
   </div>
 </section>
 
@@ -2392,7 +2459,7 @@ const POSTS = [
   }
 
   /* radar */
-  const rc=document.getElementById('radar');let Rd=fit(rc);
+  const rc=document.getElementById('radar')||document.createElement('canvas');let Rd=fit(rc);
   const nodes=[
     {n:'Firewall',a:.3,d:.45},{n:'Web app · Node 20',a:1.3,d:.7},{n:'Mail gateway',a:2.3,d:.5},
     {n:'Billing · PHP 8.1',a:3.2,d:.72,bad:1},{n:'Object storage',a:4.1,d:.4},{n:'CI runner',a:4.9,d:.66},{n:'Staging server',a:6.0,d:.72,bad:1}
@@ -2720,6 +2787,9 @@ new IntersectionObserver(es=>{for(const e of es){if(e.isIntersecting&&!raf){buil
 (()=>{const b=document.getElementById('thm');if(!b)return;const R=document.documentElement;
  b.addEventListener('click',()=>{R.classList.add('themefade');const d=!R.classList.contains('day');R.classList.toggle('day',d);try{localStorage.setItem('cn-theme',d?'day':'night')}catch(e){}setTimeout(()=>R.classList.remove('themefade'),600);dispatchEvent(new Event('themechange'))});
 })();
+</script>
+<script>
+(()=>{const el=document.getElementById('apsteps');if(!el)return;const io=new IntersectionObserver(es=>{if(es[0].isIntersecting){el.classList.add('on');io.disconnect()}},{threshold:.35});io.observe(el)})();
 </script>
 </body>
 </html>
