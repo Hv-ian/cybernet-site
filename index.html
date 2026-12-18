@@ -2624,13 +2624,16 @@ function loop(now){const dt=pt?Math.min(50,now-pt):16;pt=now;const R=sec.getBoun
  if(R.bottom<-100||R.top>vh+100){if(vis){bird.style.opacity=0;vis=false}x=null;requestAnimationFrame(loop);return}
  /* p: 0 when the section top is at 85% of the screen, 1 when its bottom is at 15% */
  const a=R.top-vh*.85,b=R.bottom-vh*.15,p=Math.max(0,Math.min(1,a/(a-b)));
- /* path: across the heading, up above the section, straight down the right edge, out on the right */
- const hd=document.getElementById('why-h'),hr=hd.getBoundingClientRect(),hy=hr.top-R.top+hr.height*.5,gx=W-(innerWidth<=700?14:Math.max(40,(W-1240)/4+20)),hx=Math.min(gx-40,hr.right-R.left+60),top=18,bot=R.height-40;
+ /* path: across the heading, then along the four steps in reading order, then out on the right */
+ const hd=document.getElementById('why-h'),hr=hd.getBoundingClientRect(),hy=hr.top-R.top+hr.height*.5,gx=W-(innerWidth<=700?14:40),hx=Math.min(gx-40,hr.right-R.left+60);
+ const stp=[...sec.querySelectorAll('.ap-steps .step')],lb=stp.map(e=>e.querySelector('span').getBoundingClientRect()),stR=sec.querySelector('.ap-steps').getBoundingClientRect();
+ const one=lb.length>1&&Math.abs(lb[0].left-lb[1].left)<5;
+ const S=lb.map(r=>one?[gx,r.top-R.top+r.height/2]:[r.left-R.left+r.width/2,stR.bottom-R.top+26]);
  const sm=t=>t*t*(3-2*t),seg=(a,b,t)=>Math.max(0,Math.min(1,(t-a)/(b-a)));let tx,ty;
- if(p<.3){const t=sm(seg(0,.3,p));tx=-70+(hx+70)*t;ty=hy+Math.sin(t*Math.PI*2)*(innerWidth<=700?8:14)}
- else if(p<.45){const t=sm(seg(.3,.45,p));tx=hx+(gx-hx)*t;ty=hy+(top-hy)*Math.sin(t*Math.PI/2)}
- else if(p<.9){const t=sm(seg(.45,.9,p));tx=gx;ty=top+(bot-top)*t}
- else{const t=sm(seg(.9,1,p));tx=gx+(W+90-gx)*t;ty=bot}
+ if(p<.25){const t=sm(seg(0,.25,p));tx=-70+(hx+70)*t;ty=hy+Math.sin(t*Math.PI*2)*(innerWidth<=700?8:14)}
+ else if(p<.35){const t=sm(seg(.25,.35,p));tx=hx+(S[0][0]-hx)*t;ty=hy+(S[0][1]-hy)*t}
+ else if(p<.9){const u=seg(.35,.9,p)*(S.length-1),i=Math.min(S.length-2,Math.floor(u)),f=u-i,t=sm(Math.max(0,Math.min(1,(f-.3)/.4)));tx=S[i][0]+(S[i+1][0]-S[i][0])*t;ty=S[i][1]+(S[i+1][1]-S[i][1])*t}
+ else{const t=sm(seg(.9,1,p)),L=S[S.length-1];tx=L[0]+(W+90-L[0])*t;ty=L[1]}
  const k=1-Math.pow(1-.045,dt/16);
  if(x==null){x=tx;y=ty}else{x+=(tx-x)*k;y+=(ty-y)*k}
  const on=p>0&&p<1||(x>-60&&x<W+60&&p>0&&p<1);
