@@ -912,7 +912,7 @@ h1 em,h2 em{color:var(--gold2)}
  .f2-caps{font-size:17px;height:3em}
  .f2-pile,.f2-msg{grid-column:1;grid-row:2}
  .f2-pile{height:min(44svh,330px);align-self:center}
- .f2-boxes span{font-size:10.5px}.f2-boxes span>u{padding:6px 8px}
+ .f2-boxes span>u,html.day .f2-boxes span>u{width:118px;padding:6px 7px 7px}.f2-boxes u b{font-size:10px}.f2-boxes u i{font-size:7px;padding-bottom:4px;margin-bottom:4px}.f2-boxes u s{height:3px;margin-top:4px}
  .f2-msg{align-self:center}
  .f2-msg .ln{font-size:14.5px;margin-bottom:9px}.f2-msg header{margin-bottom:12px;padding-bottom:10px}.seal{width:38px;height:38px}
  .f2:not(.f2on) .f2-msg{grid-row:3;margin-top:24px}
@@ -1417,13 +1417,21 @@ nav.open ul#navlinks li:nth-child(7){transition-delay:.54s}
 .wy-stat small{margin-top:6px}
 @media(max-width:900px){.wy-head{grid-template-columns:minmax(0,1fr)}.wy-list{grid-template-columns:minmax(0,1fr)}.wy-item,.wy-item+.wy-item{padding:24px 0;border-left:0;border-bottom:1px solid var(--rule)}}
 @media(max-width:700px){#engine .eg-scene{display:none!important}}
-/* alert slips: plain printed paper, no gloss */
-.f2-boxes span{font:400 12.5px/1 ui-monospace,SFMono-Regular,Menlo,monospace}
-.f2-boxes span>u,html.day .f2-boxes span>u{padding:8px 11px 9px;border-radius:1px;background:#e0e5eb;border:0;border-left:3px solid #a4b0be;color:#2a313c;box-shadow:0 1px 1px #0000004d,0 3px 6px -3px #00000066;animation:none}
-.f2-boxes span.w1>u,html.day .f2-boxes span.w1>u{color:#8e2c35;border-left-color:#8e2c35;background:#e0e5eb}
-.f2-boxes span.w2>u,html.day .f2-boxes span.w2>u{color:#2a313c;border-left-color:#485d7c}
-html.day .f2-boxes span>u{background:#e0e5eb}
-html.day .f2-boxes span.w1>u{background:#e0e5eb;color:#2f6aa3;border-left-color:#2f6aa3}
+/* alert slips: printed alert emails piling up */
+.f2-boxes span{font:400 12px/1.25 "Manrope",sans-serif}
+.f2-boxes span>u,html.day .f2-boxes span>u{display:block;width:176px;padding:8px 11px 10px;border-radius:0;background:#efeee9;border:0;border-top:1px solid #d9d6cc;color:#24272c;white-space:normal;box-shadow:0 1px 2px #00000040,0 6px 14px -8px #0000008c;animation:none}
+html.day .f2-boxes span>u{background:#fbfbf9;border-top-color:#e4e3de;box-shadow:0 1px 2px #1a243326,0 6px 14px -8px #1a243366}
+.f2-boxes u i{display:flex;justify-content:space-between;gap:8px;font:600 8.5px/1 "Manrope",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#7b7d84;font-style:normal;white-space:nowrap;padding-bottom:6px;margin-bottom:6px;border-bottom:1px dashed #c9c6bc}
+.f2-boxes u i em{font-style:normal;color:#9a6a1f}
+.f2-boxes span.w1 u i em{color:#a3313d}
+html.day .f2-boxes span.w1 u i em{color:#a3313d}
+.f2-boxes u b{display:block;font-weight:600;font-size:12.5px;line-height:1.25;color:inherit}
+.f2-boxes u s{display:block;height:4px;margin-top:6px;background:#d2d0c8;text-decoration:none;width:92%}
+.f2-boxes u s+s{width:64%;margin-top:4px}
+.f2-boxes span.w1>u,html.day .f2-boxes span.w1>u{color:#24272c;background:#efeee9}
+html.day .f2-boxes span.w1>u{background:#fbfbf9}
+.f2-boxes span.w2>u,html.day .f2-boxes span.w2>u{color:#24272c}
+@media(max-width:700px){.f2-boxes span>u,html.day .f2-boxes span>u{width:112px;padding:5px 7px 7px}.f2-boxes u b{font-size:9.5px}.f2-boxes u i{font-size:6.5px;padding-bottom:4px;margin-bottom:4px}.f2-boxes u i em{display:none}.f2-boxes u s{height:3px;margin-top:4px}.f2-boxes u s+s{margin-top:3px}}
 @media(max-width:700px){.f2-path.f2on .f2-node.on:nth-of-type(n) .f2-card{translate:0 0}
  .f2-card{width:calc(100% - 46px);max-width:calc(100vw - 2*max(5vw,16px) - 46px);padding:16px 16px 18px}
  .f2-card h4{font-size:17px;margin:10px 0 4px}.f2-card p{font-size:14.5px;line-height:1.5}.f2-ico{width:32px;height:32px}}
@@ -2682,9 +2690,10 @@ requestAnimationFrame(loop)})();
   const f2=document.getElementById('f2'),stage=document.getElementById('f2stage'),boxes=document.getElementById('f2boxes'),pile=document.getElementById('f2pile'),msg=document.getElementById('f2msg'),svg=document.getElementById('f2svg'),pa=document.getElementById('f2a'),pb=document.getElementById('f2b'),dot=document.getElementById('f2dot'),bin=document.getElementById('f2bin'),lid=document.getElementById('f2lid'),cnt=document.getElementById('ncount'),c1=document.getElementById('f2c1'),c2=document.getElementById('f2c2'),path=document.getElementById('f2path'),fill=document.getElementById('f2fill');
   if(!f2)return;
   const J=['DMARC p=none','SPF softfail ~all','DKIM selector rotation','DNS spoofing risk','DNSSEC not enabled','CVSS 7.5 (AV:N/AC:H)','TLS 1.0 cipher suites','HSTS preload missing','CAA record absent','Open port 8443/tcp','IOC hash match','SIEM rule 4471 fired','BGP route anomaly','X-Frame-Options missing','MITRE ATT&CK T1566','Subdomain takeover risk','SMB signing disabled','CSP unsafe-inline','MTA-STS not configured','Weak Diffie-Hellman','Exploit likelihood 12%','Wildcard certificate','Server banner disclosure','Cookie without Secure flag','SSH weak MAC','Typosquat domain seen','Reverse DNS mismatch','CORS wildcard origin','Expired DKIM key','NTP amplification'];
-  const ROWS=[4,4,4,4,3,3,3,2,2,1];
+  const ROWS=[4,4,3,3,3,2,1];
   let seed=11;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
-  boxes.innerHTML=J.map((t,i)=>`<span class="${i%5===0?'w1':i%7===3?'w2':''}" style="z-index:${i+1}"><u style="--bd:${(rnd()*3).toFixed(2)}s">${t}</u></span>`).join('');
+  const SRC=['Scanner alert','SIEM notice','Threat feed','Vendor advisory','Monitoring','Mail gateway'],SEV=['Critical','High','Medium','Low','Info'];
+  boxes.innerHTML=J.slice(0,20).map((t,i)=>`<span class="${i%5===0?'w1':i%7===3?'w2':''}" style="z-index:${i+1}"><u><i>${SRC[(i*7)%SRC.length]} #${4000+((i*379)%900)}<em>${i%5===0?SEV[i%2]:SEV[2+(i%3)]}</em></i><b>${t}</b><s></s><s></s></u></span>`).join('');
   const B=[...boxes.children],N=247;
   const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
   let L={},base=[];
