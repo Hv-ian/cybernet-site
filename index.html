@@ -172,7 +172,11 @@ nav ul a:hover{color:var(--ink);background:#ffffff0d}
 #consent h3{font-size:18px;margin:0 0 6px}
 #consent p{font-size:14.5px;color:#d6d6da;margin:0 0 14px}
 #consent p a{color:var(--rose)}
-#consent .row{display:flex;gap:10px;flex-wrap:wrap}
+#consent .row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.clink{background:none;border:0;padding:4px 2px;font:inherit;font-size:14px;color:inherit;opacity:.75;text-decoration:underline;text-underline-offset:3px;cursor:pointer}.clink:hover{opacity:1}
+#consent .cpanel p{font-size:13.5px;margin:0 0 10px}#consent .cpanel .row{margin-top:14px}
+#consent.set .cmain{display:none}#consent.set .cpanel{display:block}
+body.nostory #story{display:none!important}
 form{display:grid;gap:14px;padding:clamp(20px,3vw,32px);border-radius:24px;background:#ffffff08;border:1px solid var(--rule)}
 label{display:grid;gap:6px;font-size:14.5px;color:var(--mute)}
 input,select,textarea{font:16px "Manrope",system-ui,sans-serif;padding:12px 14px;border-radius:12px;border:1px solid #ffffff26;background:#050505;color:var(--ink);min-height:48px;width:100%}
@@ -1667,7 +1671,7 @@ app.get("/api/users/:id", async (req, res) =&gt; {
       <h2 class="sh">You've been on this page for <em id="s-time">a while</em>.</h2>
       <p class="sp">In that time, your browser told us more about you than you might think. Scroll, and we'll show you, one piece at a time.</p>
       <div class="gate" id="s-gate">
-        <p class="sp">We'll only show this with your permission. It stays on your screen, is never stored or sent to CyberNet, and is gone when you close the tab. To find your IP address and approximate location, your browser asks the third-party service <a href="https://ipapi.co/privacy/" target="_blank" rel="noopener">ipapi.co</a>.</p>
+        <p class="sp">We'll only show this with your permission. It stays on your screen, is never stored or sent to CyberNet, and is gone when you close the tab. If you choose Allow all, your browser also asks the third-party service <a href="https://ipapi.co/privacy/" target="_blank" rel="noopener">ipapi.co</a> for your IP address and approximate location.</p>
         <button class="btn hot" type="button" id="reveal">Show me what I'm sharing</button>
       </div>
       <p class="sp hint">Keep scrolling &#8595;</p>
@@ -1774,12 +1778,21 @@ app.get("/api/users/:id", async (req, res) =&gt; {
 </section>
 
 <div id="consent" role="dialog" aria-labelledby="ctitle" aria-describedby="ctext">
-  <h3 id="ctitle">Your privacy</h3>
-  <p id="ctext">At the end of this page we can show you what your browser reveals to every website: your device and its hardware, including graphics card and battery, plus your browser, screen, language, time zone, public IP address and approximate location. We'd also replay how you moved through this page. If you allow it, your browser looks up your IP address with the third-party service <a href="https://ipapi.co/privacy/" target="_blank" rel="noopener">ipapi.co</a>. Everything stays in this browser tab and is gone when you close it. Nothing is stored or sent to CyberNet. We remember your choice in your browser only.</p>
-  <div class="row"><button class="btn hot sm" type="button" id="callow">Allow</button><button class="btn line sm" type="button" id="cdeny">Decline</button></div>
+  <div class="cmain">
+    <h3 id="ctitle">Your privacy</h3>
+    <p id="ctext">At the end of this page we show you what your browser reveals to every website: your device and its hardware, your browser, screen, language and time zone, and how you moved through this page. It all stays in this browser tab and is gone when you close it. Nothing is stored or sent to CyberNet. <b>Allow all</b> also looks up your public IP address and approximate location with the third-party service <a href="https://ipapi.co/privacy/" target="_blank" rel="noopener">ipapi.co</a>.</p>
+    <div class="row"><button class="btn hot sm" type="button" id="callow">Allow all</button><button class="btn line sm" type="button" id="cnec">Only necessary</button><button class="clink" type="button" id="cset">Settings</button></div>
+  </div>
+  <div class="cpanel" hidden>
+    <h3>Cookie settings</h3>
+    <p><b>Necessary, always on.</b> Remembers your choice in your browser, and lets the last section of this page read what your browser shares and show it back to you. Nothing leaves your browser.</p>
+    <p><b>IP lookup, with Allow all.</b> Your browser asks <a href="https://ipapi.co/privacy/" target="_blank" rel="noopener">ipapi.co</a> for your public IP address and approximate location.</p>
+    <p><b>Don't allow</b> turns everything off. The last section of this page can't work without it, so it is removed.</p>
+    <div class="row"><button class="btn line sm" type="button" id="cback">Back</button><button class="btn line sm" type="button" id="cdeny">Don't allow</button></div>
+  </div>
 </div>
 
-<footer><div class="wrap"><span>CyberNet · Analyst-led threat intelligence for mid-sized technology companies</span><span>© 2026 CyberNet</span></div></footer>
+<footer><div class="wrap"><span>CyberNet · Analyst-led threat intelligence for mid-sized technology companies</span><span><button class="clink" type="button" id="cfoot">Cookie settings</button> · © 2026 CyberNet</span></div></footer>
 
 <script>
 /* ==========================================================
@@ -2078,7 +2091,7 @@ const POSTS = [
   translateDOM(document.body);
 
   /* visit trackers: only after consent, kept in memory in this tab, never sent */
-  const ok=()=>{try{return localStorage.getItem('cybernet-consent')==='yes'}catch(e){return false}};
+  const ok=()=>{try{const v=localStorage.getItem('cybernet-consent');return v==='yes'||v==='local'}catch(e){return false}};
   const dwell={};let dwellOn=null,dwellT=0;
   document.getElementById('plans').addEventListener('pointerover',e=>{if(!ok())return;const pl=e.target.closest('.plan');const n=pl&&pl.querySelector('h3').textContent;if(n!==dwellOn){if(dwellOn)dwell[dwellOn]=(dwell[dwellOn]||0)+Date.now()-dwellT;dwellOn=n;dwellT=Date.now()}});
   document.getElementById('plans').addEventListener('pointerleave',()=>{if(dwellOn)dwell[dwellOn]=(dwell[dwellOn]||0)+Date.now()-dwellT;dwellOn=null});
@@ -2139,15 +2152,23 @@ const POSTS = [
   const getC=()=>{try{return localStorage.getItem(KEY)}catch(e){return null}};
   const setC=v=>{try{localStorage.setItem(KEY,v)}catch(e){}};
   const cbox=document.getElementById('consent');
-  if(!getC())setTimeout(()=>cbox.classList.add('show'),1200);
-  document.getElementById('callow').addEventListener('click',()=>{setC('yes');cbox.classList.remove('show')});
-  document.getElementById('cdeny').addEventListener('click',()=>{setC('no');cbox.classList.remove('show')});
-  let pending=false,built=false;
   const stage=document.getElementById('stage'),story=document.getElementById('story');
-  function allow(){if(getC()==='yes'){buildStory();return}cbox.classList.add('show');document.getElementById('callow').focus();pending=true}
+  const okC=()=>{const v=getC();return v==='yes'||v==='local'};
+  let pending=false,built=false;
+  const openC=set=>{cbox.classList.toggle('set',!!set);cbox.classList.add('show')};
+  const closeC=()=>cbox.classList.remove('show','set');
+  if(getC()==='no')document.body.classList.add('nostory');
+  if(!getC())setTimeout(()=>openC(false),1200);
+  const accept=v=>{setC(v);closeC();document.body.classList.remove('nostory');const r=story.getBoundingClientRect();if(pending||(r.top<innerHeight&&r.bottom>0))buildStory()};
+  document.getElementById('callow').addEventListener('click',()=>accept('yes'));
+  document.getElementById('cnec').addEventListener('click',()=>accept('local'));
+  document.getElementById('cset').addEventListener('click',()=>cbox.classList.add('set'));
+  document.getElementById('cback').addEventListener('click',()=>cbox.classList.remove('set'));
+  document.getElementById('cfoot').addEventListener('click',()=>openC(true));
+  document.getElementById('cdeny').addEventListener('click',()=>{setC('no');closeC();pending=false;document.body.classList.add('nostory');try{sRelease()}catch(e){}document.documentElement.classList.remove('slock','instory')});
+  function allow(){if(okC()){buildStory();return}openC(false);document.getElementById('callow').focus();pending=true}
   document.getElementById('reveal').addEventListener('click',allow);
-  document.getElementById('callow').addEventListener('click',()=>{const r=story.getBoundingClientRect();if(pending||(r.top<innerHeight&&r.bottom>0))buildStory()});
-  new IntersectionObserver(es=>{if(es[0].isIntersecting&&getC()==='yes')buildStory()},{threshold:0}).observe(story);
+  new IntersectionObserver(es=>{if(es[0].isIntersecting&&okC())buildStory()},{threshold:0}).observe(story);
 
   function parseUA(){
     const ua=navigator.userAgent,d=navigator.userAgentData;
@@ -2272,6 +2293,7 @@ const POSTS = [
     vulnReport();
     fillVisit();
     try{
+      if(getC()!=='yes'){put('s-ip',tz.split('/').pop().replace(/_/g,' '));put('s-loc',T('Somewhere near here, judging by your time zone.'));put('s-isp',T("With Only necessary, we don't look up your IP address. Choose Allow all in cookie settings to see it here."));remeasure();return}
       const ctl=new AbortController();setTimeout(()=>ctl.abort(),6000);
       const r=await fetch('https://ipapi.co/json/',{signal:ctl.signal});if(!r.ok)throw 0;const j=await r.json();IPI=j;vulnReport();
       put('s-ip',j.ip||T('Unavailable'));put('s-loc',[j.city,j.region,j.country_name].filter(Boolean).join(', '));put('s-isp',j.org?T('Your internet provider: {isp}',{isp:j.org}):'');
