@@ -2418,14 +2418,13 @@ const POSTS = [
   const arcs=[],flashes=[];
   function rndPt(){const u=Math.random()*2-1,a=Math.random()*6.283,r=Math.sqrt(1-u*u);return [Math.cos(a)*r,u,Math.sin(a)*r]}
   function slerp(a,b,t){const d=Math.max(-1,Math.min(1,a[0]*b[0]+a[1]*b[1]+a[2]*b[2])),o=Math.acos(d)||1e-4,s=Math.sin(o)||1e-4,k1=Math.sin((1-t)*o)/s,k2=Math.sin(t*o)/s,lift=1+Math.sin(Math.PI*t)*.22*o;return [(a[0]*k1+b[0]*k2)*lift,(a[1]*k1+b[1]*k2)*lift,(a[2]*k1+b[2]*k2)*lift]}
-  function reset(a){a.q=0;a.ch=0;a.f=1;a.pos=null;a.a=rndPt();a.t=0;a.bad=Math.random()<.18;a.sp=.0018+Math.random()*.0024}
-  for(let i=0;i<3;i++){const a={};reset(a);a.t=Math.random();arcs.push(a)}
+  function reset(a){a.a=rndPt();do{a.b=rndPt();a.d=a.a[0]*a.b[0]+a.a[1]*a.b[1]+a.a[2]*a.b[2]}while(a.d>.55||a.d<.05);a.t=0;a.sp=.0016+Math.random()*.0018;a.ph=Math.random()*6}
+  for(let i=0;i<6;i++){const a={};reset(a);a.t=Math.random();arcs.push(a)}
   addEventListener('pointermove',e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5},{passive:true});
   // rotate so 'home' stays on the visible face: rotation applied to the whole globe, home rotates too
   function proj(p,cx,cy,R){let [x,y,z]=p;const c=Math.cos(rot),s=Math.sin(rot);[x,z]=[x*c+z*s,-x*s+z*c];const tl=tilt+my*.3,ct=Math.cos(tl),st=Math.sin(tl);[y,z]=[y*ct-z*st,y*st+z*ct];return [cx+x*R,cy-y*R,z]}
-  /* one swallow circles your network and its flight path forms the shield; attacks stop at the shield */
+  /* small swallows fly across the globe along curved paths */
   const SW=new Path2D('M50 14 C53.5 14 55.5 17 55.5 22 L56 30 C70 28 86 34 97 54 C86 45 70 43 58 48 L57 60 L68 92 C62 82 56 74 50 71 C44 74 38 82 32 92 L43 60 L42 48 C30 43 14 45 3 54 C14 34 30 28 44 30 L44.5 22 C44.5 17 46.5 14 50 14 Z');
-  let swA=0,shieldGlow=0,HP={x:0,y:0,r:40,ok:false};const hits=[];const BD={x:null,y:null,ang:0,tgt:null};let QN=0;
   function drawGlobe(){
     const {x,w,h}=G;const dy=INK!=='#f5f5f5',RC=(r,gg,bb)=>dy?'45,110,175':r+','+gg+','+bb;x.clearRect(0,0,w,h);
     const wide=w>860,band=!wide&&h<w*1.1,R=wide?Math.min(h*.4,w*.3):band?Math.min(w*.36,h*.43):Math.min(w*.55,h*.26),cx=wide?w*.7:band?w*.44:w*.55,cy=wide?h*.46:band?h*.5:h*.27;
@@ -2442,41 +2441,23 @@ const POSTS = [
     x.setLineDash([5,6]);x.strokeStyle=ink(.09);x.lineWidth=.8;GRAT.forEach((g,i)=>line(g,i*31,.5));x.setLineDash([]);
     x.strokeStyle=ink(.42);x.lineWidth=1.25;COAST.forEach((c,i)=>line(c,i*53,.6));
     x.strokeStyle=ink(.17);x.lineWidth=.7;COAST.forEach((c,i)=>line(c,i*53+1500,1.9));
-    const [hx,hy,hz]=proj(home,cx,cy,R);const front=hz>-.1,SR=wide?20:15;HP={x:hx,y:hy,r:SR,ok:front};
+    const sz=wide?26:18,tm=performance.now();
     for(const a of arcs){
-      let head=a.t;
-      if(front){/* the swallow is sent out as soon as an attack comes within range; it eases off only if it gets very close */const [px,py]=proj(slerp(a.a,home,head),cx,cy,R),d=Math.hypot(px-hx,py-hy),AR=SR+(wide?95:70),CR=SR+(wide?40:30);a.pos=[px,py];if(d<AR&&!a.q)a.q=++QN;a.f=d<CR+40?Math.max(0,(d-CR)/40):1}else{a.q=0;a.f=1}
-      const n=24,tail=Math.max(0,head-.35);x.beginPath();
-      for(let i=0;i<=n;i++){const t=tail+(head-tail)*i/n,[px,py]=proj(slerp(a.a,home,t),cx,cy,R);i?x.lineTo(px,py):x.moveTo(px,py)}
-      const [sx,sy]=proj(slerp(a.a,home,tail),cx,cy,R),[ex,ey]=proj(slerp(a.a,home,head),cx,cy,R);
-      const lg=x.createLinearGradient(sx,sy,ex,ey);lg.addColorStop(0,'rgba('+RC(163,67,77)+',0)');lg.addColorStop(1,a.bad?'rgba('+RC(201,135,140)+',.85)':'rgba('+RC(201,160,150)+',.6)');
-      x.strokeStyle=lg;x.lineWidth=a.bad?1.8:1.1;x.stroke();
-      x.fillStyle=a.bad?(dy?'#3f86c4':ROSE):INK;x.beginPath();x.arc(ex,ey,a.bad?2.6:1.8,0,7);x.fill();
+      const head=a.t,tail=Math.max(0,head-.3),n=22;
+      const P=t=>proj(slerp(a.a,a.b,t),cx,cy,R);
+      /* faint pen trail */
+      x.setLineDash([3,4]);x.strokeStyle=ink(.5);x.lineWidth=1;x.beginPath();let on=false;
+      for(let i=0;i<=n;i++){const [px,py,z]=P(tail+(head-tail)*i/n);if(z<-.05){on=false;continue}on?x.lineTo(px,py):x.moveTo(px,py);on=true}
+      x.stroke();x.setLineDash([]);
+      const [ex,ey,ez]=P(head),[bx,by]=P(Math.max(0,head-.01));if(ez<-.05)continue;
+      const fade=Math.min(1,head/.06,(1-head)/.06),ang=Math.atan2(ey-by,ex-bx)+Math.PI/2,fl=1-.28*Math.abs(Math.sin(tm/110+a.ph));
+      x.save();x.globalAlpha=fade*(ez<.1?Math.max(0,(ez+.05)/.15):1);x.translate(ex,ey);x.rotate(ang);x.scale(sz/100*fl,sz/100);x.translate(-50,-52);
+      x.fillStyle='#070707';x.fill(SW);if(!dy){x.lineWidth=100/sz*1.2;x.strokeStyle='rgba(225,214,190,.85)';x.stroke(SW)}x.restore();
     }
-    if(!front)return;
-    /* your network: a plain black circle the swallow keeps circling */
-    {const dome=x.createRadialGradient(hx,hy,SR*.1,hx,hy,SR);dome.addColorStop(0,'rgba(0,0,0,.55)');dome.addColorStop(1,`rgba(0,0,0,${.75+shieldGlow*.2})`);x.fillStyle=dome;x.beginPath();x.arc(hx,hy,SR,0,7);x.fill();
-     x.strokeStyle=`rgba(150,150,155,${.22+shieldGlow*.3})`;x.lineWidth=1;x.beginPath();x.arc(hx,hy,SR,0,7);x.stroke();
-     if(!BD.tgt)for(let i=0;i<28;i++){const a0=swA-i*.07;x.strokeStyle=`rgba(0,0,0,${.85*(1-i/28)})`;x.lineWidth=2.6*(1-i/28)+.4;x.beginPath();x.arc(hx,hy,SR+(wide?14:10),a0-.075,a0);x.stroke()}
-     for(const f of hits){const k=f.t;x.strokeStyle=INK==='#f5f5f5'?`rgba(225,200,200,${.8*(1-k)})`:`rgba(40,100,160,${.8*(1-k)})`;x.lineWidth=1.3;for(let i=0;i<7;i++){const d=i*.9+f.s,r0=3+k*10,r1=6+k*20;x.beginPath();x.moveTo(f.x+Math.cos(d)*r0,f.y+Math.sin(d)*r0);x.lineTo(f.x+Math.cos(d)*r1,f.y+Math.sin(d)*r1);x.stroke()}}
-     x.fillStyle='#fff';x.beginPath();x.arc(hx,hy,wide?4:3.2,0,7);x.fill()}
-    /* the swallow */
-    const OR=SR+(wide?14:10),ox=hx+Math.cos(swA)*OR,oy=hy+Math.sin(swA)*OR,sz=wide?32:24,fl=1-.2*Math.abs(Math.sin(performance.now()/90));
-    if(BD.x===null){BD.x=ox;BD.y=oy}
-    if(!BD.tgt||!BD.tgt.q){const w=arcs.filter(a=>a.q&&a.pos).sort((p,q)=>p.q-q.q);BD.tgt=w[0]||null}
-    const tx=BD.tgt?BD.tgt.pos[0]:ox,ty=BD.tgt?BD.tgt.pos[1]:oy,dd=Math.hypot(tx-BD.x,ty-BD.y)||1,stp=BD.tgt?Math.min(dd,Math.max(dd*.14,wide?8:6)):dd*.14,vx=(tx-BD.x)/dd*stp,vy=(ty-BD.y)/dd*stp;BD.x+=vx;BD.y+=vy;if(BD.tgt)BD.tgt.ch=(BD.tgt.ch||0)+1;
-    const want=Math.hypot(vx,vy)>.6?Math.atan2(vy,vx)+Math.PI/2:swA+Math.PI;let da=want-BD.ang;da=Math.atan2(Math.sin(da),Math.cos(da));BD.ang+=da*.3;
-    if(BD.tgt&&(Math.hypot(tx-BD.x,ty-BD.y)<12||BD.tgt.ch>120)){hits.push({x:tx,y:ty,t:0,s:Math.random()*6});reset(BD.tgt);BD.tgt=null}
-    const bx=BD.x,by=BD.y;
-    x.save();x.translate(bx,by);x.rotate(BD.ang);x.scale(sz/100*fl,sz/100);x.translate(-50,-52);x.shadowColor='#000';x.shadowBlur=22;x.fillStyle='#050505';x.fill(SW);x.shadowBlur=10;x.fill(SW);x.shadowBlur=0;x.lineWidth=100/sz*1.1;x.strokeStyle='rgba(205,208,214,.55)';x.stroke(SW);x.restore();
-    const l1=T('Your network');x.font='600 13px "Manrope",sans-serif';const lw=x.measureText(l1).width,off=SR+(wide?34:26),lx=hx+off+lw>w-12?hx-off-lw:hx+off;x.fillStyle=INK;x.fillText(l1,lx,hy+4);
   }
   function stepGlobe(){
     rot=Math.sin(Date.now()/9000)*.35+mx*.25; // sway so your network stays in view
-    swA+=.05;
-    for(const a of arcs){a.t+=a.sp*(a.f??1);if(a.t>=1)reset(a)}
-    for(const f of hits)f.t+=.03;while(hits.length&&hits[0].t>=1)hits.shift();
-    shieldGlow*=.93;
+    for(const a of arcs){a.t+=a.sp;if(a.t>=1)reset(a)}
   }
 
   /* radar */
