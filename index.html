@@ -1439,6 +1439,32 @@ html.day .f2-boxes span.w1>u{background:#fbfbf9}
 .ap-sub{align-items:baseline}.ap-k{font:600 22px/1.25 "Manrope",sans-serif;margin:0}.ap-k em{font-style:normal;color:var(--gold)}.ap-lede{margin:0;color:var(--mute);font-size:15.5px;max-width:60ch}
 .ap-part .ap-steps{margin-top:22px}
 .ap-part h2{font-size:clamp(30px,3.8vw,50px)}
+/* plainer look: one highlighted heading, flat buttons, badges and cards */
+h2 em,h3 em,.f2-close em,.f2-head h2 em,.f2-intro h3 em,.climax h2 em,.swallow h2 em,html.day h2 em,html.day h3 em{color:inherit!important;background:none!important;-webkit-text-fill-color:currentColor!important;font-weight:inherit!important;font-style:normal!important;animation:none!important;text-shadow:none!important}
+.airmail h3 em,html.day .airmail h3 em{color:#b03a45!important;-webkit-text-fill-color:#b03a45!important;font-style:italic!important;font-weight:700!important}
+.hud-line{margin:clamp(36px,6vw,72px) 0 0;padding-top:18px;border-top:1px solid var(--rule);font-size:15px;color:var(--mute)}
+.btn.hot,.btn.hot:hover{background:#a8452f!important;border-color:transparent!important;color:#f8eee8!important;box-shadow:none!important;transform:none!important}
+.btn.hot:hover{background:#8e3727!important}
+html.day .btn.hot,html.day .btn.hot:hover{background:#2f6aa3!important;color:#fff!important}
+html.day .btn.hot:hover{background:#245789!important}
+.btn.hot::before,.btn .st{display:none!important}
+.pbadge,.cbadge,.hbadges img,.f2-badges img,html.day .pbadge,html.day .cbadge,html.day .hbadges img,html.day .f2-badges img{filter:none!important}
+.seal,html.day .seal{box-shadow:none!important}
+.f2-card,.f2-who{background:#151b22!important;border:1px solid #ffffff1f!important;border-radius:4px!important;box-shadow:none!important}
+html.day .f2-card,html.day .f2-who{background:#dfe5eb!important;border-color:#1a24332b!important}
+.f2-ico{display:none!important}.f2-card h4{margin-top:0!important}
+.plan,.plan.best,html.day .plan.best{box-shadow:none!important}
+.plan.best{background:transparent!important}
+html.day .plan.best{background:transparent!important}
+.front:before{display:none!important}
+.fgrid{display:block!important;max-width:880px}
+.front,html.day .front{display:grid;grid-template-columns:64px minmax(0,1fr);column-gap:22px;background:none!important;border:0!important;border-top:1px solid var(--rule)!important;border-radius:0!important;padding:24px 0!important}
+.front:last-child{border-bottom:1px solid var(--rule)!important}
+.front .rank{grid-row:1/4;font-size:48px!important}
+.front small{margin:0 0 4px!important}
+.front h3{margin:0 0 6px}
+html.day .f2-msg>p,html.day .eg-foot,html.day .eg-foot em{color:#1b2330!important;-webkit-text-fill-color:currentColor!important;background:none!important}
+.eg-foot em{color:inherit!important}
 html.day .thm .sun{display:none}
 .lg-day{display:none!important}html.day .lg-night{display:none!important}html.day .lg-day{display:block!important}@media(max-width:520px){html.day .lg-full.lg-day{display:none!important}}@media(min-width:521px){html.day .lg-icon.lg-day{display:none!important}}
 html:not(.day) .thm .moon{display:none}
@@ -1479,12 +1505,7 @@ html.themefade,html.themefade *{transition:background-color .5s,color .5s,border
       <a class="btn hot" href="#/contact">Book a scoping call</a>
       <a class="hbadges" href="#pricing" aria-label="Silver and gold Protected by CyberNet badges, see plans"><img src="badges/cybernet-badge-silver.svg" alt="Silver Protected by CyberNet badge" width="50" height="50"><img src="badges/cybernet-badge-gold.svg" alt="Gold Protected by CyberNet badge" width="50" height="50"></a>
     </div>
-    <div class="hud">
-      <span><b class="r">Groundbreaking</b>threat intelligence software</span>
-      <span><b>24/7</b>monitoring of your attack surface</span>
-      <span><b>3 fronts</b>vulnerabilities, dark web, threat feeds</span>
-      <span><b>From $750</b>per month, badge included</span>
-    </div>
+    <p class="hud-line">From $750 a month, with one analyst assigned only to your company.</p>
   </div>
 </header>
 
@@ -1525,7 +1546,7 @@ html.themefade,html.themefade *{transition:background-color .5s,color .5s,border
       <div class="eg-top">
         <div class="eg-copy">
           <p class="ck">Our engine</p>
-          <h3>Ground-breaking research. <em>Built for every business.</em></h3>
+          <h3>Started as research. Now it watches your company.</h3>
           <p>Our scanning engine began as a research project with one question: how well can we map everything connected to an organisation, and see which weaknesses attackers will actually use to break in? Today it does exactly that for you, so nothing escapes.</p>
         </div>
         <div class="eg-stat"><b>90%</b><span>of the time we matched the industry benchmark built on real-world exploitation data, without needing that proprietary data.</span></div>
@@ -1534,7 +1555,7 @@ html.themefade,html.themefade *{transition:background-color .5s,color .5s,border
         <svg class="eg-trail" aria-hidden="true"><path class="eg-tr-bg"/><path class="eg-tr"/><circle class="eg-tip" r="4"/></svg>
         <ul class="eg-row"><li class="eg-b"><div class="eg-art"><svg viewBox="0 0 160 130" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 118H154"/><path d="M14 118V72l20-20 26-8 26 8 20 20v46"/><path d="M14 72h92"/><path d="M46 118V88h28v30M46 88l28 30M74 88l-28 30"/><rect x="52" y="58" width="16" height="12" rx="1"/><path d="M118 118V58a12 12 0 0 1 24 0v60"/><path d="M118 74h24M118 92h24"/><path d="M6 126h40M60 126h50M122 126h32" opacity=".45"/></svg><svg class="eg-ok" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.4 9.4-8 11-4.6-1.6-8-6-8-11V5z"/><path d="M8.5 12l2.5 2.5 4.5-5" fill="none"/></svg></div><p>Family farm</p><small>Supplier portals and farm sensors</small></li><li class="eg-b"><div class="eg-art"><svg viewBox="0 0 160 130" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 118H154"/><path d="M24 118V54h112v64"/><path d="M18 54l8-20h108l8 20"/><path d="M18 54c0 7 12 7 12 0 0 7 13 7 13 0 0 7 12 7 12 0 0 7 13 7 13 0 0 7 12 7 12 0 0 7 13 7 13 0 0 7 12 7 12 0 0 7 13 7 13 0 0 7 12 7 12 0"/><path d="M42 34l-4 20M66 34l-2 20M94 34l2 20M118 34l4 20" opacity=".5"/><rect x="34" y="72" width="50" height="30" rx="2"/><path d="M34 87h50M50 72v30M66 72v30" opacity=".55"/><path d="M98 118V72h26v46"/><circle cx="118" cy="96" r="1.6" fill="currentColor"/></svg><svg class="eg-ok" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.4 9.4-8 11-4.6-1.6-8-6-8-11V5z"/><path d="M8.5 12l2.5 2.5 4.5-5" fill="none"/></svg></div><p>Corner shop</p><small>Card terminal and online orders</small></li><li class="eg-b"><div class="eg-art"><svg viewBox="0 0 160 130" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 118H154"/><path d="M20 118V52h80v66"/><path d="M14 52h92l-6-14H20z"/><path d="M84 38V22h10v16"/><path d="M89 16c-4-4 4-6 0-10" opacity=".55"/><path d="M30 88h30"/><path d="M33 88a12 12 0 0 1 24 0"/><path d="M45 74v2"/><path d="M68 118V68h22v50"/><path d="M118 118V84M110 118h16"/><path d="M106 84h24M118 84V56M104 66c4-14 24-14 28 0z"/><path d="M30 100h30" opacity=".5"/></svg><svg class="eg-ok" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.4 9.4-8 11-4.6-1.6-8-6-8-11V5z"/><path d="M8.5 12l2.5 2.5 4.5-5" fill="none"/></svg></div><p>Restaurant</p><small>Bookings, delivery apps and guest Wi-Fi</small></li><li class="eg-b"><div class="eg-art"><svg viewBox="0 0 160 130" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 118H154"/><path d="M48 118V20h48v98"/><path d="M72 20V6"/><path d="M96 118V48h34v70"/><path d="M26 118V64h22"/><path d="M58 32h8M78 32h8M58 46h8M78 46h8M58 60h8M78 60h8M58 74h8M78 74h8M58 88h8M78 88h8" opacity=".6"/><path d="M106 60h14M106 74h14M106 88h14M34 76h8M34 90h8" opacity=".6"/><path d="M64 118v-14h16v14"/></svg><svg class="eg-ok" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.4 9.4-8 11-4.6-1.6-8-6-8-11V5z"/><path d="M8.5 12l2.5 2.5 4.5-5" fill="none"/></svg></div><p>Corporation</p><small>Cloud, offices and thousands of accounts</small></li></ul>
       </div>
-      <p class="eg-foot">One engine, <em>tailored to every business</em></p>
+      <p class="eg-foot">One engine, set up for each business</p>
     </div>
   </div>
 </section>
@@ -1551,21 +1572,21 @@ html.themefade,html.themefade *{transition:background-color .5s,color .5s,border
     <div class="f2-stage" id="f2stage">
       <svg class="f2-svg" id="f2svg" aria-hidden="true"><path id="f2a"/><path id="f2b"/><g id="f2bin"><g class="bn"><path d="M-24 -27 L-20 30 Q-20 33 -17 33 H17 Q20 33 20 30 L24 -27 Z"/><path class="rib" d="M-11 -18 L-9.5 24 M0 -18 V24 M11 -18 L9.5 24"/></g><g id="f2lid"><rect x="-29" y="-34" width="58" height="6" rx="2"/><path d="M-8 -34 V-39 Q-8 -41 -6 -41 H6 Q8 -41 8 -39 V-34"/></g></g><circle id="f2dot" r="4.5"/></svg>
       <div class="f2-head">
-        <h2 id="focus-h">We take care of our customers <em>uniquely</em></h2>
+        <h2 id="focus-h">You get one message, not a pile of alerts</h2>
         <div class="f2-caps"><p class="f2-cap on" id="f2c1"><i></i>Most providers send unclear alerts at once.</p><p class="f2-cap" id="f2c2"><i></i>Your analyst reads it all. You get one message.</p></div>
       </div>
       <div class="f2-pile" id="f2pile">
         <p class="f2-count"><b><i id="ncount">0</i> alerts this week</b></p>
         <div class="f2-boxes" id="f2boxes" aria-hidden="true"></div>
       </div>
-      <div class="f2-msg f2-one f2-txt" id="f2msg"><p>One clear message</p><span class="f2-msub">We close the gap of unclear communication, so security is easy to understand for everyone.</span></div>
+      <div class="f2-msg f2-one f2-txt" id="f2msg"><p>One clear message</p><span class="f2-msub">Your analyst reads every alert and sends you one plain message with what to fix.</span></div>
     </div>
   </div>
   <div class="f2-path" id="f2path">
     <div class="f2-vl" aria-hidden="true"><i id="f2fill"></i></div>
     <div class="f2-intro">
       <p class="ck">Your dedicated analyst</p>
-      <h3>One person, <em>assigned only to your company!</em></h3>
+      <h3>One analyst, assigned only to your company</h3>
     </div>
     <div class="f2-node">
       <div class="f2-card">
@@ -1578,7 +1599,7 @@ html.themefade,html.themefade *{transition:background-color .5s,color .5s,border
       <div class="f2-card">
         <svg class="f2-ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M8 12a4 4 0 0 1 4-4h18a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H18l-7 6v-6a4 4 0 0 1-3-4z"/><path d="M38 18h2a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4h-1v5l-6-5H24a4 4 0 0 1-4-4v-2"/></svg>
         <h4>When you want advice</h4>
-        <p>Planning a change to your architecture? On the Silver and Gold plans, consulting is free. Ask the person who watches your systems every day.</p>
+        <p>Planning a change to your architecture? On both monthly plans, consulting is free. Ask the person who watches your systems every day.</p>
       </div>
     </div>
     <div class="f2-node">
@@ -1591,8 +1612,8 @@ html.themefade,html.themefade *{transition:background-color .5s,color .5s,border
     <div class="f2-end">
       <div class="f2-who">
         <span class="f2-badges"><img src="badges/cybernet-badge-silver.svg" alt="Silver Protected by CyberNet badge" width="84" height="84"><img src="badges/cybernet-badge-gold.svg" alt="Gold Protected by CyberNet badge" width="84" height="84"></span>
-        <p class="f2-close">The best thing about us? <em>You don't need to know anything about security.</em></p>
-        <p class="f2-sub">We handle everything and keep it simple for you.</p>
+        <p class="f2-close">You don't need to know anything about security.</p>
+        <p class="f2-sub">Your analyst handles it and tells you, in plain words, what to fix.</p>
         <a class="btn hot" href="#pricing">Subscribe now</a>
       </div>
     </div>
@@ -1997,7 +2018,7 @@ const POSTS = [
     {n:'Intelligence and Guided Fixes',p:'$1,500',per:'per month',best:1,badge:'gold',items:['Everything in Intelligence','24/7 guidance from your analyst team, day or night','Gold "Protected by CyberNet" badge for your website','Step-by-step guidance to fix each issue','Architecture recommendations matched to your vulnerabilities','Upgrade paths for end-of-life runtimes and frameworks','Identification of incompatible languages or components in your stack'],cta:'Choose Intelligence and Guided Fixes',v:'Intelligence and Guided Fixes'},
     {n:'AI App or Website Review',p:'$500',per:'one-time engagement',items:['Analyst review of your website or an app built with AI tools','Exposed secrets, authentication gaps and input handling','Dependency and hosting configuration','Scalability and maintainability assessment','Written report with a clear fix for each issue'],cta:'Request a review',v:'AI App or Website Review'}
   ];
-  document.getElementById('plans').innerHTML=plans.map(p=>`<div class="plan peek-me${p.best?' best':''}${p.badge?' has-badge':''}">${p.badge?`<img class="pbadge" src="badges/cybernet-badge-${p.badge}.svg" alt="${p.badge==='gold'?'Gold':'Silver'} Protected by CyberNet badge" width="92" height="92">`:''}${p.best?'<span class="badge">Most complete</span>':''}<h3>${p.n}</h3><div class="price">${p.p}</div><div class="per">${p.per}</div><ul>${p.items.map(i=>`<li>${i}</li>`).join('')}</ul><a class="btn ${p.best?'hot':'line'}" href="#/contact" data-plan="${p.v}">${p.cta}</a></div>`).join('');
+  document.getElementById('plans').innerHTML=plans.map(p=>`<div class="plan peek-me${p.best?' best':''}${p.badge?' has-badge':''}">${p.badge?`<img class="pbadge" src="badges/cybernet-badge-${p.badge}.svg" alt="${p.badge==='gold'?'Gold':'Silver'} Protected by CyberNet badge" width="92" height="92">`:''}<h3>${p.n}</h3><div class="price">${p.p}</div><div class="per">${p.per}</div><ul>${p.items.map(i=>`<li>${i}</li>`).join('')}</ul><a class="btn ${p.best?'hot':'line'}" href="#/contact" data-plan="${p.v}">${p.cta}</a></div>`).join('');
 
   /* blog */
   const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
