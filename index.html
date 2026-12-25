@@ -1670,7 +1670,7 @@ body:not(.pg-blog) #blog .am-txt{display:none}
 .am-stamp::before,.am-stamp::after{display:none!important}
 .am-stamp svg{color:var(--nacc)!important;width:20px!important;height:20px!important}
 .am-stamp small{color:var(--mute)!important}
-#blog .airmail h3 em{color:var(--nacc)!important;font-style:normal!important}
+html body #blog .airmail h3 em{color:var(--nacc)!important;font-style:normal!important;-webkit-text-fill-color:currentColor!important;background:none!important}
 #reader .bar{background:var(--bg)!important;border-bottom:1px solid var(--rule)}
 #reader .bar .logo{color:var(--ink)!important}
 #reader figcaption,#reader figcaption *,#reader small,#reader .cont{color:var(--mute)!important;font-style:normal!important}
@@ -1702,6 +1702,9 @@ html:not(.day) #reader .steps li:last-child{color:#1b1209!important}
 #reader .notice b{font:700 15px/1.3 "Manrope",sans-serif!important;color:var(--ink)!important}
 #reader .notice p{text-align:left!important;color:var(--mute)!important}
 #reader .notice .btn{display:flex!important;justify-content:center!important;align-items:center!important;width:100%;box-sizing:border-box;text-align:center!important}
+.nc-pic,#reader .np-fig .pic{background:#111418!important}
+body:not(.pg-blog) #blog .post.nc:not(:first-child) .nc-pic{aspect-ratio:16/9!important}
+body:not(.pg-blog) #blog .post.nc:not(:first-child) .cv-t,#reader .also .cv-t{display:none}
 /*NEWS-END*/
 html.day .thm .sun{display:none}
 .lg-day{display:none!important}html.day .lg-night{display:none!important}html.day .lg-day{display:block!important}@media(max-width:520px){html.day .lg-full.lg-day{display:none!important}}@media(min-width:521px){html.day .lg-icon.lg-day{display:none!important}}
@@ -2263,48 +2266,27 @@ const POSTS = [
   /* Original newspaper-style illustrations, one per topic. A post's own `image` replaces them. */
   let artN=0;
   const ARTMAP={'Stolen credentials':'key','Dark web':'hood','Vulnerability':'server','Social engineering':'phone'};
-  function art(kind,seed){
-    const k='a'+(artN++),I='#1e232a',R='#c2410c',P='#e7eaee';
-    const defs=`<defs><pattern id="h${k}" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="7" stroke="${I}" stroke-width="2.2"/></pattern><pattern id="x${k}" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V7M0 0H7" stroke="${I}" stroke-width="2"/></pattern><pattern id="d${k}" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="4.5" cy="4.5" r="1.7" fill="${I}"/></pattern><pattern id="f${k}" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="4.5" cy="4.5" r="1" fill="${I}"/></pattern><radialGradient id="g${k}" cx="${seed%2?30:70}%" cy="20%" r="80%"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient><mask id="m${k}"><rect width="800" height="400" fill="#fff"/><rect width="800" height="400" fill="url(#g${k})"/></mask></defs>`;
-    const bg=`<rect width="800" height="400" fill="${P}"/><rect width="800" height="400" fill="url(#f${k})" mask="url(#m${k})" opacity=".7"/><path d="M0 352H800" stroke="${I}" stroke-width="3"/><rect y="352" width="800" height="48" fill="url(#h${k})" opacity=".55"/>`;
-    const T=(x,y,t,sz,ex='')=>`<text x="${x}" y="${y}" font-family="Manrope,system-ui,sans-serif" font-size="${sz}" fill="${I}" ${ex}>${t}</text>`;
-    const S={
-      key:`<g transform="translate(70 50) rotate(-4)"><rect width="270" height="120" rx="6" fill="${P}" stroke="${I}" stroke-width="4"/><rect width="270" height="30" fill="url(#x${k})"/>${T(16,62,'USER: j.smith',20,'font-family="monospace"')}${T(16,94,'PASS: ••••••••',20,'font-family="monospace"')}<g transform="translate(150 70) rotate(-14)"><rect width="110" height="40" fill="none" stroke="${R}" stroke-width="4"/>${T(12,29,'NO MFA',22,`fill="${R}" font-weight="700" letter-spacing="2"`)}</g></g>
-        <path d="M470 175V112a75 75 0 0 1 150 0v18" fill="none" stroke="${I}" stroke-width="26"/><path d="M470 175V112a75 75 0 0 1 150 0v18" fill="none" stroke="${P}" stroke-width="8" opacity=".8"/>
-        <rect x="430" y="170" width="240" height="180" rx="16" fill="url(#x${k})" stroke="${I}" stroke-width="7"/><rect x="452" y="192" width="196" height="136" rx="10" fill="${P}" opacity=".55"/><circle cx="550" cy="245" r="20" fill="${I}"/><path d="M540 250h20l8 50h-36z" fill="${I}"/>
-        <g transform="translate(0 0)"><circle cx="190" cy="268" r="58" fill="url(#h${k})" stroke="${I}" stroke-width="7"/><circle cx="190" cy="268" r="20" fill="${P}" stroke="${I}" stroke-width="5"/><rect x="244" y="258" width="300" height="20" fill="${I}"/><path d="M470 278v26h16v-26M500 278v18h14v-18" fill="${I}" stroke="${I}" stroke-width="4"/></g>`,
-      hood:`<circle cx="660" cy="92" r="52" fill="url(#d${k})" stroke="${I}" stroke-width="3"/>
-        <g opacity=".75">${[...Array(9)].map((_,c)=>[...Array(9)].map((_,r)=>T(36+c*22,46+r*30,(c*7+r*3+seed)%2,17,'font-family="monospace"')).join('')).join('')}</g>
-        <path d="M250 352C252 290 290 250 330 214C322 130 370 70 430 70S540 130 530 214C570 250 608 290 610 352Z" fill="url(#x${k})" stroke="${I}" stroke-width="6"/>
-        <path d="M372 230C366 150 400 112 430 112S494 150 488 230Q430 262 372 230Z" fill="${I}"/><circle cx="410" cy="190" r="5" fill="${R}"/><circle cx="450" cy="190" r="5" fill="${R}"/>
-        <path d="M300 300H560L590 352H270Z" fill="${I}"/><path d="M308 300L322 228H538L552 300Z" fill="${P}" stroke="${I}" stroke-width="6"/><rect x="336" y="240" width="188" height="48" fill="url(#h${k})" opacity=".4"/>${T(362,272,'LOGINS FOR SALE',17,`font-weight="700" fill="${R}" letter-spacing="1"`)}`,
-      server:`<rect x="300" y="50" width="210" height="302" rx="6" fill="url(#h${k})" stroke="${I}" stroke-width="7"/>${[0,1,2,3,4,5].map(r=>`<rect x="318" y="${68+r*46}" width="174" height="32" fill="${P}" stroke="${I}" stroke-width="4"/><circle cx="470" cy="${84+r*46}" r="6" fill="${r==2?R:I}"/><path d="M332 ${84+r*46}h90" stroke="${I}" stroke-width="4" stroke-dasharray="6 6"/>`).join('')}
-        <path d="M410 50L388 120L428 160L396 236L436 280L414 352" fill="none" stroke="${R}" stroke-width="8"/>${T(318,38,'FILE TRANSFER',20,'font-weight="700" letter-spacing="3"')}
-        <g transform="translate(70 160) rotate(14)"><rect x="40" y="0" width="150" height="44" fill="${P}" stroke="${I}" stroke-width="5"/><rect x="40" y="0" width="90" height="44" fill="url(#h${k})"/><rect x="0" y="12" width="40" height="20" fill="${I}"/><path d="M-30 22H0" stroke="${I}" stroke-width="10"/><path d="M190 22H250" stroke="${I}" stroke-width="4"/>${T(140,30,'SQL',18,`font-weight="700" fill="${R}"`)}</g>
-        ${[[580,80,-12],[640,170,9],[570,250,-4],[690,60,18]].map(([x,y,r])=>`<g transform="translate(${x} ${y}) rotate(${r})"><rect width="88" height="110" fill="${P}" stroke="${I}" stroke-width="4"/>${[0,1,2,3,4,5].map(l=>`<path d="M12 ${18+l*15}h${l%3?64:44}" stroke="${I}" stroke-width="4"/>`).join('')}</g>`).join('')}
-        <path d="M520 140q30-20 46-40M524 210q40 0 70-20M520 280q30 10 50 0" fill="none" stroke="${I}" stroke-width="3" stroke-dasharray="8 7"/>`,
-      phone:`<path d="M500 330c30 0 20-30 44-30s14 30 40 30 16-30 40-30" fill="none" stroke="${I}" stroke-width="5" opacity="0"/>
-        <path d="M170 340L222 212Q232 192 256 192H424Q448 192 458 212L510 340Z" fill="url(#h${k})" stroke="${I}" stroke-width="7" stroke-linejoin="round"/>
-        <rect x="160" y="336" width="360" height="16" rx="6" fill="${I}"/>
-        <circle cx="340" cy="272" r="58" fill="${P}" stroke="${I}" stroke-width="6"/>${[...Array(10)].map((_,j)=>{const a=(-60+j*27)*Math.PI/180;return `<circle cx="${(340+38*Math.cos(a)).toFixed(1)}" cy="${(272+38*Math.sin(a)).toFixed(1)}" r="8" fill="${P}" stroke="${I}" stroke-width="3"/>`}).join('')}<circle cx="340" cy="272" r="17" fill="${I}"/><path d="M388 236l14-10" stroke="${I}" stroke-width="5"/>
-        <rect x="236" y="168" width="22" height="30" fill="${I}"/><rect x="422" y="168" width="22" height="30" fill="${I}"/>
-        <path d="M232 150Q340 128 448 150" fill="none" stroke="${I}" stroke-width="26" stroke-linecap="round"/>
-        <path d="M188 150q8-34 58-30q16 2 14 24q-2 30-30 34q-46 4-42-28Z" fill="${I}"/><path d="M492 150q-8-34-58-30q-16 2-14 24q2 30 30 34q46 4 42-28Z" fill="${I}"/>
-        <path d="M200 158c-28 10-40 40-18 60s-10 44 10 60 0 40-12 54" fill="none" stroke="${I}" stroke-width="5" stroke-dasharray="14 4"/>
-        <path d="M150 96q-14 22 0 44M128 84q-24 34 0 68M530 96q14 22 0 44M552 84q24 34 0 68" fill="none" stroke="${R}" stroke-width="5" stroke-linecap="round"/>
-        <path d="M560 160H780V300H628L590 336L600 300H560Z" fill="${P}" stroke="${I}" stroke-width="5"/>${T(576,198,'“Hi, it’s me. I lost',20,'font-style="italic"')}${T(576,228,'my phone. Can you',20,'font-style="italic"')}${T(576,258,'reset my password?”',20,'font-style="italic"')}${T(576,288,'— caller posing as staff',13,`fill="${R}"`)}`
+  function art(kind,seed,p){
+    const k='a'+(artN++),W='#e6e8eb',A='#e8824a',M='#8b929b';
+    const ln=(d,c=W,w=5)=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"/>`;
+    const IC={
+      key:`${ln('M40 128a34 34 0 1 0 68 0a34 34 0 1 0-68 0')}${ln('M62 128a12 12 0 1 0 24 0a12 12 0 1 0-24 0',M,4)}${ln('M108 128H236')}${ln('M196 128v26M220 128v18')}<rect x="104" y="36" width="132" height="40" rx="8" fill="none" stroke="${M}" stroke-width="4"/>${[0,1,2,3,4,5].map(n=>`<circle cx="${124+n*18}" cy="56" r="4.5" fill="${A}"/>`).join('')}`,
+      hood:`${ln('M70 128a70 70 0 1 0 140 0a70 70 0 1 0-140 0')}${ln('M110 128a30 70 0 1 0 60 0a30 70 0 1 0-60 0',M,4)}${ln('M72 106H208M72 150H208',M,4)}${ln('M140 58V198',M,4)}<g transform="translate(176 150)"><rect x="0" y="0" width="74" height="44" rx="6" fill="#151a20" stroke="${A}" stroke-width="4"/>${ln('M14 15H58M14 29H44',A,4)}</g>`,
+      server:`${[0,1,2].map(r=>`<rect x="60" y="${52+r*52}" width="160" height="40" rx="6" fill="none" stroke="${W}" stroke-width="5"/><circle cx="${196}" cy="${72+r*52}" r="5" fill="${r===1?A:M}"/>${ln(`M80 ${72+r*52}H140`,M,4)}`).join('')}${ln('M150 36L132 82L158 104L136 150L162 172L146 214',A,5)}`,
+      phone:`${ln('M58 92c0-22 18-36 40-36h0c8 0 12 6 14 12l8 24c2 7-1 13-7 16l-12 6c8 20 24 36 44 44l6-12c3-6 9-9 16-7l24 8c6 2 12 6 12 14v0c0 22-14 40-36 40C106 201 58 153 58 92Z')}<g transform="translate(150 40)"><rect x="0" y="0" width="100" height="58" rx="10" fill="none" stroke="${A}" stroke-width="4.5"/>${ln('M24 58L18 76L40 58',A,4.5)}${ln('M20 22H80M20 38H62',A,4)}</g>`
     };
-    let sc=S[kind];
-    if(!sc){const cx=420+(seed%300),cy=60+(seed>>8)%180;sc=`<circle cx="${cx}" cy="${cy}" r="140" fill="url(#d${k})" stroke="${R}" stroke-width="4"/>`}
-    return `<svg viewBox="0 0 800 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${defs}${bg}${sc}</svg>`;
+    const ic=IC[kind]||IC.server;
+    const f=p&&p.facts&&p.facts[0];
+    const txt=f?`<g class="cv-t"><text x="84" y="70" font-family="Manrope,system-ui,sans-serif" font-size="17" font-weight="700" letter-spacing="2.5" fill="${A}">${esc((p.tag||'').toUpperCase())}</text><text x="82" y="292" font-family="Manrope,system-ui,sans-serif" font-size="76" font-weight="700" letter-spacing="-2" fill="#fff">${esc(f[0])}</text><text x="84" y="330" font-family="Manrope,system-ui,sans-serif" font-size="21" fill="${M}">${esc(f[1])}</text></g>`:'';
+    return `<svg viewBox="0 0 800 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="g${k}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#171b21"/><stop offset="1" stop-color="#0f1215"/></linearGradient><pattern id="p${k}" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity=".045" stroke-width="1"/></pattern><radialGradient id="r${k}" cx="77%" cy="50%" r="40%"><stop offset="0" stop-color="${A}" stop-opacity=".16"/><stop offset="1" stop-color="${A}" stop-opacity="0"/></radialGradient></defs><rect width="800" height="400" fill="url(#g${k})"/><rect width="800" height="400" fill="url(#p${k})"/><rect width="800" height="400" fill="url(#r${k})"/><rect x="0" y="396" width="800" height="4" fill="${A}" opacity=".9"/><g transform="translate(476 72)">${ic}</g>${txt}</svg>`;
   }
   function fig(p){
     let h=0;for(const c of p.slug)h=(h*31+c.charCodeAt(0))>>>0;
-    const pic=p.image?`<img src="${esc(p.image)}" alt="${esc(p.caption||'')}" loading="lazy">`:art(p.art||ARTMAP[p.tag],h);
+    const pic=p.image?`<img src="${esc(p.image)}" alt="${esc(p.caption||'')}" loading="lazy">`:art(p.art||ARTMAP[p.tag],h,p);
     const cap=(p.caption||p.credit)?`<figcaption><span>${esc(p.caption||'')}</span>${p.credit||!p.image?`<small>${esc(p.credit||'Illustration: CyberNet')}</small>`:''}</figcaption>`:'';
     return `<figure class="np-fig"><div class="pic">${pic}</div>${cap}</figure>`;
   }
-  function pic(p){let h=0;for(const c of p.slug)h=(h*31+c.charCodeAt(0))>>>0;return `<span class="nc-pic">${p.image?`<img src="${esc(p.image)}" alt="${esc(p.caption||'')}" loading="lazy">`:art(p.art||ARTMAP[p.tag],h)}</span>`}
+  function pic(p){let h=0;for(const c of p.slug)h=(h*31+c.charCodeAt(0))>>>0;return `<span class="nc-pic">${p.image?`<img src="${esc(p.image)}" alt="${esc(p.caption||'')}" loading="lazy">`:art(p.art||ARTMAP[p.tag],h,p)}</span>`}
   const meta=p=>`<span class="nc-meta"><b>${esc(p.tag)}</b><span>${esc(p.date)}</span><span>${esc(p.read)}</span></span>`;
   const issue=i=>POSTS.length-i, ptilt=i=>[-1.6,1.2,-.7,1.8,-1.2,.6][i%6];
   const EARS=['Verified by analysts','Free edition'];
