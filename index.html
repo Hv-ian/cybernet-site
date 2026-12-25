@@ -2062,7 +2062,7 @@ app.get("/api/users/:id", async (req, res) =&gt; {
     <p><b>Necessary, always on.</b> Remembers your choice in your browser, and lets the last section of this page read what your browser shares and show it back to you. Nothing leaves your browser.</p>
     <p><b>IP lookup, with Allow all.</b> Your browser asks <a href="https://ipapi.co/privacy/" target="_blank" rel="noopener">ipapi.co</a> for your public IP address and approximate location.</p>
     <p><b>Don't allow</b> turns everything off. The last section of this page can't work without it, so it is removed.</p>
-    <div class="row"><button class="btn line sm" type="button" id="cback">Back</button><button class="btn line sm" type="button" id="cdeny">Don't allow</button></div>
+    <div class="row"><button class="btn hot sm" type="button" id="cpallow">Allow all</button><button class="btn line sm" type="button" id="cpnec">Only necessary</button><button class="btn line sm" type="button" id="cdeny">Don't allow</button><button class="clink" type="button" id="cback">Back</button></div>
   </div>
 </div>
 
@@ -2411,6 +2411,8 @@ const POSTS = [
   const accept=v=>{setC(v);closeC();document.body.classList.remove('nostory');const r=story.getBoundingClientRect();if(pending||(r.top<innerHeight&&r.bottom>0))buildStory()};
   document.getElementById('callow').addEventListener('click',()=>accept('yes'));
   document.getElementById('cnec').addEventListener('click',()=>accept('local'));
+  document.getElementById('cpallow').addEventListener('click',()=>accept('yes'));
+  document.getElementById('cpnec').addEventListener('click',()=>accept('local'));
   document.getElementById('cset').addEventListener('click',()=>cbox.classList.add('set'));
   document.getElementById('cback').addEventListener('click',()=>cbox.classList.remove('set'));
   document.getElementById('cfoot').addEventListener('click',()=>openC(true));
