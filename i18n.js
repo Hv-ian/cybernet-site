@@ -327,7 +327,7 @@ window.I18N={
 "All of this keeps your company <em>ahead of the game</em>.",
 "Subscribe now and get your own analyst.",
 "Subscribe now",
-"The best thing about us? <em>You don't need to know anything about security.</em>",
+"Best thing about us? <em>You don't need to know anything about security.</em>",
 "Your analyst handles it and tells you, in plain words, what to fix.",
 "How major breaches actually happened, and what they mean for organisations like yours.",
 "A new insight every day on Instagram",
