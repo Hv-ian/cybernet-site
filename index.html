@@ -999,21 +999,6 @@ body:not(.pg-blog) #blog .nav2,body:not(.pg-blog) #blog .dots,body:not(.pg-blog)
 .bl-ig{display:inline-flex;align-items:center;gap:10px;color:var(--mute);text-decoration:none;font-size:15px}
 .bl-ig svg{width:20px;height:20px;color:var(--gold)}
 .bl-ig:hover{color:var(--ink)}
-body:not(.pg-blog) #posts{display:flex;justify-content:center;align-items:flex-start;gap:0;margin:0;padding:30px 0 10px;overflow:visible;scroll-snap-type:none;cursor:default;min-height:380px}
-body:not(.pg-blog) #posts .post{flex:0 0 250px;width:250px;padding:12px 14px 14px;gap:6px;animation:none!important;transform-origin:50% 120%;transition:translate .45s cubic-bezier(.2,.9,.3,1.2),rotate .45s cubic-bezier(.2,.9,.3,1.2),box-shadow .3s;box-shadow:inset 0 0 0 1px #00000014,inset 0 0 60px #8a6a3a40,0 20px 40px -14px #000d}
-body:not(.pg-blog) #posts .post+.post{margin-left:-150px}
-body:not(.pg-blog) #posts .post:nth-child(1){rotate:-9deg;translate:0 22px;z-index:1}
-body:not(.pg-blog) #posts .post:nth-child(2){rotate:-3deg;translate:0 4px;z-index:2}
-body:not(.pg-blog) #posts .post:nth-child(3){rotate:3deg;translate:0 4px;z-index:3}
-body:not(.pg-blog) #posts .post:nth-child(4){rotate:9deg;translate:0 22px;z-index:4}
-body:not(.pg-blog) #posts .post.hot,body:not(.pg-blog) #posts .post:focus-visible{rotate:0deg;translate:0 -18px;z-index:9;box-shadow:inset 0 0 0 1px #00000014,inset 0 0 60px #8a6a3a40,0 34px 60px -18px #000,0 0 0 2px var(--gold)}
-body:not(.pg-blog) #posts .post .np-cols,body:not(.pg-blog) #posts .post .np-inside,body:not(.pg-blog) #posts .post .np-more,body:not(.pg-blog) #posts .post .np-line>span:last-child{display:none}
-body:not(.pg-blog) #posts .post h3{font-size:19px;line-height:1.08}
-body:not(.pg-blog) #posts .post .np-mast{font-size:19px}
-body:not(.pg-blog) #posts .post .np-fig{margin:4px 0 0}
-body:not(.pg-blog) #posts .post .np-fig figcaption,body:not(.pg-blog) #posts .post .np-fig small{display:none}
-@media(max-width:860px){body:not(.pg-blog) #blog .wrap{grid-template-columns:minmax(0,1fr)}body:not(.pg-blog) #posts{min-height:330px}body:not(.pg-blog) #posts{justify-content:center;padding-left:0}body:not(.pg-blog) #posts .post{flex-basis:160px;width:160px}body:not(.pg-blog) #posts .post+.post{margin-left:-116px}body:not(.pg-blog) #posts .post{transform-origin:50% 100%}body:not(.pg-blog) #posts .post:nth-child(1){rotate:-6deg}body:not(.pg-blog) #posts .post:nth-child(2){rotate:-2deg}body:not(.pg-blog) #posts .post:nth-child(3){rotate:2deg}body:not(.pg-blog) #posts .post:nth-child(4){rotate:6deg}body:not(.pg-blog) #posts .post h3{font-size:16px}body:not(.pg-blog) #posts .post .np-mast{font-size:15px}}
-@media(prefers-reduced-motion:reduce){body:not(.pg-blog) #posts .post{transition:none}}
 /* smoother word-by-word lighting in the "why it matters" line: longer, overlapping fades */
 @supports (animation-timeline: view()){@media(prefers-reduced-motion:no-preference){
   .urgent .w{opacity:.14;animation:lit2 ease-in-out both;animation-timeline:--u;animation-range:cover calc(8% + var(--i)*1.9%) cover calc(30% + var(--i)*1.9%);will-change:opacity}
@@ -1585,7 +1570,7 @@ html.day .eg-scene small{color:#4b5563!important}
 html.day .dev-pitch,html.day .ai-more{color:#24568a!important}
 html.day .f2-boxes u s{background:#d9dce1!important}html.day .f2-boxes u i{border-bottom-color:#cfd3d9!important;color:#5b6472!important}
 body .f2-who .f2-close{color:#f0a37a!important;font-weight:700!important;letter-spacing:-.01em}
-html.day body .f2-who .f2-close{color:#2f6aa3!important}
+html.day body .f2-who .f2-close{color:#23588b!important}
 body .f2-who .f2-close em{display:block!important;margin-top:.15em;color:#f1ece4!important;-webkit-text-fill-color:#f1ece4!important;font-weight:300!important}
 html.day body .f2-who .f2-close em{color:#151b26!important;-webkit-text-fill-color:#151b26!important}
 a,button,.btn,select,summary,label[for],[role=button],.plan,.plan *,.f2-card,.f2-who,.post,.front,.eg-b,.hbadges,.cbadge,.np-fig,.clist a,#posts,.plans.hand>*.on{cursor:pointer!important}
@@ -1599,6 +1584,125 @@ html.day .fg-art .sh-o,html.day .fg-art .sh-k{stroke:#2f6aa3}html.day .fg-art .s
 @media(max-width:900px){.fg-art{display:none!important}}
 html:not(.day) .eg-copy h3,html:not(.day) .f2-msg>p,html:not(.day) .eg-foot,html:not(.day) .eg-foot em{color:#f2f2f0!important;-webkit-text-fill-color:currentColor!important;background:none!important}
 html:not(.day) .front .rank{color:#e8824a!important}html:not(.day) .front:nth-child(3) .rank{color:#8a8d93!important}
+/*NEWS-START*/
+:root{--nacc:#e8824a}html.day{--nacc:#23588b}
+#blog .lede.blog-only{display:none!important}body.pg-blog #blog .bl-lede{display:block!important}
+#blog .posts{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 28px;overflow:visible;scroll-snap-type:none;cursor:default;padding:0;margin:28px 0 0;min-height:0}
+#blog .nav2,#blog .dots{display:none!important}
+.post.nc{all:unset;box-sizing:border-box;display:flex;flex-direction:column;cursor:pointer;color:var(--ink);font-family:"Manrope",system-ui,sans-serif;text-align:left;min-width:0}
+.post.nc::after{display:none}
+.post.nc:focus-visible,.ft:focus-visible{outline:2px solid var(--nacc);outline-offset:4px;border-radius:6px}
+.nc-pic{display:block;aspect-ratio:16/9;overflow:hidden;border-radius:6px;background:#e7eaee}
+.nc-pic svg,.nc-pic img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.post.nc:hover .nc-pic>*,.ft:hover .nc-pic>*{transform:scale(1.035)}
+.nc-txt{display:flex;flex-direction:column;gap:8px;padding-top:16px;min-width:0}
+.nc-meta{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline;font:500 12.5px/1.3 "Manrope",sans-serif;color:var(--mute)}
+.nc-meta b{color:var(--nacc);font-weight:700;text-transform:uppercase;letter-spacing:.08em;font-size:11.5px}
+.post.nc h3{font:650 20px/1.28 "Manrope",sans-serif;letter-spacing:-.01em;color:var(--ink);margin:0}
+.post.nc:hover h3,.ft:hover h3{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+.nc-txt p{margin:0;font-size:14.5px;line-height:1.55;color:var(--mute);max-width:none}
+.nc-foot{font:600 13px/1 "Manrope",sans-serif;color:var(--ink);margin-top:4px}
+body:not(.pg-blog) #blog .wrap{display:block}
+body:not(.pg-blog) #blog .bhead{display:block;border-bottom:1px solid var(--rule);padding-bottom:20px}
+body:not(.pg-blog) #blog .bhead>div{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:24px;align-items:end}
+body:not(.pg-blog) #blog .bhead h2{margin:0 0 8px;grid-column:1}
+body:not(.pg-blog) #blog .bl-lede{grid-column:1;margin:0!important}
+body:not(.pg-blog) #blog .bl-more{grid-column:2;grid-row:1/3;margin:0;white-space:nowrap;align-self:end}
+body:not(.pg-blog) #blog .posts{grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);grid-template-rows:repeat(3,auto);gap:0 40px;margin-top:32px}
+body:not(.pg-blog) #blog .post.nc:first-child{grid-row:1/4}
+body:not(.pg-blog) #blog .post.nc:first-child h3{font-size:clamp(24px,2.3vw,30px);line-height:1.18}
+body:not(.pg-blog) #blog .post.nc:first-child .nc-txt p{font-size:15.5px}
+body:not(.pg-blog) #blog .post.nc:not(:first-child){flex-direction:row;gap:20px;align-items:flex-start;padding:22px 0;border-bottom:1px solid var(--rule)}
+body:not(.pg-blog) #blog .post.nc:nth-child(2){padding-top:0}
+body:not(.pg-blog) #blog .post.nc:last-child{border-bottom:0}
+body:not(.pg-blog) #blog .post.nc:not(:first-child) .nc-pic{flex:0 0 168px;aspect-ratio:4/3}
+body:not(.pg-blog) #blog .post.nc:not(:first-child) .nc-txt{padding-top:0;gap:6px}
+body:not(.pg-blog) #blog .post.nc:not(:first-child) h3{font-size:17px}
+body:not(.pg-blog) #blog .post.nc:not(:first-child) .nc-txt p{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:14px}
+body:not(.pg-blog) #blog .post.nc:not(:first-child) .nc-foot{display:none}
+body:not(.pg-blog) #blog .airmail{margin-top:56px}
+body.pg-blog #blog .wrap{display:flex;flex-direction:column}
+body.pg-blog #blog .back{order:0}body.pg-blog #blog .bhead{order:1;border-bottom:1px solid var(--rule);padding-bottom:22px}body.pg-blog #frontpage{order:2}body.pg-blog #blog .posts{order:3}body.pg-blog #blog .airmail{order:5}
+body.pg-blog #blog .posts .post.nc:first-child{display:none}
+.feat{margin:36px 0 0}
+.ft{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(24px,3.5vw,48px);align-items:center;color:var(--ink);text-decoration:none}
+.ft .nc-pic{border-radius:8px}
+.ft-txt{display:flex;flex-direction:column;gap:12px}
+.ft-lab{font:700 11.5px/1 "Manrope",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
+.ft h3{font:700 clamp(28px,3.2vw,42px)/1.12 "Manrope",sans-serif;letter-spacing:-.02em;margin:0;color:var(--ink)}
+.ft-txt p{font-size:16.5px;line-height:1.6;color:var(--mute);margin:0;max-width:none}
+.ft-more{font:600 14px/1 "Manrope",sans-serif;color:var(--ink);margin-top:4px}
+.ft-nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin:44px 0 0;padding:22px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.ft-nums h5{grid-column:1/-1;margin:0;font:700 11.5px/1 "Manrope",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
+.ft-nums div{display:flex;flex-direction:column;gap:6px;border-left:1px solid var(--rule);padding-left:16px}.ft-nums div:first-of-type{border:0;padding:0}
+.ft-nums b{font:700 30px/1 "Manrope",sans-serif;letter-spacing:-.02em;color:var(--ink)}
+.ft-nums span{font-size:13.5px;line-height:1.4;color:var(--mute)}
+.ft-h{margin:48px 0 0;font:700 13px/1 "Manrope",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
+@media(max-width:1000px){#blog .posts{grid-template-columns:repeat(2,minmax(0,1fr))}.ft-nums{grid-template-columns:repeat(2,minmax(0,1fr))}.ft-nums div:nth-of-type(3){border:0;padding:0}}
+@media(max-width:860px){body:not(.pg-blog) #blog .posts{grid-template-columns:minmax(0,1fr)}body:not(.pg-blog) #blog .post.nc:first-child{grid-row:auto;padding-bottom:26px;border-bottom:1px solid var(--rule);margin-bottom:22px}body:not(.pg-blog) #blog .post.nc:nth-child(2){padding-top:0}.ft{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){#blog .posts{grid-template-columns:minmax(0,1fr)}body:not(.pg-blog) #blog .bhead>div{grid-template-columns:minmax(0,1fr)}body:not(.pg-blog) #blog .bl-more{grid-column:1;grid-row:auto;margin-top:12px}body:not(.pg-blog) #blog .post.nc:not(:first-child) .nc-pic{flex-basis:104px}body:not(.pg-blog) #blog .post.nc:not(:first-child) h3{font-size:16px}body:not(.pg-blog) #blog .post.nc:not(:first-child) .nc-txt p{display:none}}
+#reader{background:var(--bg)!important}
+#reader article{--ink2:var(--ink);--red:var(--nacc);background:none!important;box-shadow:none!important;font-family:"Manrope",system-ui,sans-serif!important;color:var(--ink)!important;max-width:1120px}
+#reader article::after{display:none!important}
+#reader article.spin{animation:none!important}
+#reader .lead>.nc-meta{margin:0 0 14px}
+#reader h1{font:700 clamp(30px,4vw,50px)/1.12 "Manrope",sans-serif!important;letter-spacing:-.02em;color:var(--ink)!important}
+#reader .stand{font:400 clamp(17px,1.6vw,20px)/1.55 "Manrope",sans-serif!important;color:var(--mute)!important}
+#reader .byl{font:500 13px/1.3 "Manrope",sans-serif!important;text-transform:none!important;letter-spacing:0!important;color:var(--mute)!important;border-color:var(--rule)!important}
+#reader h2,#reader h3,#reader h4,#reader h5{font-family:"Manrope",sans-serif!important;color:var(--ink)!important}
+#reader p,#reader li,#reader span,#reader figcaption,#reader small,#reader blockquote{font-family:"Manrope",sans-serif!important;text-align:left!important;hyphens:manual!important}
+#reader p,#reader li{color:var(--ink)!important}
+#reader .cols{column-rule-color:var(--rule)!important}
+#reader .cols>p:first-child::first-letter,#reader .facts+p::first-letter{float:none!important;font:inherit!important;padding:0!important}
+#reader .nc-pic{border-radius:8px}
+.airmail{background:var(--bg2)!important;border:1px solid var(--rule);border-radius:10px!important;padding:0!important;color:var(--ink)!important;display:block!important}
+.airmail::before,.am-post,.am-fly{display:none!important}
+#blog .am-body{display:flex!important;align-items:center;flex-wrap:wrap;gap:12px 28px;padding:22px 26px!important}
+#blog .am-body>.am-kick,#blog .am-body>h3,#blog .am-body>.am-txt{flex:1 1 100%}
+#blog .am-body>h3{flex:1 1 0!important;min-width:240px}
+.am-kick{color:var(--nacc)!important;margin:0!important;font-size:11.5px!important}
+.airmail h3{font:650 clamp(20px,2vw,26px)/1.25 "Manrope",sans-serif!important;letter-spacing:-.01em;color:var(--ink)!important;margin:0!important}
+.airmail h3 em{font:inherit!important;color:inherit!important}
+.am-txt{color:var(--mute)!important;margin:0!important}
+body:not(.pg-blog) #blog .am-txt{display:none}
+.am-stamp{background:var(--pane)!important;border:1px solid var(--rule)!important;border-radius:8px!important;color:var(--ink)!important;box-shadow:none!important;transform:none!important;padding:9px 14px 9px 12px!important;outline:0}
+.am-stamp:hover{border-color:var(--mute)!important}
+.am-stamp::before,.am-stamp::after{display:none!important}
+.am-stamp svg{color:var(--nacc)!important;width:20px!important;height:20px!important}
+.am-stamp small{color:var(--mute)!important}
+#blog .airmail h3 em{color:var(--nacc)!important;font-style:normal!important}
+#reader .bar{background:var(--bg)!important;border-bottom:1px solid var(--rule)}
+#reader .bar .logo{color:var(--ink)!important}
+#reader figcaption,#reader figcaption *,#reader small,#reader .cont{color:var(--mute)!important;font-style:normal!important}
+#reader .np-fig .pic{border:0!important;border-radius:8px;background:#e7eaee}
+#reader .also,#reader .also a{border-color:var(--rule)!important}
+#reader .facts,#reader .steps{border:1px solid var(--rule)!important;background:var(--bg2)!important;border-radius:8px;padding:16px 18px!important}
+#reader .facts h3,#reader .steps h5,#reader .tl h5,#reader .src h4,#reader .also>h3{font:700 11.5px/1 "Manrope",sans-serif!important;letter-spacing:.12em!important;text-transform:uppercase;color:var(--mute)!important;border:0!important;border-bottom:1px solid var(--rule)!important;padding:0 0 10px!important;text-align:left!important}
+#reader .facts div{border-bottom:1px solid var(--rule)!important;padding:10px 0!important}#reader .facts div:last-child{border:0!important}
+#reader .facts b{font:700 28px/1.05 "Manrope",sans-serif!important;letter-spacing:-.02em;color:var(--ink)!important}
+#reader .facts span{color:var(--mute)!important;font-size:13.5px}
+#reader .steps li{font:600 14.5px/1.35 "Manrope",sans-serif!important;background:var(--pane)!important;color:var(--ink)!important;border:1px solid var(--rule)!important;border-radius:6px;overflow:hidden}
+#reader .steps li:before{background:var(--rule)!important;color:var(--ink)!important;font:700 13px "Manrope",sans-serif!important}
+#reader .steps li+li:after{color:var(--mute)!important;font-family:"Manrope",sans-serif!important}
+#reader .steps li:last-child{background:var(--nacc)!important;color:#fff!important;border-color:var(--nacc)!important}
+html:not(.day) #reader .steps li:last-child{color:#1b1209!important}
+#reader .steps li:last-child:before{background:#00000026!important;color:inherit!important}
+#reader .tl,#reader .src{border-top:1px solid var(--rule)!important}
+#reader .tl ol:before{background:var(--rule)!important}
+#reader .tl li:before{background:var(--bg)!important;border:2px solid var(--nacc)!important}
+#reader .tl b{font:700 15px/1.2 "Manrope",sans-serif!important;color:var(--ink)!important}
+#reader .tl span{color:var(--mute)!important}
+#reader .pq{font:600 clamp(20px,2vw,24px)/1.35 "Manrope",sans-serif!important;color:var(--ink)!important;border:0!important;border-left:3px solid var(--nacc)!important;padding:4px 0 4px 18px!important}
+#reader .pq:before{display:none}
+#reader .src a{color:var(--nacc)!important}
+#reader .also h4{font:650 16px/1.3 "Manrope",sans-serif!important}
+#reader .also a:hover h4{color:var(--ink)!important}
+#reader .np-front>aside{border-color:var(--rule)!important}
+#reader .notice{border:1px solid var(--rule)!important;border-radius:8px;background:var(--bg2)!important;padding:18px!important;text-align:left!important}
+#reader .notice b{font:700 15px/1.3 "Manrope",sans-serif!important;color:var(--ink)!important}
+#reader .notice p{text-align:left!important;color:var(--mute)!important}
+#reader .notice .btn{display:flex!important;justify-content:center!important;align-items:center!important;width:100%;box-sizing:border-box;text-align:center!important}
+/*NEWS-END*/
 html.day .thm .sun{display:none}
 .lg-day{display:none!important}html.day .lg-night{display:none!important}html.day .lg-day{display:block!important}@media(max-width:520px){html.day .lg-full.lg-day{display:none!important}}@media(min-width:521px){html.day .lg-icon.lg-day{display:none!important}}
 html:not(.day) .thm .moon{display:none}
@@ -1791,7 +1895,7 @@ app.get("/api/users/:id", async (req, res) =&gt; {
 <section class="band blog" id="blog">
   <div class="wrap">
     <a class="back" href="#top">&#8592; Back to CyberNet</a>
-    <div class="fp" id="frontpage"></div>
+    <div class="feat" id="frontpage"></div>
     <div class="bhead">
       <div>
         <h2>Our blog</h2>
@@ -2160,10 +2264,10 @@ const POSTS = [
   let artN=0;
   const ARTMAP={'Stolen credentials':'key','Dark web':'hood','Vulnerability':'server','Social engineering':'phone'};
   function art(kind,seed){
-    const k='a'+(artN++),I='#1d1a17',R='#9c1f35',P='#efe7d6';
+    const k='a'+(artN++),I='#1e232a',R='#c2410c',P='#e7eaee';
     const defs=`<defs><pattern id="h${k}" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="7" stroke="${I}" stroke-width="2.2"/></pattern><pattern id="x${k}" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V7M0 0H7" stroke="${I}" stroke-width="2"/></pattern><pattern id="d${k}" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="4.5" cy="4.5" r="1.7" fill="${I}"/></pattern><pattern id="f${k}" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="4.5" cy="4.5" r="1" fill="${I}"/></pattern><radialGradient id="g${k}" cx="${seed%2?30:70}%" cy="20%" r="80%"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient><mask id="m${k}"><rect width="800" height="400" fill="#fff"/><rect width="800" height="400" fill="url(#g${k})"/></mask></defs>`;
     const bg=`<rect width="800" height="400" fill="${P}"/><rect width="800" height="400" fill="url(#f${k})" mask="url(#m${k})" opacity=".7"/><path d="M0 352H800" stroke="${I}" stroke-width="3"/><rect y="352" width="800" height="48" fill="url(#h${k})" opacity=".55"/>`;
-    const T=(x,y,t,sz,ex='')=>`<text x="${x}" y="${y}" font-family="Old Standard TT,Georgia,serif" font-size="${sz}" fill="${I}" ${ex}>${t}</text>`;
+    const T=(x,y,t,sz,ex='')=>`<text x="${x}" y="${y}" font-family="Manrope,system-ui,sans-serif" font-size="${sz}" fill="${I}" ${ex}>${t}</text>`;
     const S={
       key:`<g transform="translate(70 50) rotate(-4)"><rect width="270" height="120" rx="6" fill="${P}" stroke="${I}" stroke-width="4"/><rect width="270" height="30" fill="url(#x${k})"/>${T(16,62,'USER: j.smith',20,'font-family="monospace"')}${T(16,94,'PASS: ••••••••',20,'font-family="monospace"')}<g transform="translate(150 70) rotate(-14)"><rect width="110" height="40" fill="none" stroke="${R}" stroke-width="4"/>${T(12,29,'NO MFA',22,`fill="${R}" font-weight="700" letter-spacing="2"`)}</g></g>
         <path d="M470 175V112a75 75 0 0 1 150 0v18" fill="none" stroke="${I}" stroke-width="26"/><path d="M470 175V112a75 75 0 0 1 150 0v18" fill="none" stroke="${P}" stroke-width="8" opacity=".8"/>
@@ -2200,19 +2304,18 @@ const POSTS = [
     const cap=(p.caption||p.credit)?`<figcaption><span>${esc(p.caption||'')}</span>${p.credit||!p.image?`<small>${esc(p.credit||'Illustration: CyberNet')}</small>`:''}</figcaption>`:'';
     return `<figure class="np-fig"><div class="pic">${pic}</div>${cap}</figure>`;
   }
+  function pic(p){let h=0;for(const c of p.slug)h=(h*31+c.charCodeAt(0))>>>0;return `<span class="nc-pic">${p.image?`<img src="${esc(p.image)}" alt="${esc(p.caption||'')}" loading="lazy">`:art(p.art||ARTMAP[p.tag],h)}</span>`}
+  const meta=p=>`<span class="nc-meta"><b>${esc(p.tag)}</b><span>${esc(p.date)}</span><span>${esc(p.read)}</span></span>`;
   const issue=i=>POSTS.length-i, ptilt=i=>[-1.6,1.2,-.7,1.8,-1.2,.6][i%6];
   const EARS=['Verified by analysts','Free edition'];
-  document.getElementById('posts').innerHTML=POSTS.map((p,i)=>{const nx=POSTS[(i+1)%POSTS.length];return `<button class="post" type="button" data-slug="${esc(p.slug)}" style="--tilt:${ptilt(i)}deg"><span class="np-mast">The CyberNet Dispatch</span><span class="np-line"><span>Vol. I · No. ${issue(i)}</span><span>${esc(p.date)}</span><span>${esc(p.read)}</span></span><span class="np-kick">${esc(p.tag)}</span><h3>${esc(p.title)}</h3>${fig(p)}<p class="np-cols">${esc(p.summary)}</p>${POSTS.length>1?`<span class="np-inside"><b>Inside</b>${esc(nx.title)}</span>`:''}<span class="np-more"><span>Read the full story</span><span>Page 1 →</span></span></button>`}).join('');
+  document.getElementById('posts').innerHTML=POSTS.map(p=>`<button class="post nc" type="button" data-slug="${esc(p.slug)}">${pic(p)}<span class="nc-txt">${meta(p)}<h3>${esc(p.title)}</h3><p>${esc(p.summary)}</p><span class="nc-foot">Read article &#8594;</span></span></button>`).join('');
   /* blog front page, built from POSTS so new posts land on it automatically */
   (function(){
     const fp=document.getElementById('frontpage');if(!fp||!POSTS.length)return;const L=POSTS[0],rest=POSTS.slice(1,4);
     const first=(L.body||[]).find(l=>!l.startsWith('## ')&&!l.startsWith('- '))||L.summary;
     const today=new Date().toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'});
     const nums=POSTS.slice(0,4).filter(p=>p.facts&&p.facts[0]).map(p=>`<div><b>${esc(p.facts[0][0])}</b><span>${esc(p.facts[0][1])}</span></div>`).join('');
-    fp.innerHTML=`<span class="fp-stamp">Latest edition</span><div class="np-ears"><span class="np-ear">${EARS[0]}</span><p class="np-big">The CyberNet Dispatch</p><span class="np-ear">${EARS[1]}</span></div><p class="np-sub">How real breaches happened, and what they mean for companies like yours</p><div class="np-line"><span>Vol. I · No. ${POSTS.length}</span><span>${esc(today)}</span><span>${POSTS.length} ${POSTS.length===1?'story':'stories'} in this edition</span></div>
-    <div class="fp-grid"><a class="fp-lead" href="#post-${esc(L.slug)}"><span class="np-kick">${esc(L.tag)}</span><h3>${esc(L.title)}</h3>${fig(L)}<p class="stand">${esc(L.summary)}</p><p class="cols">${esc(first)}</p><span class="fp-more">Continued on page 2 →</span></a>
-    <div class="fp-side">${rest.map((o,j)=>`<a href="#post-${esc(o.slug)}"><span class="np-kick">${esc(o.tag)}</span><h4>${esc(o.title)}</h4>${j===0?fig(o):''}<p>${esc(o.summary)}</p><span class="fp-more">Page ${j+3} →</span></a>`).join('')}</div></div>
-    ${nums?`<div class="fp-nums"><h5>The week in numbers</h5>${nums}</div>`:''}`;
+    fp.innerHTML=`<a class="ft" href="#post-${esc(L.slug)}">${pic(L)}<span class="ft-txt"><span class="ft-lab">Featured</span>${meta(L)}<h3>${esc(L.title)}</h3><p>${esc(L.summary)}</p><span class="ft-more">Read article &#8594;</span></span></a>${nums?`<div class="ft-nums"><h5>By the numbers</h5>${nums}</div>`:''}<h4 class="ft-h">More articles</h4>`;
   })();
   function richBody(p){
     let h=body(p.body);
@@ -2229,9 +2332,8 @@ const POSTS = [
     if(!reader.classList.contains('open'))lastY=scrollY;
     const n=issue(POSTS.indexOf(p));
     const others=POSTS.filter(x=>x!==p).slice(0,3);
-    rbody.innerHTML=`<div class="np-ears"><span class="np-ear">${EARS[0]}</span><p class="np-big">The CyberNet Dispatch</p><span class="np-ear">${EARS[1]}</span></div><p class="np-sub">Breach intelligence for technology companies</p><div class="np-line"><span>Vol. I · No. ${n}</span><span>${esc(p.date)}</span><span>${esc(p.read)}</span></div>
-    <div class="np-front"><div class="lead"><span class="np-kick">${esc(p.tag)}</span><h1 id="rtitle">${esc(p.title)}</h1><p class="stand">${esc(p.summary)}</p><p class="byl">By CyberNet Analysts</p>${fig(p)}<div class="cols">${p.facts?`<div class="facts"><h3>By the numbers</h3>${p.facts.map(f=>`<div><b>${esc(f[0])}</b><span>${esc(f[1])}</span></div>`).join('')}</div>`:''}${richBody(p)}</div>${p.timeline&&p.timeline.length?`<div class="tl"><h5>Timeline</h5><ol>${p.timeline.map((t,k)=>`<li style="transition-delay:${k*.15}s"><b>${esc(t[0])}</b><span>${esc(t[1])}</span></li>`).join('')}</ol></div>`:''}${p.sources&&p.sources.length?`<div class="src"><h4>Sources</h4><ol>${p.sources.map(s=>`<li><a href="${esc(s[1])}" target="_blank" rel="noopener">${esc(s[0])}</a></li>`).join('')}</ol></div>`:''}</div>
-    <aside class="also">${others.length?`<h3>Also in this issue</h3>${others.map((o,j)=>`<a href="#post-${esc(o.slug)}"><span class="np-kick">${esc(o.tag)}</span><h4>${esc(o.title)}</h4>${j===0?fig(o):''}<p>${esc(o.summary)}</p><span class="cont">Continued on page ${j+2}</span></a>`).join('')}`:''}<div class="notice"><b>Notice</b><p>Is your company leaving the same doors open? Our analysts will map your external network and tell you.</p><a class="btn hot sm" href="#/contact">Speak to an analyst</a></div></aside></div>`;
+    rbody.innerHTML=`<div class="np-front"><div class="lead">${meta(p)}<h1 id="rtitle">${esc(p.title)}</h1><p class="stand">${esc(p.summary)}</p><p class="byl">By CyberNet Analysts</p>${fig(p)}<div class="cols">${p.facts?`<div class="facts"><h3>By the numbers</h3>${p.facts.map(f=>`<div><b>${esc(f[0])}</b><span>${esc(f[1])}</span></div>`).join('')}</div>`:''}${richBody(p)}</div>${p.timeline&&p.timeline.length?`<div class="tl"><h5>Timeline</h5><ol>${p.timeline.map((t,k)=>`<li style="transition-delay:${k*.15}s"><b>${esc(t[0])}</b><span>${esc(t[1])}</span></li>`).join('')}</ol></div>`:''}${p.sources&&p.sources.length?`<div class="src"><h4>Sources</h4><ol>${p.sources.map(s=>`<li><a href="${esc(s[1])}" target="_blank" rel="noopener">${esc(s[0])}</a></li>`).join('')}</ol></div>`:''}</div>
+    <aside class="also">${others.length?`<h3>More articles</h3>${others.map((o,j)=>`<a href="#post-${esc(o.slug)}"><span class="np-kick">${esc(o.tag)}</span><h4>${esc(o.title)}</h4>${j===0?fig(o):''}<p>${esc(o.summary)}</p><span class="cont">Read article &#8594;</span></a>`).join('')}`:''}<div class="notice"><b>Notice</b><p>Is your company leaving the same doors open? Our analysts will map your external network and tell you.</p><a class="btn hot sm" href="#/contact">Speak to an analyst</a></div></aside></div>`;
     if(!still){rbody.classList.remove('spin');void rbody.offsetWidth;rbody.classList.add('spin')}
     rbody.querySelectorAll('.steps,.tl').forEach(el=>{const io=new IntersectionObserver(es=>{if(es[0].isIntersecting){el.classList.add('on');io.disconnect()}},{root:reader,threshold:.25});io.observe(el)});
     reader.classList.add('open');document.body.style.overflow='hidden';reader.scrollTop=0;document.getElementById('rclose').focus();
