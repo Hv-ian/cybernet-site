@@ -1724,6 +1724,26 @@ body:not(.pg-blog) #blog .bhead h2{margin:0 0 10px}
 body:not(.pg-blog) #blog .bl-lede{max-width:52ch;margin:0 auto!important}
 body:not(.pg-blog) #blog .bl-more{margin:14px 0 0!important}
 body:not(.pg-blog) #blog .posts{margin-top:40px}
+/* closer to the reference: flat white panel, thin square cards, light titles */
+body:not(.pg-blog) #blog{background:#fff}
+html:not(.day) body:not(.pg-blog) #blog{background:#15171b}
+body:not(.pg-blog) #blog .wrap{max-width:1140px;margin-inline:auto}
+body:not(.pg-blog) #blog .bhead h2{font:700 clamp(28px,2.8vw,38px)/1.2 "Manrope",sans-serif!important;letter-spacing:-.01em;color:var(--nacc)!important;margin:0!important}
+body:not(.pg-blog) #blog .bl-lede,body:not(.pg-blog) #blog .bl-more{display:none!important}
+body:not(.pg-blog) #blog .posts{gap:30px!important;margin-top:40px!important}
+#blog .post.nc{background:#fff!important;border:1px solid #e3e6ea!important;border-radius:3px!important;padding:8px!important;box-shadow:none!important;transform:none!important}
+html:not(.day) #blog .post.nc{background:#1b1e23!important;border-color:#2b2f36!important}
+#blog .post.nc:hover{border-color:var(--nacc)!important}
+#blog .post.nc .nc-pic{border-radius:2px!important}
+#blog .post.nc .nc-tag{display:none}
+#blog .post.nc .nc-txt{padding:12px 6px 12px!important;gap:6px}
+#blog .post.nc h3{font:400 17px/1.35 "Manrope",sans-serif!important;color:#3b4a63!important;letter-spacing:0}
+html:not(.day) #blog .post.nc h3{color:#d5dae1!important}
+#blog .post.nc:hover h3{color:var(--nacc)!important}
+#blog .nc-date{border-top:1px solid #e3e6ea;padding:10px 2px;font:500 13px/1.3 "Manrope",sans-serif;color:#4f5b6d;letter-spacing:.02em}
+#blog .nc-foot{border-top:1px solid #e3e6ea;padding:10px 6px 4px!important;font-weight:600!important}
+html:not(.day) #blog .nc-date,html:not(.day) #blog .nc-foot{border-color:#2b2f36}
+html:not(.day) #blog .nc-date{color:#9aa3ae}
 /*NEWS-END*/
 html.day .thm .sun{display:none}
 .lg-day{display:none!important}html.day .lg-night{display:none!important}html.day .lg-day{display:block!important}@media(max-width:520px){html.day .lg-full.lg-day{display:none!important}}@media(min-width:521px){html.day .lg-icon.lg-day{display:none!important}}
@@ -2307,7 +2327,7 @@ const POSTS = [
   const meta=p=>`<span class="nc-meta"><b>${esc(p.tag)}</b><span>${esc(p.date)}</span><span>${esc(p.read)}</span></span>`;
   const issue=i=>POSTS.length-i, ptilt=i=>[-1.6,1.2,-.7,1.8,-1.2,.6][i%6];
   const EARS=['Verified by analysts','Free edition'];
-  document.getElementById('posts').innerHTML=POSTS.map(p=>`<button class="post nc" type="button" data-slug="${esc(p.slug)}">${pic(p)}<span class="nc-txt"><b class="nc-tag">${esc(p.tag)}</b><h3>${esc(p.title)}</h3><p>${esc(p.summary)}</p></span><span class="nc-date">Published ${esc(p.date)} <i>&#183;</i> ${esc(p.read)}</span><span class="nc-foot"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3.5 10.5 8 6 12.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Read this story</span></button>`).join('');
+  document.getElementById('posts').innerHTML=POSTS.map(p=>`<button class="post nc" type="button" data-slug="${esc(p.slug)}">${pic(p)}<span class="nc-txt"><b class="nc-tag">${esc(p.tag)}</b><h3>${esc(p.title)}</h3><p>${esc(p.summary)}</p></span><span class="nc-date">Published On: ${esc(p.date)}</span><span class="nc-foot"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3.5 10.5 8 6 12.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Read this story</span></button>`).join('');
   /* blog front page, built from POSTS so new posts land on it automatically */
   (function(){
     const fp=document.getElementById('frontpage');if(!fp||!POSTS.length)return;const L=POSTS[0],rest=POSTS.slice(1,4);
