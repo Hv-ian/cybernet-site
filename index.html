@@ -1744,6 +1744,9 @@ html:not(.day) #blog .post.nc h3{color:#d5dae1!important}
 #blog .nc-foot{border-top:1px solid #e3e6ea;padding:10px 6px 4px!important;font-weight:600!important}
 html:not(.day) #blog .nc-date,html:not(.day) #blog .nc-foot{border-color:#2b2f36}
 html:not(.day) #blog .nc-date{color:#9aa3ae}
+#blog .nc-pic img,#reader .np-fig img,.ft .nc-pic img{filter:none!important;mix-blend-mode:normal!important}
+#reader .np-fig .pic:has(img)::after{display:none!important}
+@media(min-width:700px){#blog .am-body>h3{white-space:nowrap}}
 /*NEWS-END*/
 html.day .thm .sun{display:none}
 .lg-day{display:none!important}html.day .lg-night{display:none!important}html.day .lg-day{display:block!important}@media(max-width:520px){html.day .lg-full.lg-day{display:none!important}}@media(min-width:521px){html.day .lg-icon.lg-day{display:none!important}}
@@ -2123,9 +2126,9 @@ const POSTS = [
   date: '12 December 2026',
   tag: 'Stolen credentials',
   read: '5 min read',
-  image: '',            // optional: a photo URL or file such as 'images/change-healthcare.jpg'. Leave empty to use the built-in illustration.
+  image: 'images/change-healthcare.jpg',            // optional: a photo URL or file such as 'images/change-healthcare.jpg'. Leave empty to use the built-in illustration.
   caption: 'One stolen password opened a remote access portal that had no second factor.',
-  credit: 'Illustration: CyberNet',
+  credit: 'Photo: Unsplash',
   quote: "The portal did not have multi-factor authentication enabled.",          // optional pull quote, taken from the article
   timeline: [["12 Feb 2024", "Attackers log in to a Citrix remote access portal with stolen credentials"], ["12 to 21 Feb", "They move through the network and copy data"], ["21 Feb 2024", "Ransomware is deployed and claims processing stalls nationwide"], ["Later in 2024", "HHS lists 192.7 million people affected"]],  // optional: [date, what happened]
   steps: ["Stolen password", "Remote access portal with no MFA", "Moves through the network", "Data copied out", "Ransomware deployed"],     // optional: how the attack worked, step by step
@@ -2155,9 +2158,9 @@ const POSTS = [
   date: '12 December 2026',
   tag: 'Dark web',
   read: '5 min read',
-  image: '',            // optional: a photo URL or file such as 'images/snowflake-customers.jpg'. Leave empty to use the built-in illustration.
+  image: 'images/snowflake-customers.jpg',            // optional: a photo URL or file such as 'images/snowflake-customers.jpg'. Leave empty to use the built-in illustration.
   caption: 'Passwords stolen by infostealer malware were sold and reused, some of them years later.',
-  credit: 'Illustration: CyberNet',
+  credit: 'Photo: Unsplash',
   quote: "Some credentials had not been changed in four years.",          // optional pull quote, taken from the article
   timeline: [["Nov 2020", "Earliest infostealer infection tied to a credential later used"], ["2020 to 2024", "Stolen passwords circulate and are never rotated"], ["Mid-2024", "Attackers log in to Snowflake customer accounts and export data"], ["2024", "Around 165 organisations notified; victims extorted"]],  // optional: [date, what happened]
   steps: ["Infostealer on a contractor laptop", "Passwords sold or shared", "Login with no MFA", "Data exported", "Extortion"],     // optional: how the attack worked, step by step
@@ -2188,9 +2191,9 @@ const POSTS = [
   date: '12 December 2026',
   tag: 'Vulnerability',
   read: '4 min read',
-  image: '',            // optional: a photo URL or file such as 'images/moveit.jpg'. Leave empty to use the built-in illustration.
+  image: 'images/moveit.jpg',            // optional: a photo URL or file such as 'images/moveit.jpg'. Leave empty to use the built-in illustration.
   caption: 'A SQL injection flaw in MOVEit Transfer let attackers pull files from thousands of servers.',
-  credit: 'Illustration: CyberNet',
+  credit: 'Photo: Unsplash',
   quote: "Cl0p did not deploy ransomware. It simply took the data and extorted the victims.",          // optional pull quote, taken from the article
   timeline: [["27 May 2023", "Cl0p starts exploiting an unknown flaw in MOVEit Transfer"], ["31 May 2023", "Progress Software discloses the flaw and ships a patch"], ["June 2023", "Tracked as CVE-2023-34362; victims start coming forward"], ["Aug 2024", "Emsisoft counts 2,773 organisations affected"]],  // optional: [date, what happened]
   steps: ["Public MOVEit web app", "SQL injection flaw", "Database access with no login", "Files stolen", "Extortion"],     // optional: how the attack worked, step by step
@@ -2220,9 +2223,9 @@ const POSTS = [
   date: '12 December 2026',
   tag: 'Social engineering',
   read: '4 min read',
-  image: '',            // optional: a photo URL or file such as 'images/marks-and-spencer.jpg'. Leave empty to use the built-in illustration.
+  image: 'images/marks-and-spencer.jpg',            // optional: a photo URL or file such as 'images/marks-and-spencer.jpg'. Leave empty to use the built-in illustration.
   caption: 'The attackers reportedly talked their way past an IT help desk.',
-  credit: 'Illustration: CyberNet',
+  credit: 'Photo: Unsplash',
   quote: "Your help desk is part of your attack surface.",          // optional pull quote, taken from the article
   timeline: [["April 2025", "Attackers impersonate staff to the IT help desk"], ["Late April 2025", "Ransomware hits; online orders are suspended"], ["Weeks later", "Online orders gradually resume"], ["Nov 2025", "Half-year profit before tax reported down 99%"]],  // optional: [date, what happened]
   steps: ["Research staff online", "Call the IT help desk", "Password reset granted", "Inside the network", "Ransomware deployed"],     // optional: how the attack worked, step by step
