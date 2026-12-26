@@ -1747,6 +1747,14 @@ html:not(.day) #blog .nc-date{color:#9aa3ae}
 #blog .nc-pic img,#reader .np-fig img,.ft .nc-pic img{filter:none!important;mix-blend-mode:normal!important}
 #reader .np-fig .pic:has(img)::after{display:none!important}
 @media(min-width:700px){#blog .am-body>h3{white-space:nowrap}}
+/* reference layout: curved accent swoosh on top, solid accent bar at the bottom */
+#blog{position:relative}
+.bl-wave{display:none}
+body:not(.pg-blog) .bl-wave{display:block;position:absolute;left:0;top:-1px;width:100%;height:clamp(36px,4.5vw,64px);pointer-events:none}
+.bl-wave .w1{fill:var(--bg)}
+.bl-wave .w2{fill:var(--nacc)}
+body:not(.pg-blog) #blog{padding-top:clamp(96px,9vw,140px)!important;border-bottom:8px solid var(--nacc)}
+body:not(.pg-blog) #blog .bl-lede{display:block!important;margin:12px auto 0!important;text-align:center;color:var(--mute)}
 /*NEWS-END*/
 html.day .thm .sun{display:none}
 .lg-day{display:none!important}html.day .lg-night{display:none!important}html.day .lg-day{display:block!important}@media(max-width:520px){html.day .lg-full.lg-day{display:none!important}}@media(min-width:521px){html.day .lg-icon.lg-day{display:none!important}}
@@ -1938,6 +1946,7 @@ app.get("/api/users/:id", async (req, res) =&gt; {
 </section>
 
 <section class="band blog" id="blog">
+  <svg class="bl-wave" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true"><path class="w1" d="M0 0H1440V22C1080 58 360 58 0 22Z"/><path class="w2" d="M0 22C360 58 1080 58 1440 22V30C1080 70 360 70 0 30Z"/></svg>
   <div class="wrap">
     <a class="back" href="#top">&#8592; Back to CyberNet</a>
     <div class="feat" id="frontpage"></div>
