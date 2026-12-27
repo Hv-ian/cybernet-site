@@ -381,7 +381,8 @@ window.I18N={
 "Don't allow",
 "With Only necessary, we don't look up your IP address. Choose Allow all in cookie settings to see it here.",
 "From $750 a month, with one analyst assigned only to your company.",
-"Your network"
+"Your network",
+"May vary depending on your company's size"
 ],
 "es": [
 "Inicio de CyberNet",
@@ -753,7 +754,8 @@ window.I18N={
 "No permitir",
 "Con Solo las necesarias no consultamos su dirección IP. Elija Permitir todo en la configuración de cookies para verla aquí.",
 "Desde 750 $ al mes, con un analista asignado solo a su empresa.",
-"Tu red"
+"Tu red",
+"Puede variar según el tamaño de su empresa"
 ],
 "fr": [
 "Accueil CyberNet",
@@ -1125,7 +1127,8 @@ window.I18N={
 "Ne pas autoriser",
 "Avec Uniquement le nécessaire, nous ne recherchons pas votre adresse IP. Choisissez Tout autoriser dans les paramètres des cookies pour la voir ici.",
 "À partir de 750 $ par mois, avec un analyste affecté uniquement à votre entreprise.",
-"Votre réseau"
+"Votre réseau",
+"Peut varier selon la taille de votre entreprise"
 ],
 "de": [
 "CyberNet Startseite",
@@ -1497,7 +1500,8 @@ window.I18N={
 "Nicht erlauben",
 "Mit Nur notwendige fragen wir Ihre IP-Adresse nicht ab. Wählen Sie in den Cookie-Einstellungen Alle erlauben, um sie hier zu sehen.",
 "Ab 750 $ im Monat, mit einem Analysten nur für Ihr Unternehmen.",
-"Ihr Netzwerk"
+"Ihr Netzwerk",
+"Kann je nach Unternehmensgröße variieren"
 ],
 "pt": [
 "Página inicial da CyberNet",
@@ -1869,7 +1873,8 @@ window.I18N={
 "Não permitir",
 "Com Apenas as necessárias não consultamos o seu endereço IP. Escolha Permitir tudo nas definições de cookies para o ver aqui.",
 "A partir de 750 $ por mês, com um analista dedicado apenas à sua empresa.",
-"A sua rede"
+"A sua rede",
+"Pode variar conforme o tamanho da sua empresa"
 ],
 "it": [
 "Home di CyberNet",
@@ -2241,7 +2246,8 @@ window.I18N={
 "Non consentire",
 "Con Solo necessari non cerchiamo il tuo indirizzo IP. Scegli Consenti tutto nelle impostazioni cookie per vederlo qui.",
 "Da 750 $ al mese, con un analista assegnato solo alla tua azienda.",
-"La tua rete"
+"La tua rete",
+"Può variare in base alle dimensioni della tua azienda"
 ],
 "nl": [
 "CyberNet home",
@@ -2613,7 +2619,8 @@ window.I18N={
 "Niet toestaan",
 "Met Alleen noodzakelijk zoeken we je IP-adres niet op. Kies Alles toestaan in de cookie-instellingen om het hier te zien.",
 "Vanaf $750 per maand, met één analist alleen voor jouw bedrijf.",
-"Uw netwerk"
+"Uw netwerk",
+"Kan variëren afhankelijk van de grootte van uw bedrijf"
 ],
 "ar": [
 "الصفحة الرئيسية لـ CyberNet",
@@ -2985,7 +2992,8 @@ window.I18N={
 "عدم السماح",
 "مع خيار الضرورية فقط، لا نبحث عن عنوان IP الخاص بك. اختر السماح بالكل في إعدادات ملفات تعريف الارتباط لتراه هنا.",
 "ابتداءً من 750 دولارًا شهريًا، مع محلل مخصص لشركتك وحدها.",
-"شبكتك"
+"شبكتك",
+"قد يختلف حسب حجم شركتك"
 ],
 "zh": [
 "CyberNet 首页",
@@ -3357,7 +3365,8 @@ window.I18N={
 "不允许",
 "选择仅必要时，我们不会查询您的 IP 地址。在 Cookie 设置中选择全部允许即可在此看到。",
 "每月 750 美元起，一位分析师只负责您的公司。",
-"你的网络"
+"你的网络",
+"可能因贵公司规模而有所不同"
 ],
 "ja": [
 "CyberNet ホーム",
@@ -3729,6 +3738,7 @@ window.I18N={
 "許可しない",
 "必要なもののみを選んだ場合、IPアドレスは調べません。ここに表示するには、Cookie設定ですべて許可を選んでください。",
 "月額750ドルから。あなたの会社だけを担当するアナリストが付きます。",
-"あなたのネットワーク"
+"あなたのネットワーク",
+"企業の規模によって異なる場合があります"
 ]
 };

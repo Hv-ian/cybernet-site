@@ -13,7 +13,7 @@
 <meta name="claude:search" content="Marketing website for CyberNet, an analyst-led threat intelligence service for mid-size tech companies. Visitors watch an animated globe of attack lines converging on a company network, see a radar sweep flag outdated software, meet the dedicated analyst assigned to each client, see a pile of security jargon turned into one plain-language briefing, compare three priced plans, read blog posts on real breaches, scroll through a consent-gated story of what their own browser reveals, and send an enquiry. Dark, wine and champagne-gold, premium and calm security service landing page.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=UnifrakturMaguntia&family=Playfair+Display:ital,wght@0,700;0,900;1,400&family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=Caveat:wght@600&family=UnifrakturMaguntia&family=Playfair+Display:ital,wght@0,700;0,900;1,400&family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:dark;--bg:#0a0a0b;--bg2:#111215;--pane:#191b1e;--ink:#f5f5f5;--mute:#a8a8ad;--rose:#c75b64;--hot:#b03a45;--dusk:#8a8a92;--rule:#ffffff1c}
 *{box-sizing:border-box;min-width:0}
@@ -1771,6 +1771,10 @@ html.day .cbadge{filter:drop-shadow(0 8px 16px #1d2b3a33)}
 #creds .cr-net path{fill:none;stroke:var(--nacc);stroke-width:1;opacity:.28;vector-effect:non-scaling-stroke}
 #creds .cr-net g{fill:var(--nacc);opacity:.5}
 html:not(.day) #creds .cr-net path{opacity:.3}
+.pnote{position:relative;width:100%;max-width:330px;margin:10px 0 4px;pointer-events:none}
+.pnote svg{display:block;width:100%;height:auto;overflow:visible}
+.pnote .pn-ln{fill:none;stroke:var(--nacc);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.pnote text{font:600 18px "Caveat","Segoe Print","Bradley Hand",cursive;fill:var(--nacc);transform:translateY(-6px)}
 /*NEWS-END*/
 html.day .thm .sun{display:none}
 .lg-day{display:none!important}html.day .lg-night{display:none!important}html.day .lg-day{display:block!important}@media(max-width:520px){html.day .lg-full.lg-day{display:none!important}}@media(min-width:521px){html.day .lg-icon.lg-day{display:none!important}}
@@ -2323,10 +2327,10 @@ const POSTS = [
   {const cs=document.getElementById('clients');if(cs){if(!CLIENTS.length)cs.remove();else document.getElementById('clist').innerHTML=CLIENTS.map(c=>`<a href="${c.url}" target="_blank" rel="noopener">${c.badge?`<img class="cbadge" src="badges/cybernet-badge-${c.badge}.svg" alt="${c.badge==='gold'?'Gold':'Silver'} Protected by CyberNet badge" title="${c.badge==='gold'?'Gold':'Silver'}: Protected by CyberNet" width="52" height="52">`:''}<em>${c.name}<span>${c.tld}</span></em></a>`).join('')}}
   const plans=[
     {n:'Intelligence',p:'$750',per:'per month',badge:'silver',items:['External attack surface mapping','Vulnerability alerts specific to your stack','Dark web monitoring','Threat feed analysis','Analyst verification of every finding','Your dedicated analyst, available 8 hours a day','Monthly report of threats and recommended improvements','Silver "Protected by CyberNet" badge for your website'],cta:'Choose Intelligence',v:'Intelligence'},
-    {n:'Intelligence and Guided Fixes',p:'$1,500',per:'per month',best:1,badge:'gold',items:['Everything in Intelligence','24/7 guidance from your analyst team, day or night','Gold "Protected by CyberNet" badge for your website','Step-by-step guidance to fix each issue','Architecture recommendations matched to your vulnerabilities','Upgrade paths for end-of-life runtimes and frameworks','Identification of incompatible languages or components in your stack'],cta:'Choose Intelligence and Guided Fixes',v:'Intelligence and Guided Fixes'},
+    {n:'Intelligence and Guided Fixes',p:'$1,500',per:'per month',note:'May vary depending on your company\'s size',best:1,badge:'gold',items:['Everything in Intelligence','24/7 guidance from your analyst team, day or night','Gold "Protected by CyberNet" badge for your website','Step-by-step guidance to fix each issue','Architecture recommendations matched to your vulnerabilities','Upgrade paths for end-of-life runtimes and frameworks','Identification of incompatible languages or components in your stack'],cta:'Choose Intelligence and Guided Fixes',v:'Intelligence and Guided Fixes'},
     {n:'AI App or Website Review',p:'$500',per:'one-time engagement',items:['Analyst review of your website or an app built with AI tools','Exposed secrets, authentication gaps and input handling','Dependency and hosting configuration','Scalability and maintainability assessment','Written report with a clear fix for each issue'],cta:'Request a review',v:'AI App or Website Review'}
   ];
-  document.getElementById('plans').innerHTML=plans.map(p=>`<div class="plan peek-me${p.best?' best':''}${p.badge?' has-badge':''}">${p.badge?`<img class="pbadge" src="badges/cybernet-badge-${p.badge}.svg" alt="${p.badge==='gold'?'Gold':'Silver'} Protected by CyberNet badge" width="92" height="92">`:''}<h3>${p.n}</h3><div class="price">${p.p}</div><div class="per">${p.per}</div><ul>${p.items.map(i=>`<li>${i}</li>`).join('')}</ul><a class="btn ${p.best?'hot':'line'}" href="#/contact" data-plan="${p.v}">${p.cta}</a></div>`).join('');
+  document.getElementById('plans').innerHTML=plans.map(p=>`<div class="plan peek-me${p.best?' best':''}${p.badge?' has-badge':''}">${p.badge?`<img class="pbadge" src="badges/cybernet-badge-${p.badge}.svg" alt="${p.badge==='gold'?'Gold':'Silver'} Protected by CyberNet badge" width="92" height="92">`:''}<h3>${p.n}</h3><div class="price">${p.p}</div><div class="per">${p.per}</div>${p.note?`<div class="pnote" aria-label="${T(p.note)}"><svg viewBox="0 0 330 64" aria-hidden="true"><path id="pnp" d="M4 58C110 56 210 44 312 8" fill="none"/><path class="pn-ln" d="M4 58C110 56 210 44 312 8M297 6l16 1-8 13"/><text><textPath href="#pnp" startOffset="6">${T(p.note)}</textPath></text></svg></div>`:''}<ul>${p.items.map(i=>`<li>${i}</li>`).join('')}</ul><a class="btn ${p.best?'hot':'line'}" href="#/contact" data-plan="${p.v}">${p.cta}</a></div>`).join('');
 
   /* blog */
   const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
