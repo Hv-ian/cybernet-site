@@ -1755,6 +1755,17 @@ body:not(.pg-blog) .bl-wave{display:block;position:absolute;left:0;top:-1px;widt
 .bl-wave .w2{fill:var(--nacc)}
 body:not(.pg-blog) #blog{padding-top:clamp(96px,9vw,140px)!important;border-bottom:8px solid var(--nacc)}
 body:not(.pg-blog) #blog .bl-lede{display:block!important;margin:12px auto 0!important;text-align:center;color:var(--mute)}
+/* certifications: a static row of round badges between the opening and "Why CyberNet?" */
+#creds{display:flex!important;flex-direction:column!important;align-items:center!important;gap:18px!important;margin:0!important;padding:clamp(28px,4vw,44px) max(5vw,20px)!important;background:var(--bg2);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);overflow:visible!important}
+#creds .cm-lead{padding:0!important;margin:0!important;text-align:center;font:600 12px "Manrope",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)!important;white-space:normal}
+#creds .cm-lead::before,#creds .cm-lead::after{display:none!important}
+#creds .cbadges{display:flex!important;flex-direction:row!important;flex-wrap:wrap;justify-content:center;gap:clamp(18px,3vw,40px)}
+.cbadge{display:block;width:clamp(68px,7vw,92px);aspect-ratio:1;border-radius:50%;transition:transform .25s;filter:drop-shadow(0 8px 18px #0007)}
+html.day .cbadge{filter:drop-shadow(0 8px 16px #1d2b3a33)}
+.cbadge:hover{transform:translateY(-3px) scale(1.04)}
+.cbadge svg,.cbadge img{display:block;width:100%;height:100%;border-radius:50%}
+#approach{padding-top:clamp(56px,7vw,96px)}
+@media(max-width:520px){#creds .cbadges{gap:10px;flex-wrap:nowrap}.cbadge{width:calc((100vw - 40px - 40px)/5)}}
 /*NEWS-END*/
 html.day .thm .sun{display:none}
 .lg-day{display:none!important}html.day .lg-night{display:none!important}html.day .lg-day{display:block!important}@media(max-width:520px){html.day .lg-full.lg-day{display:none!important}}@media(min-width:521px){html.day .lg-icon.lg-day{display:none!important}}
@@ -2768,7 +2779,7 @@ const POSTS = [
     {n:'Billing · PHP 8.1',a:3.2,d:.72,bad:1},{n:'Object storage',a:4.1,d:.4},{n:'CI runner',a:4.9,d:.66},{n:'Staging server',a:6.0,d:.72,bad:1}
   ];
   let sweep=1;
-  function drawRadar(){
+  function drawRadar(){if(!rc.clientWidth||!rc.clientHeight)return;
     const dy=INK!=='#f5f5f5',BH=dy?'#5aa0d7':HOT,BR=dy?'#8cc4ec':ROSE,{x,w,h}=Rd,cx=w/2,cy=h/2,R=Math.min(w,h)/2-6;x.clearRect(0,0,w,h);
     const bg=x.createRadialGradient(cx,cy,0,cx,cy,Math.max(1,R));bg.addColorStop(0,'#1f1f23');bg.addColorStop(1,'#0f0f11');x.fillStyle=bg;x.beginPath();x.arc(cx,cy,R,0,7);x.fill();
     x.strokeStyle='#ffffff16';x.lineWidth=1;for(let i=1;i<=4;i++){x.beginPath();x.arc(cx,cy,R*i/4,0,7);x.stroke()}
@@ -2826,16 +2837,14 @@ const POSTS = [
   (function(){const CREDS=[{n:'CCNP',lv:'Professional',i:'Cisco',c:['#d07a38','#8e2c35']},{n:'CCNA',lv:'Associate',i:'Cisco',c:['#c9ccd3','#6d7280']},{n:'CCST',sub:'Cybersecurity',lv:'Technician',i:'Cisco',c:['#b8434d','#4a1218']},{n:'NIST',lv:'',i:'',c:['#7d8a9c','#2c3340']},{n:'OSINT',lv:'',i:'',c:['#7d8a9c','#2c3340']}];
     const el=document.getElementById('creds');if(!el)return;if(!CREDS.length){el.remove();return}
     const e=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
-    const art=(c,k)=>`<svg viewBox="0 0 120 132" width="58" height="64" aria-hidden="true"><defs><linearGradient id="cg${k}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${c.c[0]}"/><stop offset="1" stop-color="${c.c[1]}"/></linearGradient></defs>
-      <path d="M60 4 L112 26 V70 C112 100 88 120 60 128 C32 120 8 100 8 70 V26 Z" fill="url(#cg${k})"/>
-      <path d="M60 12 L104 31 V70 C104 95 84 112 60 119 C36 112 16 95 16 70 V31 Z" fill="#0b0b0c"/>
-      <text x="60" y="${c.sub?60:(c.lv?66:72)}" text-anchor="middle" font-family="Manrope,sans-serif" font-weight="700" font-size="${c.n.length>4?22:26}" fill="#f5f5f5">${e(c.n)}</text>
-      ${c.sub?`<text x="60" y="76" text-anchor="middle" font-family="Manrope,sans-serif" font-weight="600" font-size="10.5" fill="${c.c[0]}">${e(c.sub.toUpperCase())}</text>`:''}
-      ${c.lv?`<text x="60" y="${c.sub?92:88}" text-anchor="middle" font-family="Manrope,sans-serif" font-size="9" letter-spacing="1.5" fill="#a8a8ad">${e(c.lv.toUpperCase())}</text>`:''}
-      <path d="M40 100 H80" stroke="${c.c[0]}" stroke-width="2" stroke-linecap="round"/></svg>`;
-    const tile=(c,k,dup)=>{const inner=(c.img?`<img src="${e(c.img)}" alt="" width="46" height="50">`:art(c,k+(dup?'d':'')))+`<span><b>${e(c.n+(c.sub?' '+c.sub:''))}</b>${c.i?`<small>${e(c.i)}</small>`:''}</span>`;return c.url?`<a class="ctile" href="${e(c.url)}" target="_blank" rel="noopener">${inner}</a>`:`<span class="ctile">${inner}</span>`};
-    const group=(dup)=>`<div class="cgrp"${dup?' aria-hidden="true"':''}>${CREDS.map((c,k)=>tile(c,k,dup)).join('')}</div>`;
-    el.innerHTML=`<p class="cm-lead">${(window.I18N&&window.I18N[document.documentElement.lang]&&window.I18N[document.documentElement.lang][window.I18N.en.indexOf("Our analysts are certified in")])||"Our analysts are certified in"}</p><div class="cm-view"><div class="ctrack">${group(0)}${group(1)}${group(1)}${group(1)}</div></div>`})();
+    const art=(c,k)=>`<svg viewBox="0 0 120 120" aria-hidden="true"><defs><linearGradient id="cg${k}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${c.c[0]}"/><stop offset="1" stop-color="${c.c[1]}"/></linearGradient><path id="ca${k}" d="M22 60a38 38 0 0 0 76 0"/></defs>
+      <circle cx="60" cy="60" r="58" fill="url(#cg${k})"/><circle cx="60" cy="60" r="50" fill="#0e1014"/><circle cx="60" cy="60" r="45" fill="none" stroke="${c.c[0]}" stroke-opacity=".45" stroke-width="1"/>
+      <text x="60" y="${c.sub?56:64}" text-anchor="middle" font-family="Manrope,sans-serif" font-weight="700" font-size="${c.n.length>4?20:23}" fill="#f5f5f5">${e(c.n)}</text>
+      ${c.sub?`<text x="60" y="71" text-anchor="middle" font-family="Manrope,sans-serif" font-weight="600" font-size="8.5" letter-spacing=".5" fill="${c.c[0]}">${e(c.sub.toUpperCase())}</text>`:''}
+      ${c.lv?`<text font-family="Manrope,sans-serif" font-size="7.5" letter-spacing="2" fill="#a8a8ad"><textPath href="#ca${k}" startOffset="50%" text-anchor="middle">${e(c.lv.toUpperCase())}</textPath></text>`:''}
+      ${c.i?`<text x="60" y="34" text-anchor="middle" font-family="Manrope,sans-serif" font-size="7.5" letter-spacing="2" fill="#a8a8ad">${e(c.i.toUpperCase())}</text>`:''}</svg>`;
+    const tile=(c,k)=>{const inner=c.img?`<img src="${e(c.img)}" alt="${e(c.n)}">`:art(c,k);const lab=e(c.n+(c.sub?' '+c.sub:'')+(c.i?', '+c.i:''));return c.url?`<a class="cbadge" href="${e(c.url)}" target="_blank" rel="noopener" title="${lab}" aria-label="${lab}">${inner}</a>`:`<span class="cbadge" role="img" title="${lab}" aria-label="${lab}">${inner}</span>`};
+    el.innerHTML=`<p class="cm-lead">${(window.I18N&&window.I18N[document.documentElement.lang]&&window.I18N[document.documentElement.lang][window.I18N.en.indexOf("Our analysts are certified in")])||"Our analysts are certified in"}</p><div class="cbadges">${CREDS.map((c,k)=>tile(c,k)).join('')}</div>`})();
 </script>
 
 <script>
