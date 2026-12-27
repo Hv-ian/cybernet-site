@@ -13,7 +13,7 @@
 <meta name="claude:search" content="Marketing website for CyberNet, an analyst-led threat intelligence service for mid-size tech companies. Visitors watch an animated globe of attack lines converging on a company network, see a radar sweep flag outdated software, meet the dedicated analyst assigned to each client, see a pile of security jargon turned into one plain-language briefing, compare three priced plans, read blog posts on real breaches, scroll through a consent-gated story of what their own browser reveals, and send an enquiry. Dark, wine and champagne-gold, premium and calm security service landing page.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=Caveat:wght@600&family=UnifrakturMaguntia&family=Playfair+Display:ital,wght@0,700;0,900;1,400&family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=Caveat:wght@600&family=Space+Grotesk:wght@600;700&family=UnifrakturMaguntia&family=Playfair+Display:ital,wght@0,700;0,900;1,400&family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:dark;--bg:#0a0a0b;--bg2:#111215;--pane:#191b1e;--ink:#f5f5f5;--mute:#a8a8ad;--rose:#c75b64;--hot:#b03a45;--dusk:#8a8a92;--rule:#ffffff1c}
 *{box-sizing:border-box;min-width:0}
@@ -1789,6 +1789,10 @@ body:not(.pg-blog) #blog .am-kick{grid-area:k}
 body:not(.pg-blog) #blog #am-h{grid-area:h;white-space:normal!important;min-width:0!important;margin:0!important}
 body:not(.pg-blog) #blog .am-links{grid-area:l}
 @media(max-width:700px){body:not(.pg-blog) #blog .am-body{grid-template-columns:minmax(0,1fr);grid-template-areas:"k" "h" "l";gap:10px}}
+.why-link,.why-li>a{font-family:"Space Grotesk","Manrope",sans-serif!important;font-weight:700!important;letter-spacing:-.02em!important}
+.why-link{font-size:clamp(20px,1.6vw,23px)!important}
+.why-link .net,.why-li .net{background:linear-gradient(180deg,#8cc2ff 0%,#4f97f5 55%,#2f6fd0 100%)!important;-webkit-background-clip:text!important;background-clip:text!important;color:transparent!important;-webkit-text-stroke:0!important;text-shadow:none!important;filter:none!important}
+html.day .why-link .net,html.day .why-li .net{background:linear-gradient(180deg,#3d86d6 0%,#23588b 100%)!important;-webkit-background-clip:text!important;background-clip:text!important}
 /*NEWS-END*/
 html.day .thm .sun{display:none}
 .lg-day{display:none!important}html.day .lg-night{display:none!important}html.day .lg-day{display:block!important}@media(max-width:520px){html.day .lg-full.lg-day{display:none!important}}@media(min-width:521px){html.day .lg-icon.lg-day{display:none!important}}
