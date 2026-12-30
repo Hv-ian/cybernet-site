@@ -1,4 +1,4 @@
-# CyberNet website
+# Arker website
 
 The whole site is a single file, `index.html`. It has no build step, so it can be hosted on GitHub Pages as is.
 
@@ -6,7 +6,7 @@ The whole site is a single file, `index.html`. It has no build step, so it can b
 
 1. Open `index.html` and search for `const POSTS = [`.
 2. Copy one whole post entry, from `{` to `},`, and paste it at the top of the list. The newest post goes first.
-3. Change the fields. The newest post (the first in the list) becomes the lead story on the blog's front page. Every post is laid out as a front page of *The CyberNet Dispatch* automatically: masthead, issue number (counted from the bottom of the list), picture with a caption, columns, an "Also in this issue" column listing your other posts, and a spinning reveal when it opens. You don't need to design anything.
+3. Change the fields. The newest post (the first in the list) becomes the lead story on the blog's front page. Every post is laid out as a front page of *The Arker Dispatch* automatically: masthead, issue number (counted from the bottom of the list), picture with a caption, columns, an "Also in this issue" column listing your other posts, and a spinning reveal when it opens. You don't need to design anything.
 
 4. The fields:
 
@@ -51,7 +51,7 @@ The `badges` folder has the badges to send to clients for their websites:
 - `cybernet-badge-silver.svg` and `cybernet-badge-silver-512.png` / `-256.png` for the $750 Intelligence plan.
 - `cybernet-badge-gold.svg` and `cybernet-badge-gold-512.png` / `-256.png` for the $1,500 Intelligence and Guided Fixes plan.
 
-They read "Protected by CyberNet · Threat monitoring", not "certified". Upload the `badges` folder with `index.html`, because the pricing cards show the SVGs.
+They read "Protected by Arker · Threat monitoring", not "certified". Upload the `badges` folder with `index.html`, because the pricing cards show the SVGs.
 
 ## Logo and brand
 

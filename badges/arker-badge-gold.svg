@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="512" height="512" role="img" aria-label="Gold: Protected by Arker Intelligence">
+<defs>
+<linearGradient id="ring" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f0d995"/><stop offset=".45" stop-color="#c4922b"/><stop offset=".7" stop-color="#e3bf62"/><stop offset="1" stop-color="#835c0e"/></linearGradient>
+<linearGradient id="face" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#16294a"/><stop offset="1" stop-color="#0a1529"/></linearGradient>
+<path id="top" d="M26 100A74 74 0 0 1 174 100"/>
+<path id="bot" d="M20 100A80 80 0 0 0 180 100"/>
+</defs>
+<circle cx="100" cy="100" r="98" fill="url(#ring)"/>
+<circle cx="100" cy="100" r="98" fill="none" stroke="#835c0e" stroke-width="1.5"/>
+<circle cx="100" cy="100" r="64" fill="url(#face)"/>
+<circle cx="100" cy="100" r="64" fill="none" stroke="#ffffff" stroke-opacity=".9" stroke-width="2.5"/>
+<circle cx="100" cy="100" r="58" fill="none" stroke="#ffffff" stroke-opacity=".25" stroke-width="1"/>
+<text font-family="Figtree,Helvetica,Arial,sans-serif" font-weight="800" font-size="14" letter-spacing="3" fill="#4a3306"><textPath href="#top" startOffset="50%" text-anchor="middle">PROTECTED BY ARKER</textPath></text>
+<text font-family="Figtree,Helvetica,Arial,sans-serif" font-weight="700" font-size="10.5" letter-spacing="2" fill="#4a3306" dominant-baseline="hanging"><textPath href="#bot" startOffset="50%" text-anchor="middle" dy="6">MONITORING + GUIDED FIXES</textPath></text>
+<circle cx="24.5" cy="104" r="3" fill="#4a3306"/><circle cx="175.5" cy="104" r="3" fill="#4a3306"/>
+<path fill="#ffffff" transform="translate(70 62) scale(.6)" d="M88.7 6.63C91.11 8.81 89.69 13 84.64 18.61C99.23 34.87 103.88 60.95 88.33 93.85C91.1 68.2 85.54 48.34 71.08 34.54L59.07 45.61L26.85 97.89L47.5 52.39L4.4 77.68L53.03 40.17L62.79 27.07C47.55 14.14 27.22 10.68 2 16.11C33.09 -2.79 59.51 -0.89 77.21 11.92C82.26 6.31 86.28 4.46 88.7 6.63Z"/>
+<rect x="66" y="126" width="68" height="20" rx="10" fill="url(#ring)" stroke="#835c0e" stroke-width="1"/>
+<text x="100" y="140.5" text-anchor="middle" font-family="Figtree,Helvetica,Arial,sans-serif" font-weight="800" font-size="11.5" letter-spacing="2.5" fill="#4a3306">GOLD</text>
+</svg>
