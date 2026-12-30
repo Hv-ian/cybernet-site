@@ -2893,9 +2893,8 @@ const POSTS = [
     const since=tm-hitT,pulse=Math.max(0,1-since/700);
     const gl=x.createRadialGradient(hx,hy,ringR*.2,hx,hy,ringR*1.25);gl.addColorStop(0,'rgba('+SH+','+(.10+pulse*.10)+')');gl.addColorStop(1,'rgba('+SH+',0)');x.fillStyle=gl;x.beginPath();x.arc(hx,hy,ringR*1.25,0,7);x.fill();
     x.lineWidth=1.6;x.strokeStyle='rgba('+SH+','+(.55+pulse*.35)+')';x.beginPath();x.arc(hx,hy,ringR,0,7);x.stroke();
-    x.setLineDash([2,5]);x.lineWidth=1;x.strokeStyle='rgba('+SH+',.35)';x.beginPath();x.arc(hx,hy,ringR*.72+Math.sin(tm/600)*2,0,7);x.stroke();x.setLineDash([]);
     /* shield badge */
-    const s=ringR*.36;x.save();x.translate(hx,hy);x.beginPath();x.moveTo(0,-s);x.lineTo(s*.82,-s*.62);x.lineTo(s*.82,s*.05);x.quadraticCurveTo(s*.78,s*.72,0,s);x.quadraticCurveTo(-s*.78,s*.72,-s*.82,s*.05);x.lineTo(-s*.82,-s*.62);x.closePath();
+    const s=ringR*.36,bp=(c,w)=>Math.exp(-Math.pow((since-c)/w,2)),beat=since<900?1+.3*bp(110,70)+.2*bp(330,80):1;x.save();x.translate(hx,hy);x.scale(beat,beat);x.beginPath();x.moveTo(0,-s);x.lineTo(s*.82,-s*.62);x.lineTo(s*.82,s*.05);x.quadraticCurveTo(s*.78,s*.72,0,s);x.quadraticCurveTo(-s*.78,s*.72,-s*.82,s*.05);x.lineTo(-s*.82,-s*.62);x.closePath();
     x.fillStyle=dy?'rgba(40,100,165,.95)':'rgba(236,238,241,.95)';x.fill();x.strokeStyle=dy?'#fff':'#16181c';x.lineWidth=Math.max(1.6,s*.13);x.beginPath();x.moveTo(-s*.34,s*.02);x.lineTo(-s*.06,s*.3);x.lineTo(s*.38,-s*.24);x.stroke();x.restore();
     x.font='600 '+(wide?13:11)+'px Figtree,system-ui,sans-serif';x.textAlign='center';x.fillStyle='rgba('+SH+',.9)';x.fillText(T('Your network'),hx,hy+ringR+(wide?20:16));
     for(const a of arcs){
