@@ -384,7 +384,14 @@ window.I18N={
 "Your network",
 "May vary depending on your company's size",
 "You run the business. <em>We watch the door.</em>",
-"Why Arker?"
+"Why Arker?",
+"By Arker Analysts",
+"Continue reading",
+"Vol. 1",
+"Free · Updated daily",
+"Latest",
+"Also in this issue",
+"Read the full Dispatch"
 ],
 "es": [
 "Inicio de Arker",
@@ -759,7 +766,14 @@ window.I18N={
 "Tu red",
 "Puede variar según el tamaño de su empresa",
 "Usted dirige el negocio. <em>Nosotros vigilamos la puerta.</em>",
-"¿Por qué Arker?"
+"¿Por qué Arker?",
+"Por los analistas de Arker",
+"Seguir leyendo",
+"Vol. 1",
+"Gratis · Actualizado a diario",
+"Lo último",
+"También en este número",
+"Lea el Dispatch completo"
 ],
 "fr": [
 "Accueil Arker",
@@ -1134,7 +1148,14 @@ window.I18N={
 "Votre réseau",
 "Peut varier selon la taille de votre entreprise",
 "Vous gérez l'entreprise. <em>Nous surveillons la porte.</em>",
-"Pourquoi Arker ?"
+"Pourquoi Arker ?",
+"Par les analystes d'Arker",
+"Lire la suite",
+"Vol. 1",
+"Gratuit · Mis à jour chaque jour",
+"À la une",
+"Aussi dans ce numéro",
+"Lire tout le Dispatch"
 ],
 "de": [
 "Arker Startseite",
@@ -1509,7 +1530,14 @@ window.I18N={
 "Ihr Netzwerk",
 "Kann je nach Unternehmensgröße variieren",
 "Sie führen das Geschäft. <em>Wir bewachen die Tür.</em>",
-"Warum Arker?"
+"Warum Arker?",
+"Von den Arker-Analysten",
+"Weiterlesen",
+"Jg. 1",
+"Kostenlos · Täglich aktualisiert",
+"Neueste",
+"Außerdem in dieser Ausgabe",
+"Den ganzen Dispatch lesen"
 ],
 "pt": [
 "Página inicial da Arker",
@@ -1884,7 +1912,14 @@ window.I18N={
 "A sua rede",
 "Pode variar conforme o tamanho da sua empresa",
 "Você cuida do negócio. <em>Nós vigiamos a porta.</em>",
-"Por que a Arker?"
+"Por que a Arker?",
+"Pelos analistas da Arker",
+"Continuar lendo",
+"Vol. 1",
+"Grátis · Atualizado diariamente",
+"Últimas",
+"Também nesta edição",
+"Leia o Dispatch completo"
 ],
 "it": [
 "Home di Arker",
@@ -2259,7 +2294,14 @@ window.I18N={
 "La tua rete",
 "Può variare in base alle dimensioni della tua azienda",
 "Tu gestisci l'azienda. <em>Noi sorvegliamo la porta.</em>",
-"Perché Arker?"
+"Perché Arker?",
+"Dagli analisti Arker",
+"Continua a leggere",
+"Vol. 1",
+"Gratis · Aggiornato ogni giorno",
+"Ultime",
+"Anche in questo numero",
+"Leggi tutto il Dispatch"
 ],
 "nl": [
 "Arker home",
@@ -2634,7 +2676,14 @@ window.I18N={
 "Uw netwerk",
 "Kan variëren afhankelijk van de grootte van uw bedrijf",
 "U runt het bedrijf. <em>Wij bewaken de deur.</em>",
-"Waarom Arker?"
+"Waarom Arker?",
+"Door de analisten van Arker",
+"Verder lezen",
+"Jg. 1",
+"Gratis · Dagelijks bijgewerkt",
+"Laatste",
+"Ook in dit nummer",
+"Lees de volledige Dispatch"
 ],
 "ar": [
 "الصفحة الرئيسية لـ Arker",
@@ -3009,7 +3058,14 @@ window.I18N={
 "شبكتك",
 "قد يختلف حسب حجم شركتك",
 "أنت تدير عملك. <em>ونحن نحرس الباب.</em>",
-"لماذا Arker؟"
+"لماذا Arker؟",
+"بقلم محللي Arker",
+"تابع القراءة",
+"المجلد 1",
+"مجاني · يُحدَّث يوميًا",
+"الأحدث",
+"أيضًا في هذا العدد",
+"اقرأ Dispatch كاملًا"
 ],
 "zh": [
 "Arker 首页",
@@ -3384,7 +3440,14 @@ window.I18N={
 "你的网络",
 "可能因贵公司规模而有所不同",
 "您专心经营业务，<em>我们替您守好大门。</em>",
-"为什么选择 Arker？"
+"为什么选择 Arker？",
+"Arker 分析师",
+"继续阅读",
+"第 1 卷",
+"免费 · 每日更新",
+"最新",
+"本期还有",
+"阅读完整的 Dispatch"
 ],
 "ja": [
 "Arker ホーム",
@@ -3759,6 +3822,13 @@ window.I18N={
 "あなたのネットワーク",
 "企業の規模によって異なる場合があります",
 "ビジネスはあなたに。<em>扉の見張りは私たちに。</em>",
-"Arker を選ぶ理由"
+"Arker を選ぶ理由",
+"Arker アナリスト",
+"続きを読む",
+"第1巻",
+"無料 · 毎日更新",
+"最新",
+"今号の記事",
+"Dispatch をすべて読む"
 ]
 };
