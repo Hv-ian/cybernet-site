@@ -1868,7 +1868,7 @@ html:not(.day) .pp-sheet{box-shadow:0 24px 60px -20px #000c,0 2px 8px #0008}
 @keyframes ppbar{to{width:100%}}
 .pp-all{display:inline-block;margin-top:16px;font:700 14px "Figtree",sans-serif;color:var(--pi);text-decoration:none;border-bottom:2px solid var(--pi)}
 @media(max-width:860px){.pp-grid{grid-template-columns:minmax(0,1fr)}.pp-stage{border-right:0;padding-right:0;min-height:0}.pp-lead.pp-out{inset:0 0 auto 0}.pp-side{padding-left:0;margin-top:22px}.pp-cols{columns:1}.pp-item.on::before{display:none}}
-@media(max-width:520px){.pp-top span:nth-child(3){display:none}.pp-fig img{aspect-ratio:16/10}.pp-cols{text-align:left}}
+@media(max-width:520px){.pp-fig img{aspect-ratio:16/10}.pp-cols{text-align:left}}
 @media(prefers-reduced-motion:reduce){.pp-tt{animation:none}.pp-tw{overflow-x:auto}}
 .pp-mast.rv,.paper .rv{opacity:1!important;transform:none!important;filter:none!important}
 .ak-sw{width:24px!important;height:24px!important}
@@ -2476,7 +2476,7 @@ const POSTS = [
     const lead=(q,i)=>`<article class="pp-lead" data-i="${i}"><p class="pp-kick">${esc(q.tag)}</p><h3 class="pp-h"><a href="#post-${esc(q.slug)}">${esc(q.title)}</a></h3><p class="pp-by">${tx('By Arker Analysts')} · ${esc(q.date)} · ${esc(q.read||'')}</p>${q.image?`<figure class="pp-fig"><img src="${esc(q.image)}" alt="" loading="lazy"><figcaption>${esc(q.caption||'')}</figcaption></figure>`:''}<p class="pp-dek">${esc(q.summary)}</p><div class="pp-cols">${paras(q).map(s=>`<p>${esc(s)}</p>`).join('')}</div><a class="pp-more" href="#post-${esc(q.slug)}">${tx('Continue reading')} &#8594;</a></article>`;
     const side=(q,i)=>`<li><button type="button" class="pp-item" data-i="${i}">${q.image?`<img src="${esc(q.image)}" alt="" loading="lazy">`:''}<span><b>${esc(q.tag)}</b><strong>${esc(q.title)}</strong><em>${esc(q.date)}</em></span><i class="pp-bar"></i></button></li>`;
     const tick=POSTS.map(q=>`<a href="#post-${esc(q.slug)}">${esc(q.title)}</a>`).join('<span aria-hidden="true">&#9670;</span>');
-    pp.innerHTML=`<div class="pp-sheet"><div class="pp-top"><span>${tx('Vol. 1')} · No. ${POSTS.length}</span><span>${esc(today)}</span><span>${tx('Free · Updated daily')}</span></div>
+    pp.innerHTML=`<div class="pp-sheet"><div class="pp-top"><span>${tx('Vol. 1')} · No. ${POSTS.length}</span><span>${esc(today)}</span></div>
       <h2 class="pp-mast">The Arker Dispatch</h2>
       <p class="pp-motto">${tx('How major breaches actually happened, and what they mean for organisations like yours.')}</p>
       <div class="pp-tick"><b>${tx('Latest')}</b><div class="pp-tw"><div class="pp-tt">${tick}<span aria-hidden="true">&#9670;</span>${tick}<span aria-hidden="true">&#9670;</span></div></div></div>
